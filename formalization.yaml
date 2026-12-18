@@ -35,9 +35,9 @@ sources:
   - title: "No Simultaneous Asymptotic Optimum for Sequential Quadratic Prediction"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss"
+    id: "https://doi.org/10.5281/zenodo.25380667"
     type: paper
-    location: "https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss"
+    location: "https://doi.org/10.5281/zenodo.25380667"
     relationship: formalizes
     author_endorsement: participated
     note: "Companion catalog record (https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
