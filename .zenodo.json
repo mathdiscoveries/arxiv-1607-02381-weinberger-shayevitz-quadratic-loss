@@ -1,0 +1,81 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "No Simultaneous Asymptotic Optimum for Sequential Quadratic Prediction",
+  "description": "Pure-kernel Lean 4 + Mathlib formalization resolving Weinberger and Shayevitz's no-simultaneous-asymptotic-optimum conjecture for sequential prediction under quadratic loss (arXiv:1607.02381v1, Section V, p. 16). Modeling uniform inputs X in {0, 1}^n passed through independent BSC(alpha) channels directly via the Bayes-optimal sequential predictor Q_i, all 10 of 10 compared theorems are proved unconditionally with zero external hypotheses: conditional-variance identity and Bayes optimality, exact SMSE formulas for signed dictators and three-bit majority (n >= 3), logarithm-free dimension-free bounds g_r <= 2 sqrt(v) and denominator control g_r <= (W + r^2 D)/(v - 2t) + 2 r^2 v/t^2, quantitative high-noise concentration onto a signed dictator, near-dictator cap g_s <= 1 + 4 sqrt(eps), dimension-uniform high-noise stability for arbitrary unbalanced Boolean functions, explicit two-noise regret lower bound 10^(-20) r^2 / 4 across all n >= 3, 0 < r <= 10^(-40), and 0 < s <= 1 with s^2 >= 9/10, and the non-existence of any sequence simultaneously minimizing additive SMSE across alpha in (0, 1/2). Lean 4: 10/10 compared theorems unconditional. Companion page and archive: https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "Boolean functions",
+    "sequential prediction",
+    "quadratic loss",
+    "binary symmetric channel",
+    "noise stability"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1607.02381",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/TIT.2017.2686437",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1805.09051",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1109/TIT.2014.2326877",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.24184",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.24931",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.31797",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0196-8858(02)00024-6",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4086/toc.2015.v011a018",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1311.3179",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Generated and checked by AI systems directed by the author. Covers 10 of 10 compared statements unconditionally in pure-kernel Lean 4 with zero external hypotheses. No human mathematician has yet refereed the proof."
+}

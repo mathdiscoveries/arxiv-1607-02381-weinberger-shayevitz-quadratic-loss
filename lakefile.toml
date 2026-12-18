@@ -1,0 +1,20 @@
+name = "WeinbergerShayevitzQuadraticLoss"
+version = "0.1.0"
+defaultTargets = ["WeinbergerShayevitzQuadraticLoss", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "WeinbergerShayevitzQuadraticLoss"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

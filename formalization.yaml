@@ -1,0 +1,232 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "No Simultaneous Asymptotic Optimum for Sequential Quadratic Prediction"
+  description: >-
+    This pure-kernel Lean 4 + Mathlib formalization proves all 10 of 10 tracked
+    compared statements unconditionally with zero external hypotheses, resolving
+    Weinberger and Shayevitz's no-simultaneous-asymptotic-optimum conjecture for
+    sequential prediction under quadratic loss (arXiv:1607.02381v1, Section V,
+    p. 16). Modeling uniform inputs X in {0, 1}^n through independent BSC(alpha)
+    channels directly via the Bayes-optimal sequential predictor Q_i, it proves
+    the exact conditional-variance identity and Bayes optimality, exact SMSE
+    formulas for signed dictators and three-bit majority (n >= 3),
+    logarithm-free dimension-free bounds g_r <= 2 sqrt(v) and denominator
+    control g_r <= (W + r^2 D)/(v - 2t) + 2 r^2 v/t^2, quantitative high-noise
+    concentration onto a signed dictator, the near-dictator cap
+    g_s <= 1 + 4 sqrt(eps), dimension-uniform high-noise stability for arbitrary
+    unbalanced Boolean functions, an explicit two-noise regret lower bound
+    10^(-20) r^2 / 4 across all n >= 3, 0 < r <= 10^(-40), and 0 < s <= 1 with
+    s^2 >= 9/10, and the non-existence of any sequence simultaneously minimizing
+    additive SMSE across alpha in (0, 1/2).
+    https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["cs.IT", "math.IT", "math.PR"]
+  msc2020: ["94A15", "60C05", "68Q25"]
+
+sources:
+  - title: "No Simultaneous Asymptotic Optimum for Sequential Quadratic Prediction"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss"
+    type: paper
+    location: "https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion catalog record (https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "On the Optimal Boolean Function for Prediction under Quadratic Loss"
+    authors:
+      - "Nir Weinberger"
+      - "Ofer Shayevitz"
+    id: "arXiv:1607.02381"
+    type: paper
+    location: "https://arxiv.org/abs/1607.02381"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1607.02381v1 (2016); published in IEEE Trans. Inf. Theory 63(7):4202-4217 (2017), doi:10.1109/TIT.2017.2686437. Source of the sequential mean-squared error definition (Section I, eq. (4)) and the no-simultaneous-asymptotic-optimum conjecture (Abstract, Section I, Section V p. 16). Full arXiv v1 PDF and TeX source checked directly."
+  - title: "On the Optimal Boolean Function for Prediction Under Quadratic Loss"
+    authors:
+      - "Nir Weinberger"
+      - "Ofer Shayevitz"
+    id: "doi:10.1109/TIT.2017.2686437"
+    type: paper
+    location: "https://doi.org/10.1109/TIT.2017.2686437"
+    relationship: background
+    author_endorsement: n/a
+    note: "IEEE Transactions on Information Theory 63(7):4202-4217 (July 2017), Zbl 1370.94615. Published journal version of arXiv:1607.02381v1; published abstract verified via OpenAlex W2602115942 to retain the conjecture verbatim (paywalled journal PDF unread; mathematical text checked from arXiv:1607.02381v1)."
+  - title: "Guessing With a Bit of Help"
+    authors:
+      - "Nir Weinberger"
+      - "Ofer Shayevitz"
+    id: "arXiv:1805.09051"
+    type: paper
+    location: "https://arxiv.org/abs/1805.09051"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1805.09051v1 (2018); Entropy 22(1):39 (2020), doi:10.3390/e22010039. Related work on guessing moments with a one-bit helper; full arXiv v1 TeX source checked directly."
+  - title: "Which Boolean Functions Maximize Mutual Information on Noisy Inputs?"
+    authors:
+      - "Thomas A. Courtade"
+      - "Gowtham R. Kumar"
+    id: "doi:10.1109/TIT.2014.2326877"
+    type: paper
+    location: "https://doi.org/10.1109/TIT.2014.2326877"
+    relationship: background
+    author_endorsement: n/a
+    note: "IEEE Transactions on Information Theory 60(8):4515-4525 (2014). Separate logarithmic-loss sequential prediction problem contrasted by Weinberger and Shayevitz (Crossref metadata verified; journal full text unread)."
+  - title: "Dictators are most informative"
+    authors:
+      - "Vu Khac Ky"
+      - "Tuan Tran"
+    id: "arXiv:2609.24184"
+    type: paper
+    location: "https://arxiv.org/abs/2609.24184"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2609.24184v1 (September 2026). Preprint announcing a proof of the logarithmic-loss Courtade-Kumar inequality (arXiv API metadata and abstract checked; proof not independently certified here)."
+  - title: "A Proof of the Most Informative Boolean Function Conjecture"
+    authors:
+      - "Zijie Chen"
+      - "Amin Gohari"
+      - "Adel Javanmard"
+      - "Honghao Lin"
+      - "Vahab Mirrokni"
+      - "Chandra Nair"
+      - "David P. Woodruff"
+    id: "arXiv:2609.24931"
+    type: paper
+    location: "https://arxiv.org/abs/2609.24931"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2609.24931v2 (September 2026). Preprint announcing a computer-assisted proof of the logarithmic-loss Courtade-Kumar inequality (arXiv API metadata and abstract checked; proof not independently certified here)."
+  - title: "Stability of the Courtade-Kumar inequality"
+    authors:
+      - "Vu Khac Ky"
+      - "Tuan Tran"
+    id: "arXiv:2609.31797"
+    type: paper
+    location: "https://arxiv.org/abs/2609.31797"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2609.31797v1 (September 2026). Dimension-independent stability for the logarithmic-loss Courtade-Kumar inequality (Theorem 1.1 inspected from PDF pp. 1-4; implies high-noise quadratic-loss stability via I(f(X);Y) >= r^2 g_r(f)/2 without stating or proving Weinberger-Shayevitz's sequential quadratic-loss theorem; proof not independently certified here)."
+  - title: "Boolean functions whose Fourier transform is concentrated on the first two levels"
+    authors:
+      - "Ehud Friedgut"
+      - "Gil Kalai"
+      - "Assaf Naor"
+    id: "doi:10.1016/S0196-8858(02)00024-6"
+    type: paper
+    location: "https://doi.org/10.1016/S0196-8858(02)00024-6"
+    relationship: background
+    author_endorsement: n/a
+    note: "Advances in Applied Mathematics 29(3):427-437 (2002). Classical FKN Fourier concentration theorem (Crossref metadata verified; paywalled journal PDF unread; statement cross-checked via arXiv:1311.3179v1)."
+  - title: "On some extensions of the FKN theorem"
+    authors:
+      - "Jacek Jendrej"
+      - "Krzysztof Oleszkiewicz"
+      - "Jakub O. Wojtaszczyk"
+    id: "doi:10.4086/toc.2015.v011a018"
+    type: paper
+    location: "https://doi.org/10.4086/toc.2015.v011a018"
+    relationship: background
+    author_endorsement: n/a
+    note: "Theory of Computing 11(18):445-469 (2015), Zbl 1352.60029. Primary quantitative FKN refinement (Crossref and zbMATH metadata verified; journal PDF unread; preprint Theorems 5.3 and 5.8 summarized in Nayar arXiv:1311.3179v1 pp. 2-3, 10)."
+  - title: "FKN Theorem on the biased cube"
+    authors:
+      - "Piotr Nayar"
+    id: "arXiv:1311.3179"
+    type: paper
+    location: "https://arxiv.org/abs/1311.3179"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1311.3179v1 (2013). Summarizes Jendrej-Oleszkiewicz-Wojtaszczyk quantitative FKN stability (Theorem 1, pp. 2-3 and bibliography p. 10 inspected directly from PDF)."
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the WeinbergerShayevitzQuadraticLoss library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 10 Palomar Comparator specification sorry placeholders). Proves all 10 of 10 compared claims unconditionally in pure-kernel Lean 4 with zero external hypotheses."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical verification, Lean 4 formalization, and statement-fidelity checks, while mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. All 10 compared theorems are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None. All 10 of 10 compared theorems (C01-C10) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and exact statement fidelity."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via WeinbergerShayevitzQuadraticLoss/Verify.lean (147 axiom queries across 21 specification definitions, 10 compared theorems, and 116 supporting declarations; standard axioms only) and WeinbergerShayevitzQuadraticLoss/Sanity.lean (52 public theorems: 21 affirmative, 21 negative, 9 hypothesis-satisfiability witnesses, and 1 instantiation check of no_simultaneous_asymptotic_optimum). Automated statement-fidelity assessment documented in WeinbergerShayevitzQuadraticLoss/fidelity.json mapped and compared all 10 formal theorem statements against the informal mathematical statements and all 21 definitions on the domain-model surface, returning PASS with 0 blocking reds (10/10 claims exact, 21/21 domain-model checks exact, 25/25 footgun signoffs justified, 0 external hypotheses)."
+
+alignment:
+  namespace: "WeinbergerShayevitzQuadraticLoss"
+  statements:
+    - source: "C01 (Challenge.lean)"
+      lean: "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form"
+      module: "Challenge"
+      status: proved
+      note: "Exact conditional-variance form of SMSE (Weinberger-Shayevitz eq. (4)) and Bayes optimality over all sequential predictors."
+    - source: "C02 (Challenge.lean)"
+      lean: "WeinbergerShayevitzQuadraticLoss.smse_dictator"
+      module: "Challenge"
+      status: proved
+      note: "Exact SMSE (n - (1 - 2 alpha)^2) / 4 for every signed dictator on any coordinate j."
+    - source: "C03 (Challenge.lean)"
+      lean: "WeinbergerShayevitzQuadraticLoss.smse_maj3"
+      module: "Challenge"
+      status: proved
+      note: "Exact SMSE for three-bit majority Maj_3 for every dimension n >= 3."
+    - source: "C04 (Challenge.lean)"
+      lean: "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var"
+      module: "Challenge"
+      status: proved
+      note: "Dimension-free variance bound g_r(f) <= 2 sqrt(v) for every Boolean function and correlation r in (0, 1]."
+    - source: "C05 (Challenge.lean)"
+      lean: "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound"
+      module: "Challenge"
+      status: proved
+      note: "Dimension-free high-noise denominator-control bound g_r(f) <= (W + r^2 D)/(v - 2t) + 2 r^2 v / t^2."
+    - source: "C06 (Challenge.lean)"
+      lean: "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound"
+      module: "Challenge"
+      status: proved
+      note: "Quantitative high-noise concentration onto a signed dictator: eps <= (D + 51 sqrt(D)/(2 W))/2 whenever W > 0."
+    - source: "C07 (Challenge.lean)"
+      lean: "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound"
+      module: "Challenge"
+      status: proved
+      note: "Near-dictator upper bound g_s(f) <= 1 + 4 sqrt(eps) at every correlation s in (0, 1]."
+    - source: "C08 (Challenge.lean)"
+      lean: "WeinbergerShayevitzQuadraticLoss.high_noise_stability"
+      module: "Challenge"
+      status: proved
+      note: "Dimension-uniform high-noise stability near signed dictators for arbitrary (including unbalanced) Boolean functions."
+    - source: "C09 (Challenge.lean)"
+      lean: "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound"
+      module: "Challenge"
+      status: proved
+      note: "Explicit quantitative two-noise additive regret lower bound 10^(-20) r^2 / 4 across all n >= 3, all Boolean f, 0 < r <= 10^(-40), and s^2 >= 9/10."
+    - source: "C10 (Challenge.lean)"
+      lean: "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum"
+      module: "Challenge"
+      status: proved
+      note: "Headline resolution of Weinberger and Shayevitz's conjecture (arXiv:1607.02381v1 Section V p. 16): no sequence f_n simultaneously minimizes additive SMSE across all alpha in (0, 1/2)."

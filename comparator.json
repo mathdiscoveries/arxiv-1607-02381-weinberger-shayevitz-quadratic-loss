@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form",
+    "WeinbergerShayevitzQuadraticLoss.smse_dictator",
+    "WeinbergerShayevitzQuadraticLoss.smse_maj3",
+    "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var",
+    "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
+    "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
+    "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound",
+    "WeinbergerShayevitzQuadraticLoss.high_noise_stability",
+    "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
+    "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

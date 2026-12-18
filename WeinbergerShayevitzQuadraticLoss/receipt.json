@@ -1,0 +1,2149 @@
+{
+  "status": "PASS",
+  "verify_file": "WeinbergerShayevitzQuadraticLoss/Verify.lean",
+  "print_axioms_statements": 147,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 85,
+      "kind": "division_operator",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.bayesPredictor",
+      "snippet": "prefixAdviceNextOneProb α f i pre b / prefixAdviceProb α f i pre b",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 142,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.boolVar",
+      "snippet": "1 - (cubeAvg (boolToSign f)) ^ 2",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 57,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.bscWeight",
+      "snippet": "∏ i : Fin n, if x i = y i then 1 - α else α",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 130,
+      "kind": "division_operator",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.cubeAvg",
+      "snippet": "(1 / (2 : ℝ) ^ n) * ∑ x : Fin n → Bool, φ x",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 207,
+      "kind": "division_operator",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
+      "snippet": "51 * Real.sqrt (highDegWeight f) / (2 * deg1Weight (boolToSign f))) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 207,
+      "kind": "junk_value_api",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
+      "api": "Real.sqrt",
+      "snippet": "51 * Real.sqrt (highDegWeight f) / (2 * deg1Weight (boolToSign f))) / 2",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 196,
+      "kind": "division_operator",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
+      "snippet": "(deg1Weight (boolToSign f) + r ^ 2 * highDegWeight f) / (boolVar f - 2 * t) +",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 196,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
+      "snippet": "(deg1Weight (boolToSign f) + r ^ 2 * highDegWeight f) / (boolVar f - 2 * t) +",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 188,
+      "kind": "junk_value_api",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var",
+      "api": "Real.sqrt",
+      "snippet": "normGain r f ≤ 2 * Real.sqrt (boolVar f)",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 146,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.highDegWeight",
+      "snippet": "boolVar f - deg1Weight (boolToSign f)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 224,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.high_noise_stability",
+      "snippet": "1 - δ ≤ normGain r f →",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 62,
+      "kind": "division_operator",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.jointProb",
+      "snippet": "(1 / (2 : ℝ) ^ n) * bscWeight α x y",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 214,
+      "kind": "junk_value_api",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound",
+      "api": "Real.sqrt",
+      "snippet": "normGain s f ≤ 1 + 4 * Real.sqrt (disagreementProb f (signedDictator σ j))",
+      "details": [
+        "Real.sqrt"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 246,
+      "kind": "division_operator",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum",
+      "snippet": "¬ (∀ α : ℝ, 0 < α → α < 1 / 2 →",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 155,
+      "kind": "division_operator",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.normGain",
+      "snippet": "((n : ℝ) - 4 * smse ((1 - r) / 2) f) / r ^ 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 155,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.normGain",
+      "snippet": "((n : ℝ) - 4 * smse ((1 - r) / 2) f) / r ^ 2",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 93,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.seqPredError",
+      "snippet": "(bitVal (y i) - q i (fun j => y ⟨j.val, lt_trans j.isLt i.isLt⟩) (f x)) ^ 2",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 108,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smseRegret",
+      "snippet": "smse α f - minSmse α n",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 165,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form",
+      "snippet": "bayesPredictor α f i pre b * (1 - bayesPredictor α f i pre b) ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 173,
+      "kind": "division_operator",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_dictator",
+      "snippet": "smse α (signedDictator σ j) = ((n : ℝ) - (1 - 2 * α) ^ 2) / 4",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 173,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_dictator",
+      "snippet": "smse α (signedDictator σ j) = ((n : ℝ) - (1 - 2 * α) ^ 2) / 4",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 181,
+      "kind": "division_operator",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_maj3",
+      "snippet": "((n : ℝ) - u * (1 / 4 + 1 / (4 - u) + (2 + u + u ^ 2) / 8)) / 4",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 179,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_maj3",
+      "snippet": "let u : ℝ := (1 - 2 * α) ^ 2",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 235,
+      "kind": "division_operator",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
+      "snippet": "(hr0 : 0 < r) (hr1 : r ≤ 1 / (10 : ℝ) ^ 40)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 238,
+      "kind": "nat_truncating_sub",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
+      "snippet": "max (smseRegret ((1 - r) / 2) f) (smseRegret ((1 - s) / 2) f)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 10,
+    "exact_lean_claims": 10,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 10,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "WeinbergerShayevitzQuadraticLoss",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "WeinbergerShayevitzQuadraticLoss/Sanity.lean",
+  "source_files": 8,
+  "sources_sha256": "10f553319ac67ae6558b2b7f1a231b322bad839c19b997f5adf0218de0a2867c",
+  "per_file_sha256": {
+    "WeinbergerShayevitzQuadraticLoss.lean": "9c1b0f9ccb6840e19e9b5ca0ee1f78a4d5db61272d2b16a79828cad53eaeb567",
+    "WeinbergerShayevitzQuadraticLoss/Defs.lean": "f6842aa07225fb69f55c4f7d58c0c423b3208e448f756cabd6bdd8856724cb50",
+    "WeinbergerShayevitzQuadraticLoss/DirectToRec.lean": "eeffe880e2a2c6e8192438045968433ff6fcaaa9dc67f78282d02de257af07fe",
+    "WeinbergerShayevitzQuadraticLoss/Main.lean": "e418a4baf53993765c8b4e5cb7a6ddc5538e7a93232f5c92e98a2d07a4498293",
+    "WeinbergerShayevitzQuadraticLoss/RecursionBounds.lean": "94e0992aaecfaad7fe635c6ff78ba2d26ec1a28fc4d3a630246c479e231f42ca",
+    "WeinbergerShayevitzQuadraticLoss/Sanity.lean": "5ab5fa30857296c39cd2648d720af6e10456eafadc6802a24cb949d01e247025",
+    "WeinbergerShayevitzQuadraticLoss/Stability.lean": "0bc3118613bea58ce6dff54c04dcbc334d72fe09e3324af8a413d8d0ab07862a",
+    "WeinbergerShayevitzQuadraticLoss/Verify.lean": "3204950fd4d613c42e08dec9bb867a3771c0cf1e07b36ea132799d7047f22374"
+  },
+  "inputs_sha256": {
+    "WeinbergerShayevitzQuadraticLoss/Verify.lean": "3204950fd4d613c42e08dec9bb867a3771c0cf1e07b36ea132799d7047f22374",
+    "WeinbergerShayevitzQuadraticLoss.lean": "9c1b0f9ccb6840e19e9b5ca0ee1f78a4d5db61272d2b16a79828cad53eaeb567",
+    "WeinbergerShayevitzQuadraticLoss/Defs.lean": "f6842aa07225fb69f55c4f7d58c0c423b3208e448f756cabd6bdd8856724cb50",
+    "WeinbergerShayevitzQuadraticLoss/DirectToRec.lean": "eeffe880e2a2c6e8192438045968433ff6fcaaa9dc67f78282d02de257af07fe",
+    "WeinbergerShayevitzQuadraticLoss/Main.lean": "e418a4baf53993765c8b4e5cb7a6ddc5538e7a93232f5c92e98a2d07a4498293",
+    "WeinbergerShayevitzQuadraticLoss/RecursionBounds.lean": "94e0992aaecfaad7fe635c6ff78ba2d26ec1a28fc4d3a630246c479e231f42ca",
+    "WeinbergerShayevitzQuadraticLoss/Stability.lean": "0bc3118613bea58ce6dff54c04dcbc334d72fe09e3324af8a413d8d0ab07862a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6d3a6f3e3a7ee7dd357241a1c0e5c3ea85ecbf640ce377031c0df718925e14f8"
+  },
+  "per_file_code_signatures": {
+    "WeinbergerShayevitzQuadraticLoss.lean": {
+      "code_sha256": "2f60c6e6d22feff8ce1d6b4714b351182ba9f3d0e6592e7b719b3c61879bdbfa",
+      "code_lines": 6,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/Defs.lean": {
+      "code_sha256": "f7120b913139b66cb9e2975add12f612bbdb8001634124ae3e94ccef3cfc1855",
+      "code_lines": 70,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/DirectToRec.lean": {
+      "code_sha256": "165c0b7e755f127998fc2fa6e83aa33c0171606b4f5d70b2e87a84f8a36f3304",
+      "code_lines": 1497,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "mod_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "mod_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "mod_doc"
+        ],
+        [
+          365,
+          false,
+          "mod_doc"
+        ],
+        [
+          676,
+          false,
+          "mod_doc"
+        ],
+        [
+          729,
+          false,
+          "decl_doc"
+        ],
+        [
+          951,
+          false,
+          "decl_doc"
+        ],
+        [
+          966,
+          false,
+          "mod_doc"
+        ],
+        [
+          1019,
+          false,
+          "decl_doc"
+        ],
+        [
+          1142,
+          false,
+          "decl_doc"
+        ],
+        [
+          1362,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/Main.lean": {
+      "code_sha256": "81c0b45d37a22a9abf57ea43496ad2ad488991c13f6c30ebcc1f9a12c74bcd36",
+      "code_lines": 375,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          345,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/RecursionBounds.lean": {
+      "code_sha256": "1658c3655904af80deb9dff843d9fc2dfd444286d318730060a1355f05b07ff7",
+      "code_lines": 724,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "mod_doc"
+        ],
+        [
+          197,
+          false,
+          "mod_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ],
+        [
+          415,
+          false,
+          "decl_doc"
+        ],
+        [
+          420,
+          false,
+          "decl_doc"
+        ],
+        [
+          432,
+          false,
+          "decl_doc"
+        ],
+        [
+          488,
+          false,
+          "mod_doc"
+        ],
+        [
+          649,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/Sanity.lean": {
+      "code_sha256": "5101c53aadb44f1a261654f906e8446df73402f0da096fbab087f2e856eb0609",
+      "code_lines": 339,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          33,
+          false,
+          "mod_doc"
+        ],
+        [
+          302,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/Stability.lean": {
+      "code_sha256": "6d85680e841ca4054da267883e6e175933e4d56b43d2ae15ea1870ab48424028",
+      "code_lines": 412,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          346,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/Verify.lean": {
+      "code_sha256": "ba19b3b2196e934ed487b6afda35b04d2e6299cd5d94d5128265a8393b81e75a",
+      "code_lines": 296,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6d3a6f3e3a7ee7dd357241a1c0e5c3ea85ecbf640ce377031c0df718925e14f8",
+    "lakefile.toml": "097238cd429a1d979e0fe752e41df029e2271220131690d27f318332c9ae7de0"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bitVal_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Weight_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.high_noise_stability_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.normGain_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceNextOneProb_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.boolToSign_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bitVal_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bayesPredictor_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.disagreementProb_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.gain_le_two_sqrt_var_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.boolVar_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Weight_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.gain_high_noise_bound_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.near_dictator_gain_bound_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.boolVar_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bscWeight_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.signedDictator_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.signedDictator_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Coeff_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.seqPredError_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.minSmse_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.highDegWeight_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bitSign_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.jointProb_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceProb_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smseRegret_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.boolToSign_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.cubeAvg_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bayesPredictor_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.highDegWeight_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.dictator_disagreement_bound_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bitSign_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bscWeight_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Coeff_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.seqPredError_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.minSmse_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_bayes_optimal_and_var_form_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceNextOneProb_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.disagreementProb_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceProb_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_dictator_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smseRegret_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.two_noise_regret_lower_bound_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.jointProb_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.normGain_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.no_simultaneous_asymptotic_optimum_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.cubeAvg_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_maj3_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 9,
+    "positive_tests": 21,
+    "negative_tests": 21,
+    "errors": []
+  },
+  "declarations_verified": 147,
+  "axioms_stdout_sha256": "2cebc1b19b6170266d89c513681c8deda6161151cd405540d8a7fc8f8ce3d25e",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "WeinbergerShayevitzQuadraticLoss.signedDictator": "{n : Nat} → Bool → Fin n → (Fin n → Bool) → Bool",
+      "WeinbergerShayevitzQuadraticLoss.maj3": "{n : Nat} → instLENat.le 3 n → (Fin n → Bool) → Bool",
+      "WeinbergerShayevitzQuadraticLoss.bitVal": "Bool → Real",
+      "WeinbergerShayevitzQuadraticLoss.bitSign": "Bool → Real",
+      "WeinbergerShayevitzQuadraticLoss.bscWeight": "Real → {n : Nat} → (Fin n → Bool) → (Fin n → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.jointProb": "Real → {n : Nat} → (Fin n → Bool) → (Fin n → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.prefixAdviceProb": "Real → {n : Nat} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin i.val → Bool) → Bool → Real",
+      "WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb": "Real → {n : Nat} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin i.val → Bool) → Bool → Real",
+      "WeinbergerShayevitzQuadraticLoss.bayesPredictor": "Real → {n : Nat} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin i.val → Bool) → Bool → Real",
+      "WeinbergerShayevitzQuadraticLoss.seqPredError": "Real → {n : Nat} → ((Fin n → Bool) → Bool) → ((i : Fin n) → (Fin i.val → Bool) → Bool → Real) → Real",
+      "WeinbergerShayevitzQuadraticLoss.smse": "Real → {n : Nat} → ((Fin n → Bool) → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.minSmse": "Real → Nat → Real",
+      "WeinbergerShayevitzQuadraticLoss.smseRegret": "Real → {n : Nat} → ((Fin n → Bool) → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.boolToSign": "{n : Nat} → ((Fin n → Bool) → Bool) → (Fin n → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg": "{n : Nat} → ((Fin n → Bool) → Real) → Real",
+      "WeinbergerShayevitzQuadraticLoss.deg1Coeff": "{n : Nat} → ((Fin n → Bool) → Real) → Fin n → Real",
+      "WeinbergerShayevitzQuadraticLoss.deg1Weight": "{n : Nat} → ((Fin n → Bool) → Real) → Real",
+      "WeinbergerShayevitzQuadraticLoss.boolVar": "{n : Nat} → ((Fin n → Bool) → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.highDegWeight": "{n : Nat} → ((Fin n → Bool) → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.disagreementProb": "{n : Nat} → ((Fin n → Bool) → Bool) → ((Fin n → Bool) → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.normGain": "Real → {n : Nat} → ((Fin n → Bool) → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.IsBoundedTable": "{n : Nat} → ((Fin n → Bool) → Real) → Prop",
+      "WeinbergerShayevitzQuadraticLoss.splitA": "{n : Nat} → ((Fin (instHAdd.hAdd n 1) → Bool) → Real) → (Fin n → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.splitB": "{n : Nat} → ((Fin (instHAdd.hAdd n 1) → Bool) → Real) → (Fin n → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.stepJ": "Real → Real → Real",
+      "WeinbergerShayevitzQuadraticLoss.recGain": "Real → {n : Nat} → ((Fin n → Bool) → Real) → Real",
+      "WeinbergerShayevitzQuadraticLoss.recT": "Real → {n : Nat} → ((Fin n → Bool) → Real) → Real",
+      "WeinbergerShayevitzQuadraticLoss.tableVar": "{n : Nat} → ((Fin n → Bool) → Real) → Real",
+      "WeinbergerShayevitzQuadraticLoss.bitSign_sq": "∀ (b : Bool), Eq (instHPow.hPow (WeinbergerShayevitzQuadraticLoss.bitSign b) 2) 1",
+      "WeinbergerShayevitzQuadraticLoss.bitSign_abs": "∀ (b : Bool), Eq (abs (WeinbergerShayevitzQuadraticLoss.bitSign b)) 1",
+      "WeinbergerShayevitzQuadraticLoss.bitSign_not": "∀ (b : Bool),   Eq (WeinbergerShayevitzQuadraticLoss.bitSign b.not) (Real.instNeg.neg (WeinbergerShayevitzQuadraticLoss.bitSign b))",
+      "WeinbergerShayevitzQuadraticLoss.isBoundedTable_boolToSign": "∀ {n : Nat} (f : (Fin n → Bool) → Bool),   WeinbergerShayevitzQuadraticLoss.IsBoundedTable (WeinbergerShayevitzQuadraticLoss.boolToSign f)",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_const": "∀ {n : Nat} (c : Real), Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => c) c",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_zero": "∀ {n : Nat}, Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => 0) 0",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_add": "∀ {n : Nat} (φ ψ : (Fin n → Bool) → Real),   Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHAdd.hAdd (φ x) (ψ x))     (instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.cubeAvg φ) (WeinbergerShayevitzQuadraticLoss.cubeAvg ψ))",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_sub": "∀ {n : Nat} (φ ψ : (Fin n → Bool) → Real),   Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHSub.hSub (φ x) (ψ x))     (instHSub.hSub (WeinbergerShayevitzQuadraticLoss.cubeAvg φ) (WeinbergerShayevitzQuadraticLoss.cubeAvg ψ))",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_mul_left": "∀ {n : Nat} (c : Real) (φ : (Fin n → Bool) → Real),   Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHMul.hMul c (φ x))     (instHMul.hMul c (WeinbergerShayevitzQuadraticLoss.cubeAvg φ))",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_mul_right": "∀ {n : Nat} (φ : (Fin n → Bool) → Real) (c : Real),   Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHMul.hMul (φ x) c)     (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.cubeAvg φ) c)",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_nonneg": "∀ {n : Nat} {φ : (Fin n → Bool) → Real},   (∀ (x : Fin n → Bool), Real.instLE.le 0 (φ x)) → Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.cubeAvg φ)",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_mono": "∀ {n : Nat} {φ ψ : (Fin n → Bool) → Real},   (∀ (x : Fin n → Bool), Real.instLE.le (φ x) (ψ x)) →     Real.instLE.le (WeinbergerShayevitzQuadraticLoss.cubeAvg φ) (WeinbergerShayevitzQuadraticLoss.cubeAvg ψ)",
+      "WeinbergerShayevitzQuadraticLoss.abs_cubeAvg_le": "∀ {n : Nat} (φ : (Fin n → Bool) → Real),   Real.instLE.le (abs (WeinbergerShayevitzQuadraticLoss.cubeAvg φ))     (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => abs (φ x))",
+      "WeinbergerShayevitzQuadraticLoss.abs_cubeAvg_le_one": "∀ {n : Nat} {φ : (Fin n → Bool) → Real},   WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →     Real.instLE.le (abs (WeinbergerShayevitzQuadraticLoss.cubeAvg φ)) 1",
+      "WeinbergerShayevitzQuadraticLoss.sum_cube_succ": "∀ {n : Nat} (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real),   Eq (Finset.univ.sum fun x => φ x)     (instHAdd.hAdd (Finset.univ.sum fun z => φ (Fin.cons Bool.true z))       (Finset.univ.sum fun z => φ (Fin.cons Bool.false z)))",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_succ": "∀ {n : Nat} (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real),   Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg φ)     (instHDiv.hDiv       (instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.cubeAvg fun z => φ (Fin.cons Bool.true z))         (WeinbergerShayevitzQuadraticLoss.cubeAvg fun z => φ (Fin.cons Bool.false z)))       2)",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_splitA": "∀ {n : Nat} (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real),   Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitA φ))     (WeinbergerShayevitzQuadraticLoss.cubeAvg φ)",
+      "WeinbergerShayevitzQuadraticLoss.splitA_add_splitB": "∀ {n : Nat} (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real) (z : Fin n → Bool),   Eq (instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.splitA φ z) (WeinbergerShayevitzQuadraticLoss.splitB φ z))     (φ (Fin.cons Bool.true z))",
+      "WeinbergerShayevitzQuadraticLoss.splitA_sub_splitB": "∀ {n : Nat} (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real) (z : Fin n → Bool),   Eq (instHSub.hSub (WeinbergerShayevitzQuadraticLoss.splitA φ z) (WeinbergerShayevitzQuadraticLoss.splitB φ z))     (φ (Fin.cons Bool.false z))",
+      "WeinbergerShayevitzQuadraticLoss.abs_avg_add_splitB_le_one": "∀ {n : Nat} {φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real},   WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →     Real.instLE.le       (abs         (instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.cubeAvg φ)           (WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ))))       1",
+      "WeinbergerShayevitzQuadraticLoss.abs_avg_sub_splitB_le_one": "∀ {n : Nat} {φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real},   WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →     Real.instLE.le       (abs         (instHSub.hSub (WeinbergerShayevitzQuadraticLoss.cubeAvg φ)           (WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ))))       1",
+      "WeinbergerShayevitzQuadraticLoss.isBoundedTable_child": "∀ {n : Nat} {φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real},   WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →     ∀ {c : Real},       Real.instLE.le (abs c) 1 →         WeinbergerShayevitzQuadraticLoss.IsBoundedTable fun z =>           instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.splitA φ z)             (instHMul.hMul c (WeinbergerShayevitzQuadraticLoss.splitB φ z))",
+      "WeinbergerShayevitzQuadraticLoss.isBoundedTable_convex": "∀ {n : Nat} {φ ψ : (Fin n → Bool) → Real},   WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →     WeinbergerShayevitzQuadraticLoss.IsBoundedTable ψ →       ∀ {t : Real},         Real.instLE.le 0 t →           Real.instLE.le t 1 →             WeinbergerShayevitzQuadraticLoss.IsBoundedTable fun x =>               instHAdd.hAdd (instHMul.hMul t (φ x)) (instHMul.hMul (instHSub.hSub 1 t) (ψ x))",
+      "WeinbergerShayevitzQuadraticLoss.recGain_const": "∀ (r : Real) {n : Nat} (c : Real), Eq (WeinbergerShayevitzQuadraticLoss.recGain r fun x => c) 0",
+      "WeinbergerShayevitzQuadraticLoss.quad_perspective_add": "∀ {u₁ u₂ d₁ d₂ : Real},   Real.instLE.le 0 u₁ →     Real.instLE.le 0 u₂ →       (Eq u₁ 0 → Eq d₁ 0) →         (Eq u₂ 0 → Eq d₂ 0) →           Real.instLE.le (instHDiv.hDiv (instHPow.hPow (instHAdd.hAdd d₁ d₂) 2) (instHAdd.hAdd u₁ u₂))             (instHAdd.hAdd (instHDiv.hDiv (instHPow.hPow d₁ 2) u₁) (instHDiv.hDiv (instHPow.hPow d₂ 2) u₂))",
+      "WeinbergerShayevitzQuadraticLoss.quad_perspective_convex": "∀ {u₁ u₂ d₁ d₂ t : Real},   Real.instLE.le 0 u₁ →     Real.instLE.le 0 u₂ →       (Eq u₁ 0 → Eq d₁ 0) →         (Eq u₂ 0 → Eq d₂ 0) →           Real.instLE.le 0 t →             Real.instLE.le t 1 →               Real.instLE.le                 (instHDiv.hDiv                   (instHPow.hPow (instHAdd.hAdd (instHMul.hMul t d₁) (instHMul.hMul (instHSub.hSub 1 t) d₂)) 2)                   (instHAdd.hAdd (instHMul.hMul t u₁) (instHMul.hMul (instHSub.hSub 1 t) u₂)))                 (instHAdd.hAdd (instHMul.hMul t (instHDiv.hDiv (instHPow.hPow d₁ 2) u₁))                   (instHMul.hMul (instHSub.hSub 1 t) (instHDiv.hDiv (instHPow.hPow d₂ 2) u₂)))",
+      "WeinbergerShayevitzQuadraticLoss.stepJ_eq_half_sum": "∀ {m d : Real},   Real.instLE.le (abs (instHAdd.hAdd m d)) 1 →     Real.instLE.le (abs (instHSub.hSub m d)) 1 →       Eq (WeinbergerShayevitzQuadraticLoss.stepJ m d)         (instHDiv.hDiv           (instHAdd.hAdd (instHDiv.hDiv (instHPow.hPow d 2) (instHAdd.hAdd 1 m))             (instHDiv.hDiv (instHPow.hPow d 2) (instHSub.hSub 1 m)))           2)",
+      "WeinbergerShayevitzQuadraticLoss.stepJ_convex": "∀ {m₁ d₁ m₂ d₂ t : Real},   Real.instLE.le (abs (instHAdd.hAdd m₁ d₁)) 1 →     Real.instLE.le (abs (instHSub.hSub m₁ d₁)) 1 →       Real.instLE.le (abs (instHAdd.hAdd m₂ d₂)) 1 →         Real.instLE.le (abs (instHSub.hSub m₂ d₂)) 1 →           Real.instLE.le 0 t →             Real.instLE.le t 1 →               Real.instLE.le                 (WeinbergerShayevitzQuadraticLoss.stepJ                   (instHAdd.hAdd (instHMul.hMul t m₁) (instHMul.hMul (instHSub.hSub 1 t) m₂))                   (instHAdd.hAdd (instHMul.hMul t d₁) (instHMul.hMul (instHSub.hSub 1 t) d₂)))                 (instHAdd.hAdd (instHMul.hMul t (WeinbergerShayevitzQuadraticLoss.stepJ m₁ d₁))                   (instHMul.hMul (instHSub.hSub 1 t) (WeinbergerShayevitzQuadraticLoss.stepJ m₂ d₂)))",
+      "WeinbergerShayevitzQuadraticLoss.recGain_convex": "∀ {r : Real},   Real.instLE.le (abs r) 1 →     ∀ {n : Nat} {φ ψ : (Fin n → Bool) → Real},       WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →         WeinbergerShayevitzQuadraticLoss.IsBoundedTable ψ →           ∀ {t : Real},             Real.instLE.le 0 t →               Real.instLE.le t 1 →                 Real.instLE.le                   (WeinbergerShayevitzQuadraticLoss.recGain r fun x =>                     instHAdd.hAdd (instHMul.hMul t (φ x)) (instHMul.hMul (instHSub.hSub 1 t) (ψ x)))                   (instHAdd.hAdd (instHMul.hMul t (WeinbergerShayevitzQuadraticLoss.recGain r φ))                     (instHMul.hMul (instHSub.hSub 1 t) (WeinbergerShayevitzQuadraticLoss.recGain r ψ)))",
+      "WeinbergerShayevitzQuadraticLoss.stepJ_le_two_sqrt_diff": "∀ {m d : Real},   Real.instLE.le (abs (instHAdd.hAdd m d)) 1 →     Real.instLE.le (abs (instHSub.hSub m d)) 1 →       Real.instLE.le (WeinbergerShayevitzQuadraticLoss.stepJ m d)         (instHSub.hSub (instHMul.hMul 2 (instHSub.hSub 1 (instHPow.hPow m 2)).sqrt)           (instHAdd.hAdd (instHSub.hSub 1 (instHPow.hPow (instHAdd.hAdd m d) 2)).sqrt             (instHSub.hSub 1 (instHPow.hPow (instHSub.hSub m d) 2)).sqrt))",
+      "WeinbergerShayevitzQuadraticLoss.stepJ_nonneg": "∀ {m d : Real}, Real.instLE.le (abs m) 1 → Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.stepJ m d)",
+      "WeinbergerShayevitzQuadraticLoss.recGain_nonneg": "∀ {r : Real},   Real.instLE.le (abs r) 1 →     ∀ {n : Nat} {φ : (Fin n → Bool) → Real},       WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →         Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.recGain r φ)",
+      "WeinbergerShayevitzQuadraticLoss.recGain_le_two_sqrt_var": "∀ {r : Real},   Real.instLE.le (abs r) 1 →     ∀ {n : Nat} {φ : (Fin n → Bool) → Real},       WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →         Real.instLE.le (WeinbergerShayevitzQuadraticLoss.recGain r φ)           (instHMul.hMul 2 (instHSub.hSub 1 (instHPow.hPow (WeinbergerShayevitzQuadraticLoss.cubeAvg φ) 2)).sqrt)",
+      "WeinbergerShayevitzQuadraticLoss.recGain_le_two": "∀ {r : Real},   Real.instLE.le (abs r) 1 →     ∀ {n : Nat} {φ : (Fin n → Bool) → Real},       WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →         Real.instLE.le (WeinbergerShayevitzQuadraticLoss.recGain r φ) 2",
+      "WeinbergerShayevitzQuadraticLoss.recT_nonneg": "∀ (r : Real) {n : Nat} (φ : (Fin n → Bool) → Real), Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.recT r φ)",
+      "WeinbergerShayevitzQuadraticLoss.recT_smul": "∀ (r : Real) {n : Nat} (c : Real) (φ : (Fin n → Bool) → Real),   Eq (WeinbergerShayevitzQuadraticLoss.recT r fun x => instHMul.hMul c (φ x))     (instHMul.hMul (instHPow.hPow c 2) (WeinbergerShayevitzQuadraticLoss.recT r φ))",
+      "WeinbergerShayevitzQuadraticLoss.recT_parallelogram": "∀ (r : Real) {n : Nat} (φ ψ : (Fin n → Bool) → Real),   Eq     (instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.recT r fun x => instHAdd.hAdd (φ x) (ψ x))       (WeinbergerShayevitzQuadraticLoss.recT r fun x => instHSub.hSub (φ x) (ψ x)))     (instHAdd.hAdd (instHMul.hMul 2 (WeinbergerShayevitzQuadraticLoss.recT r φ))       (instHMul.hMul 2 (WeinbergerShayevitzQuadraticLoss.recT r ψ)))",
+      "WeinbergerShayevitzQuadraticLoss.recT_split": "∀ (r : Real) {n : Nat} (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real),   Eq (WeinbergerShayevitzQuadraticLoss.recT r φ)     (instHAdd.hAdd       (instHAdd.hAdd         (instHPow.hPow (WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ)) 2)         (WeinbergerShayevitzQuadraticLoss.recT r (WeinbergerShayevitzQuadraticLoss.splitA φ)))       (instHMul.hMul (instHPow.hPow r 2)         (WeinbergerShayevitzQuadraticLoss.recT r (WeinbergerShayevitzQuadraticLoss.splitB φ))))",
+      "WeinbergerShayevitzQuadraticLoss.tableVar_nonneg": "∀ {n : Nat} (φ : (Fin n → Bool) → Real), Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.tableVar φ)",
+      "WeinbergerShayevitzQuadraticLoss.tableVar_succ": "∀ {n : Nat} (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real),   Eq (WeinbergerShayevitzQuadraticLoss.tableVar φ)     (instHAdd.hAdd       (instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.tableVar (WeinbergerShayevitzQuadraticLoss.splitA φ))         (instHPow.hPow (WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ)) 2))       (WeinbergerShayevitzQuadraticLoss.tableVar (WeinbergerShayevitzQuadraticLoss.splitB φ)))",
+      "WeinbergerShayevitzQuadraticLoss.deg1Coeff_zero": "∀ {n : Nat} (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real),   Eq (WeinbergerShayevitzQuadraticLoss.deg1Coeff φ 0)     (WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ))",
+      "WeinbergerShayevitzQuadraticLoss.deg1Coeff_succ": "∀ {n : Nat} (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real) (i : Fin n),   Eq (WeinbergerShayevitzQuadraticLoss.deg1Coeff φ i.succ)     (WeinbergerShayevitzQuadraticLoss.deg1Coeff (WeinbergerShayevitzQuadraticLoss.splitA φ) i)",
+      "WeinbergerShayevitzQuadraticLoss.deg1Weight_succ": "∀ {n : Nat} (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real),   Eq (WeinbergerShayevitzQuadraticLoss.deg1Weight φ)     (instHAdd.hAdd       (instHPow.hPow (WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ)) 2)       (WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.splitA φ)))",
+      "WeinbergerShayevitzQuadraticLoss.deg1Weight_le_tableVar": "∀ {n : Nat} (φ : (Fin n → Bool) → Real),   Real.instLE.le (WeinbergerShayevitzQuadraticLoss.deg1Weight φ) (WeinbergerShayevitzQuadraticLoss.tableVar φ)",
+      "WeinbergerShayevitzQuadraticLoss.recT_le_tableVar": "∀ {r : Real},   Real.instLE.le (abs r) 1 →     ∀ {n : Nat} (φ : (Fin n → Bool) → Real),       Real.instLE.le (WeinbergerShayevitzQuadraticLoss.recT r φ) (WeinbergerShayevitzQuadraticLoss.tableVar φ)",
+      "WeinbergerShayevitzQuadraticLoss.recT_le_deg1_add_sq_rem": "∀ {r : Real},   Real.instLE.le (abs r) 1 →     ∀ {n : Nat} (φ : (Fin n → Bool) → Real),       Real.instLE.le (WeinbergerShayevitzQuadraticLoss.recT r φ)         (instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.deg1Weight φ)           (instHMul.hMul (instHPow.hPow r 2)             (instHSub.hSub (WeinbergerShayevitzQuadraticLoss.tableVar φ)               (WeinbergerShayevitzQuadraticLoss.deg1Weight φ))))",
+      "WeinbergerShayevitzQuadraticLoss.recGain_le_denom_control": "∀ {r μ t : Real},   Real.instLE.le (abs r) 1 →     Real.instLE.le (abs μ) 1 →       Real.instLT.lt 0 t →         Real.instLT.lt 0 (instHSub.hSub (instHSub.hSub 1 (instHPow.hPow μ 2)) (instHMul.hMul 2 t)) →           ∀ {n : Nat} {φ : (Fin n → Bool) → Real},             WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →               Real.instLE.le (WeinbergerShayevitzQuadraticLoss.recGain r φ)                 (instHAdd.hAdd                   (instHDiv.hDiv (WeinbergerShayevitzQuadraticLoss.recT r φ)                     (instHSub.hSub (instHSub.hSub 1 (instHPow.hPow μ 2)) (instHMul.hMul 2 t)))                   (instHDiv.hDiv                     (instHMul.hMul 2                       (instHAdd.hAdd (instHPow.hPow (instHSub.hSub (WeinbergerShayevitzQuadraticLoss.cubeAvg φ) μ) 2)                         (instHMul.hMul (instHPow.hPow r 2) (WeinbergerShayevitzQuadraticLoss.recT r φ))))                     (instHPow.hPow t 2)))",
+      "WeinbergerShayevitzQuadraticLoss.bscBit": "Real → Bool → Bool → Real",
+      "WeinbergerShayevitzQuadraticLoss.softJointProb": "Real → {n : Nat} → ((Fin n → Bool) → Real) → (Fin n → Bool) → (Fin n → Bool) → Bool → Real",
+      "WeinbergerShayevitzQuadraticLoss.softPrefixProb": "Real → {n : Nat} → ((Fin n → Bool) → Real) → (i : Fin n) → (Fin i.val → Bool) → Bool → Real",
+      "WeinbergerShayevitzQuadraticLoss.softPrefixDiff": "Real → {n : Nat} → ((Fin n → Bool) → Real) → (i : Fin n) → (Fin i.val → Bool) → Bool → Real",
+      "WeinbergerShayevitzQuadraticLoss.softGain": "Real → {n : Nat} → ((Fin n → Bool) → Real) → Real",
+      "WeinbergerShayevitzQuadraticLoss.restrictCoord": "{n : Nat} → Fin (instHAdd.hAdd n 1) → Bool → ((Fin (instHAdd.hAdd n 1) → Bool) → Real) → (Fin n → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.bscBit_nonneg": "∀ {α : Real},   Real.instLE.le 0 α →     Real.instLE.le α 1 → ∀ (x y : Bool), Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.bscBit α x y)",
+      "WeinbergerShayevitzQuadraticLoss.bscBit_sum_y": "∀ (α : Real) (x : Bool),   Eq     (instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.bscBit α x Bool.true)       (WeinbergerShayevitzQuadraticLoss.bscBit α x Bool.false))     1",
+      "WeinbergerShayevitzQuadraticLoss.bscBit_sum_x": "∀ (α : Real) (y : Bool),   Eq     (instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.bscBit α Bool.true y)       (WeinbergerShayevitzQuadraticLoss.bscBit α Bool.false y))     1",
+      "WeinbergerShayevitzQuadraticLoss.bscBit_corr": "∀ (r : Real) (x y : Bool),   Eq (WeinbergerShayevitzQuadraticLoss.bscBit (instHDiv.hDiv (instHSub.hSub 1 r) 2) x y)     (instHDiv.hDiv       (instHAdd.hAdd 1         (instHMul.hMul (instHMul.hMul r (WeinbergerShayevitzQuadraticLoss.bitSign x))           (WeinbergerShayevitzQuadraticLoss.bitSign y)))       2)",
+      "WeinbergerShayevitzQuadraticLoss.bscBit_sum_y_sign": "∀ (α : Real) (x : Bool),   Eq     (instHAdd.hAdd       (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.bscBit α x Bool.true)         (WeinbergerShayevitzQuadraticLoss.bitSign Bool.true))       (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.bscBit α x Bool.false)         (WeinbergerShayevitzQuadraticLoss.bitSign Bool.false)))     (instHMul.hMul (instHSub.hSub 1 (instHMul.hMul 2 α)) (WeinbergerShayevitzQuadraticLoss.bitSign x))",
+      "WeinbergerShayevitzQuadraticLoss.bscWeight_nonneg": "∀ {α : Real},   Real.instLE.le 0 α →     Real.instLE.le α 1 →       ∀ {n : Nat} (x y : Fin n → Bool), Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.bscWeight α x y)",
+      "WeinbergerShayevitzQuadraticLoss.jointProb_nonneg": "∀ {α : Real},   Real.instLE.le 0 α →     Real.instLE.le α 1 →       ∀ {n : Nat} (x y : Fin n → Bool), Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.jointProb α x y)",
+      "WeinbergerShayevitzQuadraticLoss.bscWeight_succ": "∀ (α : Real) {n : Nat} (x0 y0 : Bool) (z w : Fin n → Bool),   Eq (WeinbergerShayevitzQuadraticLoss.bscWeight α (Fin.cons x0 z) (Fin.cons y0 w))     (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.bscBit α x0 y0) (WeinbergerShayevitzQuadraticLoss.bscWeight α z w))",
+      "WeinbergerShayevitzQuadraticLoss.bscWeight_insertNth": "∀ (α : Real) {n : Nat} (j : Fin (instHAdd.hAdd n 1)) (x0 y0 : Bool) (z w : Fin n → Bool),   Eq (WeinbergerShayevitzQuadraticLoss.bscWeight α (j.insertNth x0 z) (j.insertNth y0 w))     (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.bscBit α x0 y0) (WeinbergerShayevitzQuadraticLoss.bscWeight α z w))",
+      "WeinbergerShayevitzQuadraticLoss.sum_bscWeight_y": "∀ (α : Real) {n : Nat} (x : Fin n → Bool),   Eq (Finset.univ.sum fun y => WeinbergerShayevitzQuadraticLoss.bscWeight α x y) 1",
+      "WeinbergerShayevitzQuadraticLoss.sum_jointProb_xy": "∀ (α : Real) {n : Nat},   Eq (Finset.univ.sum fun x => Finset.univ.sum fun y => WeinbergerShayevitzQuadraticLoss.jointProb α x y) 1",
+      "WeinbergerShayevitzQuadraticLoss.sum_cube_insertNth": "∀ {n : Nat} (j : Fin (instHAdd.hAdd n 1)) (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real),   Eq (Finset.univ.sum fun x => φ x)     (instHAdd.hAdd (Finset.univ.sum fun z => φ (j.insertNth Bool.true z))       (Finset.univ.sum fun z => φ (j.insertNth Bool.false z)))",
+      "WeinbergerShayevitzQuadraticLoss.sum_partition_prefix_advice": "∀ {n : Nat} (f : (Fin n → Bool) → Bool) (i : Fin n) (F : (Fin n → Bool) → (Fin n → Bool) → Real),   Eq (Finset.univ.sum fun x => Finset.univ.sum fun y => F x y)     (Finset.univ.sum fun pre =>       Finset.univ.sum fun b =>         Finset.univ.sum fun x =>           Finset.univ.sum fun y => ite (And (Eq (f x) b) (∀ (j : Fin i.val), Eq (y ⟨j.val, ⋯⟩) (pre j))) (F x y) 0)",
+      "WeinbergerShayevitzQuadraticLoss.prefixAdviceProb_nonneg": "∀ {α : Real},   Real.instLE.le 0 α →     Real.instLE.le α 1 →       ∀ {n : Nat} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin i.val → Bool) (b : Bool),         Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b)",
+      "WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb_nonneg": "∀ {α : Real},   Real.instLE.le 0 α →     Real.instLE.le α 1 →       ∀ {n : Nat} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin i.val → Bool) (b : Bool),         Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b)",
+      "WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb_le": "∀ {α : Real},   Real.instLE.le 0 α →     Real.instLE.le α 1 →       ∀ {n : Nat} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin i.val → Bool) (b : Bool),         Real.instLE.le (WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b)           (WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b)",
+      "WeinbergerShayevitzQuadraticLoss.bucket_sq_err_eq": "∀ {α : Real} {n : Nat} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin i.val → Bool) (b : Bool) (c : Real),   Eq     (Finset.univ.sum fun x =>       Finset.univ.sum fun y =>         ite (And (Eq (f x) b) (∀ (j : Fin i.val), Eq (y ⟨j.val, ⋯⟩) (pre j)))           (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.jointProb α x y)             (instHPow.hPow (instHSub.hSub (WeinbergerShayevitzQuadraticLoss.bitVal (y i)) c) 2))           0)     (instHAdd.hAdd       (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b)         (instHPow.hPow (instHSub.hSub 1 c) 2))       (instHMul.hMul         (instHSub.hSub (WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b)           (WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b))         (instHPow.hPow c 2)))",
+      "WeinbergerShayevitzQuadraticLoss.seqPredError_decomp": "∀ {α : Real},   Real.instLE.le 0 α →     Real.instLE.le α 1 →       ∀ {n : Nat} (f : (Fin n → Bool) → Bool) (q : (i : Fin n) → (Fin i.val → Bool) → Bool → Real),         Eq (WeinbergerShayevitzQuadraticLoss.seqPredError α f q)           (instHAdd.hAdd             (Finset.univ.sum fun i =>               Finset.univ.sum fun pre =>                 Finset.univ.sum fun b =>                   instHMul.hMul                     (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b)                       (WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b))                     (instHSub.hSub 1 (WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b)))             (Finset.univ.sum fun i =>               Finset.univ.sum fun pre =>                 Finset.univ.sum fun b =>                   instHMul.hMul (WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b)                     (instHPow.hPow                       (instHSub.hSub (q i pre b) (WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b)) 2)))",
+      "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form": "∀ {n : Nat} (α : Real),   Real.instLE.le 0 α →     Real.instLE.le α 1 →       ∀ (f : (Fin n → Bool) → Bool),         And           (Eq (WeinbergerShayevitzQuadraticLoss.smse α f)             (Finset.univ.sum fun i =>               Finset.univ.sum fun pre =>                 Finset.univ.sum fun b =>                   instHMul.hMul                     (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b)                       (WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b))                     (instHSub.hSub 1 (WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b))))           (∀ (q : (i : Fin n) → (Fin i.val → Bool) → Bool → Real),             Real.instLE.le (WeinbergerShayevitzQuadraticLoss.smse α f)               (WeinbergerShayevitzQuadraticLoss.seqPredError α f q))",
+      "WeinbergerShayevitzQuadraticLoss.softJointProb_boolToSign": "∀ (α : Real) {n : Nat} (f : (Fin n → Bool) → Bool) (x y : Fin n → Bool) (b : Bool),   Eq (WeinbergerShayevitzQuadraticLoss.softJointProb α (WeinbergerShayevitzQuadraticLoss.boolToSign f) x y b)     (ite (Eq (f x) b) (WeinbergerShayevitzQuadraticLoss.jointProb α x y) 0)",
+      "WeinbergerShayevitzQuadraticLoss.softPrefixProb_boolToSign": "∀ (α : Real) {n : Nat} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin i.val → Bool) (b : Bool),   Eq (WeinbergerShayevitzQuadraticLoss.softPrefixProb α (WeinbergerShayevitzQuadraticLoss.boolToSign f) i pre b)     (WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b)",
+      "WeinbergerShayevitzQuadraticLoss.softPrefixDiff_boolToSign": "∀ (α : Real) {n : Nat} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin i.val → Bool) (b : Bool),   Eq (WeinbergerShayevitzQuadraticLoss.softPrefixDiff α (WeinbergerShayevitzQuadraticLoss.boolToSign f) i pre b)     (instHSub.hSub (instHMul.hMul 2 (WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b))       (WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b))",
+      "WeinbergerShayevitzQuadraticLoss.sum_prefixAdviceProb_eq_one": "∀ (α : Real) {n : Nat} (f : (Fin n → Bool) → Bool) (i : Fin n),   Eq (Finset.univ.sum fun pre => Finset.univ.sum fun b => WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b)     1",
+      "WeinbergerShayevitzQuadraticLoss.sub_four_smse_eq_softGain": "∀ {n : Nat} (α : Real),   Real.instLE.le 0 α →     Real.instLE.le α 1 →       ∀ (f : (Fin n → Bool) → Bool),         Eq (instHSub.hSub n.cast (instHMul.hMul 4 (WeinbergerShayevitzQuadraticLoss.smse α f)))           (WeinbergerShayevitzQuadraticLoss.softGain α (WeinbergerShayevitzQuadraticLoss.boolToSign f))",
+      "WeinbergerShayevitzQuadraticLoss.softPrefixProb_zero": "∀ {n : Nat} (r : Real) (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real) (pre : Fin (Fin.val 0) → Bool) (b : Bool),   Eq (WeinbergerShayevitzQuadraticLoss.softPrefixProb (instHDiv.hDiv (instHSub.hSub 1 r) 2) φ 0 pre b)     (instHDiv.hDiv       (instHAdd.hAdd 1         (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.bitSign b) (WeinbergerShayevitzQuadraticLoss.cubeAvg φ)))       2)",
+      "WeinbergerShayevitzQuadraticLoss.softPrefixDiff_zero": "∀ {n : Nat} (r : Real) (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real) (pre : Fin (Fin.val 0) → Bool) (b : Bool),   Eq (WeinbergerShayevitzQuadraticLoss.softPrefixDiff (instHDiv.hDiv (instHSub.hSub 1 r) 2) φ 0 pre b)     (instHDiv.hDiv       (instHMul.hMul (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.bitSign b) r)         (WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ)))       2)",
+      "WeinbergerShayevitzQuadraticLoss.softPrefixProb_succ": "∀ {n : Nat} (r : Real) (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real) (k : Fin n) (y0 : Bool) (pre' : Fin k.val → Bool)   (b : Bool),   Eq     (WeinbergerShayevitzQuadraticLoss.softPrefixProb (instHDiv.hDiv (instHSub.hSub 1 r) 2) φ k.succ (Fin.cons y0 pre')       b)     (instHMul.hMul (1 / 2)       (WeinbergerShayevitzQuadraticLoss.softPrefixProb (instHDiv.hDiv (instHSub.hSub 1 r) 2)         (fun z =>           instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.splitA φ z)             (instHMul.hMul (instHMul.hMul r (WeinbergerShayevitzQuadraticLoss.bitSign y0))               (WeinbergerShayevitzQuadraticLoss.splitB φ z)))         k pre' b))",
+      "WeinbergerShayevitzQuadraticLoss.softPrefixDiff_succ": "∀ {n : Nat} (r : Real) (φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real) (k : Fin n) (y0 : Bool) (pre' : Fin k.val → Bool)   (b : Bool),   Eq     (WeinbergerShayevitzQuadraticLoss.softPrefixDiff (instHDiv.hDiv (instHSub.hSub 1 r) 2) φ k.succ (Fin.cons y0 pre')       b)     (instHMul.hMul (1 / 2)       (WeinbergerShayevitzQuadraticLoss.softPrefixDiff (instHDiv.hDiv (instHSub.hSub 1 r) 2)         (fun z =>           instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.splitA φ z)             (instHMul.hMul (instHMul.hMul r (WeinbergerShayevitzQuadraticLoss.bitSign y0))               (WeinbergerShayevitzQuadraticLoss.splitB φ z)))         k pre' b))",
+      "WeinbergerShayevitzQuadraticLoss.softGain_eq_sq_mul_recGain": "∀ {r : Real},   Real.instLE.le (abs r) 1 →     ∀ {n : Nat} {φ : (Fin n → Bool) → Real},       WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →         Eq (WeinbergerShayevitzQuadraticLoss.softGain (instHDiv.hDiv (instHSub.hSub 1 r) 2) φ)           (instHMul.hMul (instHPow.hPow r 2) (WeinbergerShayevitzQuadraticLoss.recGain r φ))",
+      "WeinbergerShayevitzQuadraticLoss.sub_four_smse_eq_sq_mul_recGain": "∀ {n : Nat} (f : (Fin n → Bool) → Bool) {r : Real},   Real.instLE.le (abs r) 1 →     Eq       (instHSub.hSub n.cast         (instHMul.hMul 4 (WeinbergerShayevitzQuadraticLoss.smse (instHDiv.hDiv (instHSub.hSub 1 r) 2) f)))       (instHMul.hMul (instHPow.hPow r 2)         (WeinbergerShayevitzQuadraticLoss.recGain r (WeinbergerShayevitzQuadraticLoss.boolToSign f)))",
+      "WeinbergerShayevitzQuadraticLoss.normGain_eq_recGain": "∀ {n : Nat} (f : (Fin n → Bool) → Bool) {r : Real},   Real.instLT.lt 0 r →     Real.instLE.le r 1 →       Eq (WeinbergerShayevitzQuadraticLoss.normGain r f)         (WeinbergerShayevitzQuadraticLoss.recGain r (WeinbergerShayevitzQuadraticLoss.boolToSign f))",
+      "WeinbergerShayevitzQuadraticLoss.recGain_signedDictator": "∀ (r : Real) {n : Nat} (j : Fin n) (σ : Bool),   Eq     (WeinbergerShayevitzQuadraticLoss.recGain r       (WeinbergerShayevitzQuadraticLoss.boolToSign (WeinbergerShayevitzQuadraticLoss.signedDictator σ j)))     1",
+      "WeinbergerShayevitzQuadraticLoss.smse_dictator": "∀ {n : Nat} (j : Fin n) (σ : Bool) (α : Real),   Real.instLE.le 0 α →     Real.instLE.le α 1 →       Eq (WeinbergerShayevitzQuadraticLoss.smse α (WeinbergerShayevitzQuadraticLoss.signedDictator σ j))         (instHDiv.hDiv (instHSub.hSub n.cast (instHPow.hPow (instHSub.hSub 1 (instHMul.hMul 2 α)) 2)) 4)",
+      "WeinbergerShayevitzQuadraticLoss.recGain_maj3": "∀ {n : Nat} (hn : instLENat.le 3 n) {r : Real},   Real.instLE.le (abs r) 1 →     Eq       (WeinbergerShayevitzQuadraticLoss.recGain r         (WeinbergerShayevitzQuadraticLoss.boolToSign (WeinbergerShayevitzQuadraticLoss.maj3 hn)))       (instHAdd.hAdd (instHAdd.hAdd (1 / 4) (instHDiv.hDiv 1 (instHSub.hSub 4 (instHPow.hPow r 2))))         (instHDiv.hDiv (instHAdd.hAdd (instHAdd.hAdd 2 (instHPow.hPow r 2)) (instHPow.hPow r 4)) 8))",
+      "WeinbergerShayevitzQuadraticLoss.smse_maj3": "∀ {n : Nat} (hn : instLENat.le 3 n) (α : Real),   Real.instLE.le 0 α →     Real.instLE.le α 1 →       have u := instHPow.hPow (instHSub.hSub 1 (instHMul.hMul 2 α)) 2;       Eq (WeinbergerShayevitzQuadraticLoss.smse α (WeinbergerShayevitzQuadraticLoss.maj3 hn))         (instHDiv.hDiv           (instHSub.hSub n.cast             (instHMul.hMul u               (instHAdd.hAdd (instHAdd.hAdd (1 / 4) (instHDiv.hDiv 1 (instHSub.hSub 4 u)))                 (instHDiv.hDiv (instHAdd.hAdd (instHAdd.hAdd 2 u) (instHPow.hPow u 2)) 8))))           4)",
+      "WeinbergerShayevitzQuadraticLoss.softJointProb_nonneg": "∀ {α : Real},   Real.instLE.le 0 α →     Real.instLE.le α 1 →       ∀ {n : Nat} {φ : (Fin n → Bool) → Real},         WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →           ∀ (x y : Fin n → Bool) (b : Bool), Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.softJointProb α φ x y b)",
+      "WeinbergerShayevitzQuadraticLoss.sum_softPrefixProb_eq_one": "∀ (α : Real) {n : Nat} (φ : (Fin n → Bool) → Real) (i : Fin n),   Eq (Finset.univ.sum fun pre => Finset.univ.sum fun b => WeinbergerShayevitzQuadraticLoss.softPrefixProb α φ i pre b) 1",
+      "WeinbergerShayevitzQuadraticLoss.softGain_coord_term_le": "∀ {n : Nat} (j : Fin (instHAdd.hAdd n 1)) {r : Real},   Real.instLE.le (abs r) 1 →     ∀ {φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real},       WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →         Real.instLE.le           (Finset.univ.sum fun pre =>             Finset.univ.sum fun b =>               instHDiv.hDiv                 (instHPow.hPow                   (WeinbergerShayevitzQuadraticLoss.softPrefixDiff (instHDiv.hDiv (instHSub.hSub 1 r) 2) φ j pre b) 2)                 (WeinbergerShayevitzQuadraticLoss.softPrefixProb (instHDiv.hDiv (instHSub.hSub 1 r) 2) φ j pre b))           (instHPow.hPow r 2)",
+      "WeinbergerShayevitzQuadraticLoss.softGain_le_add_restrict": "∀ {n : Nat} (j : Fin (instHAdd.hAdd n 1)) {r : Real},   Real.instLE.le (abs r) 1 →     ∀ {φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real},       WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →         Real.instLE.le (WeinbergerShayevitzQuadraticLoss.softGain (instHDiv.hDiv (instHSub.hSub 1 r) 2) φ)           (instHAdd.hAdd (instHPow.hPow r 2)             (instHDiv.hDiv               (instHAdd.hAdd                 (WeinbergerShayevitzQuadraticLoss.softGain (instHDiv.hDiv (instHSub.hSub 1 r) 2)                   (WeinbergerShayevitzQuadraticLoss.restrictCoord j Bool.true φ))                 (WeinbergerShayevitzQuadraticLoss.softGain (instHDiv.hDiv (instHSub.hSub 1 r) 2)                   (WeinbergerShayevitzQuadraticLoss.restrictCoord j Bool.false φ)))               2))",
+      "WeinbergerShayevitzQuadraticLoss.recGain_le_one_add_restrict": "∀ {n : Nat} (j : Fin (instHAdd.hAdd n 1)) {s : Real},   Real.instLT.lt 0 s →     Real.instLE.le s 1 →       ∀ {φ : (Fin (instHAdd.hAdd n 1) → Bool) → Real},         WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →           Real.instLE.le (WeinbergerShayevitzQuadraticLoss.recGain s φ)             (instHAdd.hAdd 1               (instHDiv.hDiv                 (instHAdd.hAdd                   (WeinbergerShayevitzQuadraticLoss.recGain s                     (WeinbergerShayevitzQuadraticLoss.restrictCoord j Bool.true φ))                   (WeinbergerShayevitzQuadraticLoss.recGain s                     (WeinbergerShayevitzQuadraticLoss.restrictCoord j Bool.false φ)))                 2))",
+      "WeinbergerShayevitzQuadraticLoss.linForm": "{n : Nat} → (Fin n → Real) → (Fin n → Bool) → Real",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_sq_mul_le": "∀ {n : Nat} (u v : (Fin n → Bool) → Real),   Real.instLE.le (instHPow.hPow (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHMul.hMul (u x) (v x)) 2)     (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHPow.hPow (u x) 2)       (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHPow.hPow (v x) 2))",
+      "WeinbergerShayevitzQuadraticLoss.linForm_succ": "∀ {n : Nat} (a : Fin (instHAdd.hAdd n 1) → Real) (b : Bool) (z : Fin n → Bool),   Eq (WeinbergerShayevitzQuadraticLoss.linForm a (Fin.cons b z))     (instHAdd.hAdd (instHMul.hMul (a 0) (WeinbergerShayevitzQuadraticLoss.bitSign b))       (WeinbergerShayevitzQuadraticLoss.linForm (fun i => a i.succ) z))",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_eq_zero": "∀ {n : Nat} (a : Fin n → Real),   Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.linForm a)) 0",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_sq": "∀ {n : Nat} (a : Fin n → Real),   Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHPow.hPow (WeinbergerShayevitzQuadraticLoss.linForm a x) 2)     (Finset.univ.sum fun i => instHPow.hPow (a i) 2)",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_cube": "∀ {n : Nat} (a : Fin n → Real),   Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHPow.hPow (WeinbergerShayevitzQuadraticLoss.linForm a x) 3)     0",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_four": "∀ {n : Nat} (a : Fin n → Real),   Eq (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHPow.hPow (WeinbergerShayevitzQuadraticLoss.linForm a x) 4)     (instHSub.hSub (instHMul.hMul 3 (instHPow.hPow (Finset.univ.sum fun i => instHPow.hPow (a i) 2) 2))       (instHMul.hMul 2 (Finset.univ.sum fun i => instHPow.hPow (a i) 4)))",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_four_le": "∀ {n : Nat} (a : Fin n → Real),   Real.instLE.le     (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHPow.hPow (WeinbergerShayevitzQuadraticLoss.linForm a x) 4)     (instHMul.hMul 3 (instHPow.hPow (Finset.univ.sum fun i => instHPow.hPow (a i) 2) 2))",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_six_le": "∀ {n : Nat} (a : Fin n → Real),   Real.instLE.le     (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => instHPow.hPow (WeinbergerShayevitzQuadraticLoss.linForm a x) 6)     (instHMul.hMul 15 (instHPow.hPow (Finset.univ.sum fun i => instHPow.hPow (a i) 2) 3))",
+      "WeinbergerShayevitzQuadraticLoss.add_two_pow_six_le": "∀ (u : Real),   Real.instLE.le 0 u →     Real.instLE.le (instHPow.hPow (instHAdd.hAdd u 2) 6) (instHMul.hMul 32 (instHAdd.hAdd (instHPow.hPow u 6) 64))",
+      "WeinbergerShayevitzQuadraticLoss.boolVar_eq_tableVar": "∀ {n : Nat} (f : (Fin n → Bool) → Bool),   Eq (WeinbergerShayevitzQuadraticLoss.boolVar f)     (WeinbergerShayevitzQuadraticLoss.tableVar (WeinbergerShayevitzQuadraticLoss.boolToSign f))",
+      "WeinbergerShayevitzQuadraticLoss.highDegWeight_nonneg": "∀ {n : Nat} (f : (Fin n → Bool) → Bool), Real.instLE.le 0 (WeinbergerShayevitzQuadraticLoss.highDegWeight f)",
+      "WeinbergerShayevitzQuadraticLoss.deg1Weight_le_one": "∀ {n : Nat} (f : (Fin n → Bool) → Bool),   Real.instLE.le (WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f)) 1",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_approx_sub_sq": "∀ {n : Nat} (f : (Fin n → Bool) → Bool),   Eq     (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x =>       instHPow.hPow         (instHSub.hSub           (instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.boolToSign f))             (WeinbergerShayevitzQuadraticLoss.linForm               (WeinbergerShayevitzQuadraticLoss.deg1Coeff (WeinbergerShayevitzQuadraticLoss.boolToSign f)) x))           (WeinbergerShayevitzQuadraticLoss.boolToSign f x))         2)     (WeinbergerShayevitzQuadraticLoss.highDegWeight f)",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_B_sq_exact": "∀ {n : Nat} (f : (Fin n → Bool) → Bool),   have F := WeinbergerShayevitzQuadraticLoss.boolToSign f;   have μ := WeinbergerShayevitzQuadraticLoss.cubeAvg F;   have a := WeinbergerShayevitzQuadraticLoss.deg1Coeff F;   have W := WeinbergerShayevitzQuadraticLoss.deg1Weight F;   have D := WeinbergerShayevitzQuadraticLoss.highDegWeight f;   Eq     (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x =>       instHPow.hPow (instHSub.hSub (instHPow.hPow (instHAdd.hAdd μ (WeinbergerShayevitzQuadraticLoss.linForm a x)) 2) 1)         2)     (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow D 2) (instHMul.hMul (instHMul.hMul 4 (instHPow.hPow μ 2)) W))       (instHMul.hMul 2 (instHSub.hSub (instHPow.hPow W 2) (Finset.univ.sum fun i => instHPow.hPow (a i) 4))))",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg_B_sq_le_51_sqrt_D": "∀ {n : Nat} (f : (Fin n → Bool) → Bool),   have F := WeinbergerShayevitzQuadraticLoss.boolToSign f;   have μ := WeinbergerShayevitzQuadraticLoss.cubeAvg F;   have a := WeinbergerShayevitzQuadraticLoss.deg1Coeff F;   Real.instLE.le     (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x =>       instHPow.hPow (instHSub.hSub (instHPow.hPow (instHAdd.hAdd μ (WeinbergerShayevitzQuadraticLoss.linForm a x)) 2) 1)         2)     (instHMul.hMul 51 (WeinbergerShayevitzQuadraticLoss.highDegWeight f).sqrt)",
+      "WeinbergerShayevitzQuadraticLoss.disagreementProb_signedDictator": "∀ {n : Nat} (f : (Fin n → Bool) → Bool) (σ : Bool) (j : Fin n),   Eq (WeinbergerShayevitzQuadraticLoss.disagreementProb f (WeinbergerShayevitzQuadraticLoss.signedDictator σ j))     (instHDiv.hDiv       (instHSub.hSub 1         (instHMul.hMul (WeinbergerShayevitzQuadraticLoss.bitSign σ)           (WeinbergerShayevitzQuadraticLoss.deg1Coeff (WeinbergerShayevitzQuadraticLoss.boolToSign f) j)))       2)",
+      "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound": "∀ {n : Nat} (f : (Fin n → Bool) → Bool),   Real.instLT.lt 0 (WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f)) →     Exists fun σ =>       Exists fun j =>         Real.instLE.le           (WeinbergerShayevitzQuadraticLoss.disagreementProb f (WeinbergerShayevitzQuadraticLoss.signedDictator σ j))           (instHDiv.hDiv             (instHAdd.hAdd (WeinbergerShayevitzQuadraticLoss.highDegWeight f)               (instHDiv.hDiv (instHMul.hMul 51 (WeinbergerShayevitzQuadraticLoss.highDegWeight f).sqrt)                 (instHMul.hMul 2                   (WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f)))))             2)",
+      "WeinbergerShayevitzQuadraticLoss.minSmse_le": "∀ (α : Real) {n : Nat} (g : (Fin n → Bool) → Bool),   Real.instLE.le (WeinbergerShayevitzQuadraticLoss.minSmse α n) (WeinbergerShayevitzQuadraticLoss.smse α g)",
+      "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var": "∀ {n : Nat} (f : (Fin n → Bool) → Bool) (r : Real),   Real.instLT.lt 0 r →     Real.instLE.le r 1 →       Real.instLE.le (WeinbergerShayevitzQuadraticLoss.normGain r f)         (instHMul.hMul 2 (WeinbergerShayevitzQuadraticLoss.boolVar f).sqrt)",
+      "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound": "∀ {n : Nat} (f : (Fin n → Bool) → Bool) (r t : Real),   Real.instLT.lt 0 r →     Real.instLE.le r 1 →       Real.instLT.lt 0 t →         Real.instLT.lt (instHMul.hMul 2 t) (WeinbergerShayevitzQuadraticLoss.boolVar f) →           Real.instLE.le (WeinbergerShayevitzQuadraticLoss.normGain r f)             (instHAdd.hAdd               (instHDiv.hDiv                 (instHAdd.hAdd                   (WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f))                   (instHMul.hMul (instHPow.hPow r 2) (WeinbergerShayevitzQuadraticLoss.highDegWeight f)))                 (instHSub.hSub (WeinbergerShayevitzQuadraticLoss.boolVar f) (instHMul.hMul 2 t)))               (instHDiv.hDiv                 (instHMul.hMul (instHMul.hMul 2 (instHPow.hPow r 2)) (WeinbergerShayevitzQuadraticLoss.boolVar f))                 (instHPow.hPow t 2)))",
+      "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound": "∀ {n : Nat} (f : (Fin n → Bool) → Bool) (σ : Bool) (j : Fin n) (s : Real),   Real.instLT.lt 0 s →     Real.instLE.le s 1 →       Real.instLE.le (WeinbergerShayevitzQuadraticLoss.normGain s f)         (instHAdd.hAdd 1           (instHMul.hMul 4             (WeinbergerShayevitzQuadraticLoss.disagreementProb f                 (WeinbergerShayevitzQuadraticLoss.signedDictator σ j)).sqrt))",
+      "WeinbergerShayevitzQuadraticLoss.highDegWeight_bound_of_gain_ge": "∀ {n : Nat} (f : (Fin n → Bool) → Bool) {r δ t : Real},   Real.instLT.lt 0 r →     Real.instLE.le r 1 →       Real.instLE.le 0 δ →         Real.instLE.le δ (1 / 2) →           Real.instLT.lt 0 t →             Real.instLT.lt t (1 / 32) →               Real.instLE.le (instHSub.hSub 1 δ) (WeinbergerShayevitzQuadraticLoss.normGain r f) →                 And (Real.instLE.le (1 / 16) (WeinbergerShayevitzQuadraticLoss.boolVar f))                   (Real.instLE.le                     (instHMul.hMul (instHSub.hSub 1 (instHPow.hPow r 2))                       (WeinbergerShayevitzQuadraticLoss.highDegWeight f))                     (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 t) δ)                       (instHDiv.hDiv (instHMul.hMul 2 (instHPow.hPow r 2)) (instHPow.hPow t 2))))",
+      "WeinbergerShayevitzQuadraticLoss.high_noise_stability": "∀ (ε : Real),   Real.instLT.lt 0 ε →     Exists fun δ =>       And (Real.instLT.lt 0 δ)         (And (Real.instLE.le δ 1)           (∀ (n : Nat) (f : (Fin n → Bool) → Bool) (r : Real),             Real.instLT.lt 0 r →               Real.instLE.le r δ →                 Real.instLE.le (instHSub.hSub 1 δ) (WeinbergerShayevitzQuadraticLoss.normGain r f) →                   Exists fun σ =>                     Exists fun j =>                       Real.instLT.lt                         (WeinbergerShayevitzQuadraticLoss.disagreementProb f                           (WeinbergerShayevitzQuadraticLoss.signedDictator σ j))                         ε))",
+      "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound": "∀ {n : Nat},   instLENat.le 3 n →     ∀ (f : (Fin n → Bool) → Bool) (r s : Real),       Real.instLT.lt 0 r →         Real.instLE.le r (instHDiv.hDiv 1 (instHPow.hPow 10 40)) →           Real.instLT.lt 0 s →             Real.instLE.le s 1 →               Real.instLE.le (9 / 10) (instHPow.hPow s 2) →                 Real.instLE.le                   (instHDiv.hDiv (instHMul.hMul (instHDiv.hDiv 1 (instHPow.hPow 10 20)) (instHPow.hPow r 2)) 4)                   (Real.instMax.max                     (WeinbergerShayevitzQuadraticLoss.smseRegret (instHDiv.hDiv (instHSub.hSub 1 r) 2) f)                     (WeinbergerShayevitzQuadraticLoss.smseRegret (instHDiv.hDiv (instHSub.hSub 1 s) 2) f))",
+      "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum": "∀ (f : (n : Nat) → (Fin n → Bool) → Bool),   Not     (∀ (α : Real),       Real.instLT.lt 0 α →         Real.instLT.lt α (1 / 2) →           Filter.Tendsto (fun n => WeinbergerShayevitzQuadraticLoss.smseRegret α (f n)) Filter.atTop (nhds 0))"
+    },
+    "verify_axiom_queries_count": 147,
+    "trusted_definition_surface": [],
+    "custom_definition_count": 0,
+    "spec_comparator_checked": 31,
+    "spec_comparator_theorems_checked": 10,
+    "spec_comparator_definitions_checked": 21,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form": "∀ {n : ℕ} (α : ℝ), 0 ≤ α → α ≤ 1 → ∀ (f : (Fin n → Bool) → Bool), WeinbergerShayevitzQuadraticLoss.smse α f = ∑ i : Fin n, ∑ pre : Fin ↑i → Bool, ∑ b : Bool, WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b * WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b * (1 - WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b) ∧ ∀ (q : (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ), WeinbergerShayevitzQuadraticLoss.smse α f ≤ WeinbergerShayevitzQuadraticLoss.seqPredError α f q",
+      "WeinbergerShayevitzQuadraticLoss.smse_dictator": "∀ {n : ℕ} (j : Fin n) (σ : Bool) (α : ℝ), 0 ≤ α → α ≤ 1 → WeinbergerShayevitzQuadraticLoss.smse α (WeinbergerShayevitzQuadraticLoss.signedDictator σ j) = (↑n - (1 - 2 * α) ^ 2) / 4",
+      "WeinbergerShayevitzQuadraticLoss.smse_maj3": "∀ {n : ℕ} (hn : 3 ≤ n) (α : ℝ),\n  0 ≤ α →\n    α ≤ 1 →\n      have u := (1 - 2 * α) ^ 2;\n      WeinbergerShayevitzQuadraticLoss.smse α (WeinbergerShayevitzQuadraticLoss.maj3 hn) = (↑n - u * (1 / 4 + 1 / (4 - u) + (2 + u + u ^ 2) / 8)) / 4",
+      "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var": "∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (r : ℝ), 0 < r → r ≤ 1 → WeinbergerShayevitzQuadraticLoss.normGain r f ≤ 2 * √(WeinbergerShayevitzQuadraticLoss.boolVar f)",
+      "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound": "∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (r t : ℝ), 0 < r → r ≤ 1 → 0 < t → 2 * t < WeinbergerShayevitzQuadraticLoss.boolVar f → WeinbergerShayevitzQuadraticLoss.normGain r f ≤ (WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f) + r ^ 2 * WeinbergerShayevitzQuadraticLoss.highDegWeight f) / (WeinbergerShayevitzQuadraticLoss.boolVar f - 2 * t) + 2 * r ^ 2 * WeinbergerShayevitzQuadraticLoss.boolVar f / t ^ 2",
+      "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound": "∀ {n : ℕ} (f : (Fin n → Bool) → Bool), 0 < WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f) → ∃ (σ : Bool) (j : Fin n), WeinbergerShayevitzQuadraticLoss.disagreementProb f (WeinbergerShayevitzQuadraticLoss.signedDictator σ j) ≤ (WeinbergerShayevitzQuadraticLoss.highDegWeight f + 51 * √(WeinbergerShayevitzQuadraticLoss.highDegWeight f) / (2 * WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f))) / 2",
+      "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound": "∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (σ : Bool) (j : Fin n) (s : ℝ), 0 < s → s ≤ 1 → WeinbergerShayevitzQuadraticLoss.normGain s f ≤ 1 + 4 * √(WeinbergerShayevitzQuadraticLoss.disagreementProb f (WeinbergerShayevitzQuadraticLoss.signedDictator σ j))",
+      "WeinbergerShayevitzQuadraticLoss.high_noise_stability": "∀ (ε : ℝ), 0 < ε → ∃ (δ : ℝ), 0 < δ ∧ δ ≤ 1 ∧ ∀ (n : ℕ) (f : (Fin n → Bool) → Bool) (r : ℝ), 0 < r → r ≤ δ → 1 - δ ≤ WeinbergerShayevitzQuadraticLoss.normGain r f → ∃ (σ : Bool) (j : Fin n), WeinbergerShayevitzQuadraticLoss.disagreementProb f (WeinbergerShayevitzQuadraticLoss.signedDictator σ j) < ε",
+      "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound": "∀ {n : ℕ}, 3 ≤ n → ∀ (f : (Fin n → Bool) → Bool) (r s : ℝ), 0 < r → r ≤ 1 / 10 ^ 40 → 0 < s → s ≤ 1 → 9 / 10 ≤ s ^ 2 → 1 / 10 ^ 20 * r ^ 2 / 4 ≤ max (WeinbergerShayevitzQuadraticLoss.smseRegret ((1 - r) / 2) f) (WeinbergerShayevitzQuadraticLoss.smseRegret ((1 - s) / 2) f)",
+      "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum": "∀ (f : (n : ℕ) → (Fin n → Bool) → Bool), ¬∀ (α : ℝ), 0 < α → α < 1 / 2 → Filter.Tendsto (fun (n : ℕ) => WeinbergerShayevitzQuadraticLoss.smseRegret α (f n)) Filter.atTop (nhds 0)"
+    },
+    "statement_sha256": {
+      "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form": "fc826a50f1ec5abf94ef36ed80288bd2cf7b22a67a1b80f7ce792adc33f1e3de",
+      "WeinbergerShayevitzQuadraticLoss.smse_dictator": "67a6aaffe18a3da8404921dbba9e0aba214e6bdd3b86294db554b6ff6af07ba2",
+      "WeinbergerShayevitzQuadraticLoss.smse_maj3": "b80a9023d34390814c2d86ada105f5959a8c099ec43e705bf0deb02728475aff",
+      "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var": "15b078bf31515de276f627b35410610816a798c49bf1b2eede22f056066f528d",
+      "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound": "0f1833ad8e7c15e98a5121e906857017ed2e14601b3ad56337f73ac19f28caa8",
+      "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound": "f615267ac1911115abab363fddb562740d20c857a77746dfb803728357393026",
+      "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound": "ca5a0d00f64977d71c9be75b2d314c404b335314f3387b623251437ab7178f94",
+      "WeinbergerShayevitzQuadraticLoss.high_noise_stability": "25e9fbcb9bc3e0ef72b621c1744469949a49de4aaef29a3b4bdb757706938282",
+      "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound": "1964eccedc154a48e013610b7d8c08a5de01c701ba9c91db483ab4980bb2fe37",
+      "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum": "9d63aef7f8f756b10fabcce1565aaaae3819ff2aa93de5ff315284fdc41dfdfb"
+    },
+    "binders": {
+      "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form": 5,
+      "WeinbergerShayevitzQuadraticLoss.smse_dictator": 6,
+      "WeinbergerShayevitzQuadraticLoss.smse_maj3": 5,
+      "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var": 5,
+      "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound": 8,
+      "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound": 3,
+      "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound": 7,
+      "WeinbergerShayevitzQuadraticLoss.high_noise_stability": 2,
+      "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound": 10,
+      "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum": 1
+    },
+    "witness_coverage": {
+      "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form": "required",
+      "WeinbergerShayevitzQuadraticLoss.smse_dictator": "required",
+      "WeinbergerShayevitzQuadraticLoss.smse_maj3": "required",
+      "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var": "required",
+      "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound": "required",
+      "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound": "required",
+      "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound": "required",
+      "WeinbergerShayevitzQuadraticLoss.high_noise_stability": "required",
+      "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound": "required",
+      "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum": "inapplicable"
+    },
+    "nonvacuity": {
+      "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form": "∃ (n : ℕ) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (f : (Fin n → Bool) → Bool), True",
+      "WeinbergerShayevitzQuadraticLoss.smse_dictator": "∃ (n : ℕ) (j : Fin n) (σ : Bool) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1), True",
+      "WeinbergerShayevitzQuadraticLoss.smse_maj3": "∃ (n : ℕ) (_ : 3 ≤ n) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1), True",
+      "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var": "∃ (n : ℕ) (f : (Fin n → Bool) → Bool) (r : ℝ) (_ : 0 < r) (_ : r ≤ 1), True",
+      "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound": "∃ (n : ℕ) (f : (Fin n → Bool) → Bool) (r : ℝ) (t : ℝ) (_ : 0 < r) (_ : r ≤ 1) (_ : 0 < t) (_ : 2 * t < WeinbergerShayevitzQuadraticLoss.boolVar f), True",
+      "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound": "∃ (n : ℕ) (f : (Fin n → Bool) → Bool) (_ : 0 < WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f)), True",
+      "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound": "∃ (n : ℕ) (f : (Fin n → Bool) → Bool) (σ : Bool) (j : Fin n) (s : ℝ) (_ : 0 < s) (_ : s ≤ 1), True",
+      "WeinbergerShayevitzQuadraticLoss.high_noise_stability": "∃ (ε : ℝ) (_ : 0 < ε), True",
+      "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound": "∃ (n : ℕ) (_ : 3 ≤ n) (f : (Fin n → Bool) → Bool) (r : ℝ) (s : ℝ) (_ : 0 < r) (_ : r ≤ 1 / 10 ^ 40) (_ : 0 < s) (_ : s ≤ 1) (_ : 9 / 10 ≤ s ^ 2), True",
+      "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum": "∃ (f : (n : ℕ) → (Fin n → Bool) → Bool), True"
+    },
+    "witnesses": {
+      "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound": [
+        "WeinbergerShayevitzQuadraticLoss.Sanity.dictator_disagreement_bound_nonvacuous"
+      ],
+      "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound": [
+        "WeinbergerShayevitzQuadraticLoss.Sanity.gain_high_noise_bound_nonvacuous"
+      ],
+      "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var": [
+        "WeinbergerShayevitzQuadraticLoss.Sanity.gain_le_two_sqrt_var_nonvacuous"
+      ],
+      "WeinbergerShayevitzQuadraticLoss.high_noise_stability": [
+        "WeinbergerShayevitzQuadraticLoss.Sanity.high_noise_stability_nonvacuous"
+      ],
+      "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound": [
+        "WeinbergerShayevitzQuadraticLoss.Sanity.near_dictator_gain_bound_nonvacuous"
+      ],
+      "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum": [],
+      "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form": [
+        "WeinbergerShayevitzQuadraticLoss.Sanity.smse_bayes_optimal_and_var_form_nonvacuous"
+      ],
+      "WeinbergerShayevitzQuadraticLoss.smse_dictator": [
+        "WeinbergerShayevitzQuadraticLoss.Sanity.smse_dictator_nonvacuous"
+      ],
+      "WeinbergerShayevitzQuadraticLoss.smse_maj3": [
+        "WeinbergerShayevitzQuadraticLoss.Sanity.smse_maj3_nonvacuous"
+      ],
+      "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound": [
+        "WeinbergerShayevitzQuadraticLoss.Sanity.two_noise_regret_lower_bound_nonvacuous"
+      ]
+    },
+    "surface": [
+      "WeinbergerShayevitzQuadraticLoss.seqPredError",
+      "WeinbergerShayevitzQuadraticLoss.bitVal",
+      "WeinbergerShayevitzQuadraticLoss.jointProb",
+      "WeinbergerShayevitzQuadraticLoss.bscWeight",
+      "WeinbergerShayevitzQuadraticLoss.bayesPredictor",
+      "WeinbergerShayevitzQuadraticLoss.prefixAdviceProb",
+      "WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb",
+      "WeinbergerShayevitzQuadraticLoss.smse",
+      "WeinbergerShayevitzQuadraticLoss.signedDictator",
+      "WeinbergerShayevitzQuadraticLoss.maj3",
+      "WeinbergerShayevitzQuadraticLoss.boolVar",
+      "WeinbergerShayevitzQuadraticLoss.boolToSign",
+      "WeinbergerShayevitzQuadraticLoss.bitSign",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg",
+      "WeinbergerShayevitzQuadraticLoss.normGain",
+      "WeinbergerShayevitzQuadraticLoss.highDegWeight",
+      "WeinbergerShayevitzQuadraticLoss.deg1Weight",
+      "WeinbergerShayevitzQuadraticLoss.deg1Coeff",
+      "WeinbergerShayevitzQuadraticLoss.disagreementProb",
+      "WeinbergerShayevitzQuadraticLoss.smseRegret",
+      "WeinbergerShayevitzQuadraticLoss.minSmse"
+    ],
+    "domain_model_surface": [
+      "WeinbergerShayevitzQuadraticLoss.seqPredError",
+      "WeinbergerShayevitzQuadraticLoss.bitVal",
+      "WeinbergerShayevitzQuadraticLoss.jointProb",
+      "WeinbergerShayevitzQuadraticLoss.bscWeight",
+      "WeinbergerShayevitzQuadraticLoss.bayesPredictor",
+      "WeinbergerShayevitzQuadraticLoss.prefixAdviceProb",
+      "WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb",
+      "WeinbergerShayevitzQuadraticLoss.smse",
+      "WeinbergerShayevitzQuadraticLoss.signedDictator",
+      "WeinbergerShayevitzQuadraticLoss.maj3",
+      "WeinbergerShayevitzQuadraticLoss.boolVar",
+      "WeinbergerShayevitzQuadraticLoss.boolToSign",
+      "WeinbergerShayevitzQuadraticLoss.bitSign",
+      "WeinbergerShayevitzQuadraticLoss.cubeAvg",
+      "WeinbergerShayevitzQuadraticLoss.normGain",
+      "WeinbergerShayevitzQuadraticLoss.highDegWeight",
+      "WeinbergerShayevitzQuadraticLoss.deg1Weight",
+      "WeinbergerShayevitzQuadraticLoss.deg1Coeff",
+      "WeinbergerShayevitzQuadraticLoss.disagreementProb",
+      "WeinbergerShayevitzQuadraticLoss.smseRegret",
+      "WeinbergerShayevitzQuadraticLoss.minSmse"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.bayesPredictor",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.cubeAvg",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.jointProb",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound",
+        "details": [
+          "Real.sqrt"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.normGain",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.smse_dictator",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.smse_maj3",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.bitVal"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.bitVal_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.bitVal true = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.deg1Weight",
+          "WeinbergerShayevitzQuadraticLoss.boolToSign",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Weight_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign WeinbergerShayevitzQuadraticLoss.Sanity.id1) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.high_noise_stability_nonvacuous",
+        "statement": "∃ (ε : ℝ) (_ : 0 < ε), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.normGain",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.normGain_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.normGain (1 / 2) WeinbergerShayevitzQuadraticLoss.Sanity.id1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceNextOneProb_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb (1 / 4) WeinbergerShayevitzQuadraticLoss.Sanity.id1 0 Fin.elim0 true = 3 / 8"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.boolToSign",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.boolToSign_pos",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.boolToSign WeinbergerShayevitzQuadraticLoss.Sanity.id1 fun (x : Fin 1) => true) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.bitVal"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.bitVal_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.bitVal false ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.bayesPredictor",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.bayesPredictor_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.bayesPredictor (1 / 4) WeinbergerShayevitzQuadraticLoss.Sanity.id1 0 Fin.elim0 false ≠ 3 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.disagreementProb",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.disagreementProb_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.disagreementProb WeinbergerShayevitzQuadraticLoss.Sanity.id1 WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.gain_le_two_sqrt_var_nonvacuous",
+        "statement": "∃ (n : ℕ) (x : (Fin n → Bool) → Bool) (r : ℝ) (_ : 0 < r) (_ : r ≤ 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.boolVar",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.boolVar_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.boolVar WeinbergerShayevitzQuadraticLoss.Sanity.id1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.deg1Weight",
+          "WeinbergerShayevitzQuadraticLoss.boolToSign",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Weight_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.boolVar"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.gain_high_noise_bound_nonvacuous",
+        "statement": "∃ (n : ℕ) (f : (Fin n → Bool) → Bool) (r : ℝ) (t : ℝ) (_ : 0 < r) (_ : r ≤ 1) (_ : 0 < t) (_ : 2 * t < WeinbergerShayevitzQuadraticLoss.boolVar f), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.smse",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.smse_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.smse (1 / 4) WeinbergerShayevitzQuadraticLoss.Sanity.id1 = 3 / 16"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.near_dictator_gain_bound_nonvacuous",
+        "statement": "∃ (n : ℕ) (x : (Fin n → Bool) → Bool) (x : Bool) (x : Fin n) (s : ℝ) (_ : 0 < s) (_ : s ≤ 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.boolVar",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.boolVar_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.boolVar WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.bscWeight"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.bscWeight_pos",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.bscWeight (1 / 4) (fun (x : Fin 1) => true) fun (x : Fin 1) => true) = 3 / 4"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.signedDictator"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.signedDictator_neg",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.signedDictator false 0 fun (x : Fin 1) => true) ≠ true"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.signedDictator"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.signedDictator_pos",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.signedDictator true 0 fun (x : Fin 1) => true) = true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.deg1Coeff",
+          "WeinbergerShayevitzQuadraticLoss.boolToSign",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Coeff_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.deg1Coeff (WeinbergerShayevitzQuadraticLoss.boolToSign WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1) 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.seqPredError",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.seqPredError_neg",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.seqPredError (1 / 4) WeinbergerShayevitzQuadraticLoss.Sanity.id1 fun (x : Fin 1) (x_1 : Fin ↑x → Bool) (x_2 : Bool) => 0) ≠ 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.minSmse"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.minSmse_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.minSmse (1 / 4) 1 ≠ 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.highDegWeight",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.highDegWeight_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.highDegWeight WeinbergerShayevitzQuadraticLoss.Sanity.id1 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.bitSign"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.bitSign_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.bitSign true = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.jointProb"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.jointProb_pos",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.jointProb (1 / 4) (fun (x : Fin 1) => true) fun (x : Fin 1) => true) = 3 / 8"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.prefixAdviceProb",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceProb_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.prefixAdviceProb (1 / 4) WeinbergerShayevitzQuadraticLoss.Sanity.id1 0 Fin.elim0 true = 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.smseRegret"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.smseRegret_pos",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.smseRegret (1 / 4) fun (x : Fin 0 → Bool) => true) = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.boolToSign",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.boolToSign_neg",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.boolToSign WeinbergerShayevitzQuadraticLoss.Sanity.id1 fun (x : Fin 1) => false) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.cubeAvg",
+          "WeinbergerShayevitzQuadraticLoss.boolToSign",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.cubeAvg_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.boolToSign WeinbergerShayevitzQuadraticLoss.Sanity.id1) = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.bayesPredictor",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.bayesPredictor_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.bayesPredictor (1 / 4) WeinbergerShayevitzQuadraticLoss.Sanity.id1 0 Fin.elim0 true = 3 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.highDegWeight"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.highDegWeight_neg",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.highDegWeight fun (x : Fin 2 → Bool) => x 0 != x 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.smse",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.smse_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.smse (1 / 4) WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1 ≠ 3 / 16"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.deg1Weight",
+          "WeinbergerShayevitzQuadraticLoss.boolToSign"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.dictator_disagreement_bound_nonvacuous",
+        "statement": "∃ (n : ℕ) (f : (Fin n → Bool) → Bool) (_ : 0 < WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.bitSign"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.bitSign_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.bitSign false ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.bscWeight"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.bscWeight_neg",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.bscWeight (1 / 4) (fun (x : Fin 1) => true) fun (x : Fin 1) => false) ≠ 3 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.deg1Coeff",
+          "WeinbergerShayevitzQuadraticLoss.boolToSign",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Coeff_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.deg1Coeff (WeinbergerShayevitzQuadraticLoss.boolToSign WeinbergerShayevitzQuadraticLoss.Sanity.id1) 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.seqPredError",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.seqPredError_pos",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.seqPredError (1 / 4) WeinbergerShayevitzQuadraticLoss.Sanity.id1 fun (x : Fin 1) (x_1 : Fin ↑x → Bool) (x_2 : Bool) => 1 / 2) = 1 / 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.minSmse"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.minSmse_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.minSmse (1 / 4) 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.maj3",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_pos._proof_1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_pos",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.maj3 WeinbergerShayevitzQuadraticLoss.Sanity.maj3_pos._proof_1 fun (i : Fin 3) => decide (↑i ≠ 2)) = true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.smse_bayes_optimal_and_var_form_nonvacuous",
+        "statement": "∃ (n : ℕ) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (x : (Fin n → Bool) → Bool), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.maj3",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_pos._proof_1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_neg",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.maj3 WeinbergerShayevitzQuadraticLoss.Sanity.maj3_pos._proof_1 fun (i : Fin 3) => decide (↑i = 0)) ≠ true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceNextOneProb_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb (1 / 4) WeinbergerShayevitzQuadraticLoss.Sanity.id1 0 Fin.elim0 false ≠ 3 / 8"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.disagreementProb",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.id1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.disagreementProb_pos",
+        "statement": "WeinbergerShayevitzQuadraticLoss.disagreementProb WeinbergerShayevitzQuadraticLoss.Sanity.id1 WeinbergerShayevitzQuadraticLoss.Sanity.id1 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.prefixAdviceProb",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceProb_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.prefixAdviceProb (1 / 4) WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1 0 Fin.elim0 false ≠ 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.smse_dictator_nonvacuous",
+        "statement": "∃ (n : ℕ) (x : Fin n) (x : Bool) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.smseRegret",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.smseRegret_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.smseRegret (1 / 4) WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.two_noise_regret_lower_bound_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (x : (Fin n → Bool) → Bool) (r : ℝ) (s : ℝ) (_ : 0 < r) (_ : r ≤ 1 / 10 ^ 40) (_ : 0 < s) (_ : s ≤ 1) (_ : 9 / 10 ≤ s ^ 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.jointProb"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.jointProb_neg",
+        "statement": "(WeinbergerShayevitzQuadraticLoss.jointProb (1 / 4) (fun (x : Fin 1) => true) fun (x : Fin 1) => false) ≠ 3 / 8"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.normGain",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.normGain_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.normGain (1 / 2) WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1 ≠ 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.no_simultaneous_asymptotic_optimum_nonvacuous",
+        "statement": "∃ (x : (n : ℕ) → (Fin n → Bool) → Bool), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "WeinbergerShayevitzQuadraticLoss.cubeAvg",
+          "WeinbergerShayevitzQuadraticLoss.boolToSign",
+          "WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1"
+        ],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.cubeAvg_neg",
+        "statement": "WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.boolToSign WeinbergerShayevitzQuadraticLoss.Sanity.constTrue1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "WeinbergerShayevitzQuadraticLoss.Sanity.smse_maj3_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "WeinbergerShayevitzQuadraticLoss.Sanity.bayesPredictor_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.bitSign_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.bitVal_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.boolToSign_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.boolVar_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.bscWeight_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.cubeAvg_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Coeff_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Weight_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.disagreementProb_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.highDegWeight_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.jointProb_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.minSmse_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.normGain_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceNextOneProb_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceProb_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.seqPredError_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.signedDictator_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.smseRegret_pos",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.smse_pos"
+      ],
+      "negative": [
+        "WeinbergerShayevitzQuadraticLoss.Sanity.bayesPredictor_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.bitSign_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.bitVal_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.boolToSign_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.boolVar_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.bscWeight_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.cubeAvg_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Coeff_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Weight_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.disagreementProb_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.highDegWeight_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.jointProb_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.minSmse_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.normGain_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceNextOneProb_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceProb_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.seqPredError_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.signedDictator_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.smseRegret_neg",
+        "WeinbergerShayevitzQuadraticLoss.Sanity.smse_neg"
+      ]
+    }
+  }
+}

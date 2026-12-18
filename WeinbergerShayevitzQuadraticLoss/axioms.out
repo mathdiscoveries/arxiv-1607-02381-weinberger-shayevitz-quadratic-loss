@@ -1,0 +1,721 @@
+WeinbergerShayevitzQuadraticLoss.bitVal : Bool → ℝ
+'WeinbergerShayevitzQuadraticLoss.bitVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bitSign : Bool → ℝ
+'WeinbergerShayevitzQuadraticLoss.bitSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bscWeight : ℝ → {n : ℕ} → (Fin n → Bool) → (Fin n → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.bscWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.jointProb : ℝ → {n : ℕ} → (Fin n → Bool) → (Fin n → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.jointProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.prefixAdviceProb : ℝ →
+  {n : ℕ} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ
+'WeinbergerShayevitzQuadraticLoss.prefixAdviceProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb : ℝ →
+  {n : ℕ} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ
+'WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bayesPredictor : ℝ →
+  {n : ℕ} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ
+'WeinbergerShayevitzQuadraticLoss.bayesPredictor' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.seqPredError : ℝ →
+  {n : ℕ} → ((Fin n → Bool) → Bool) → ((i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ) → ℝ
+'WeinbergerShayevitzQuadraticLoss.seqPredError' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.smse : ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.smse' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.minSmse : ℝ → ℕ → ℝ
+'WeinbergerShayevitzQuadraticLoss.minSmse' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.smseRegret : ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.smseRegret' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.boolToSign : {n : ℕ} → ((Fin n → Bool) → Bool) → (Fin n → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.boolToSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.signedDictator : {n : ℕ} → Bool → Fin n → (Fin n → Bool) → Bool
+'WeinbergerShayevitzQuadraticLoss.signedDictator' does not depend on any axioms
+@WeinbergerShayevitzQuadraticLoss.maj3 : {n : ℕ} → 3 ≤ n → (Fin n → Bool) → Bool
+'WeinbergerShayevitzQuadraticLoss.maj3' does not depend on any axioms
+@WeinbergerShayevitzQuadraticLoss.cubeAvg : {n : ℕ} → ((Fin n → Bool) → ℝ) → ℝ
+'WeinbergerShayevitzQuadraticLoss.cubeAvg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.deg1Coeff : {n : ℕ} → ((Fin n → Bool) → ℝ) → Fin n → ℝ
+'WeinbergerShayevitzQuadraticLoss.deg1Coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.deg1Weight : {n : ℕ} → ((Fin n → Bool) → ℝ) → ℝ
+'WeinbergerShayevitzQuadraticLoss.deg1Weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.boolVar : {n : ℕ} → ((Fin n → Bool) → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.boolVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.highDegWeight : {n : ℕ} → ((Fin n → Bool) → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.highDegWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.disagreementProb : {n : ℕ} → ((Fin n → Bool) → Bool) → ((Fin n → Bool) → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.disagreementProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.normGain : ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.normGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.IsBoundedTable : {n : ℕ} → ((Fin n → Bool) → ℝ) → Prop
+'WeinbergerShayevitzQuadraticLoss.IsBoundedTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.splitA : {n : ℕ} → ((Fin (n + 1) → Bool) → ℝ) → (Fin n → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.splitA' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.splitB : {n : ℕ} → ((Fin (n + 1) → Bool) → ℝ) → (Fin n → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.splitB' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.stepJ : ℝ → ℝ → ℝ
+'WeinbergerShayevitzQuadraticLoss.stepJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.recGain : ℝ → {n : ℕ} → ((Fin n → Bool) → ℝ) → ℝ
+'WeinbergerShayevitzQuadraticLoss.recGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.recT : ℝ → {n : ℕ} → ((Fin n → Bool) → ℝ) → ℝ
+'WeinbergerShayevitzQuadraticLoss.recT' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.tableVar : {n : ℕ} → ((Fin n → Bool) → ℝ) → ℝ
+'WeinbergerShayevitzQuadraticLoss.tableVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bitSign_sq : ∀ (b : Bool), WeinbergerShayevitzQuadraticLoss.bitSign b ^ 2 = 1
+'WeinbergerShayevitzQuadraticLoss.bitSign_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bitSign_abs : ∀ (b : Bool), |WeinbergerShayevitzQuadraticLoss.bitSign b| = 1
+'WeinbergerShayevitzQuadraticLoss.bitSign_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bitSign_not : ∀ (b : Bool),
+  (WeinbergerShayevitzQuadraticLoss.bitSign !b) = -WeinbergerShayevitzQuadraticLoss.bitSign b
+'WeinbergerShayevitzQuadraticLoss.bitSign_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.isBoundedTable_boolToSign : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool),
+  WeinbergerShayevitzQuadraticLoss.IsBoundedTable (WeinbergerShayevitzQuadraticLoss.boolToSign f)
+'WeinbergerShayevitzQuadraticLoss.isBoundedTable_boolToSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_const : ∀ {n : ℕ} (c : ℝ),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => c) = c
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_zero : ∀ {n : ℕ}, (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => 0) = 0
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_add : ∀ {n : ℕ} (φ ψ : (Fin n → Bool) → ℝ),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => φ x + ψ x) =
+    WeinbergerShayevitzQuadraticLoss.cubeAvg φ + WeinbergerShayevitzQuadraticLoss.cubeAvg ψ
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_sub : ∀ {n : ℕ} (φ ψ : (Fin n → Bool) → ℝ),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => φ x - ψ x) =
+    WeinbergerShayevitzQuadraticLoss.cubeAvg φ - WeinbergerShayevitzQuadraticLoss.cubeAvg ψ
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_mul_left : ∀ {n : ℕ} (c : ℝ) (φ : (Fin n → Bool) → ℝ),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => c * φ x) = c * WeinbergerShayevitzQuadraticLoss.cubeAvg φ
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_mul_right : ∀ {n : ℕ} (φ : (Fin n → Bool) → ℝ) (c : ℝ),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => φ x * c) = WeinbergerShayevitzQuadraticLoss.cubeAvg φ * c
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_mul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_nonneg : ∀ {n : ℕ} {φ : (Fin n → Bool) → ℝ},
+  (∀ (x : Fin n → Bool), 0 ≤ φ x) → 0 ≤ WeinbergerShayevitzQuadraticLoss.cubeAvg φ
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_mono : ∀ {n : ℕ} {φ ψ : (Fin n → Bool) → ℝ},
+  (∀ (x : Fin n → Bool), φ x ≤ ψ x) →
+    WeinbergerShayevitzQuadraticLoss.cubeAvg φ ≤ WeinbergerShayevitzQuadraticLoss.cubeAvg ψ
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.abs_cubeAvg_le : ∀ {n : ℕ} (φ : (Fin n → Bool) → ℝ),
+  |WeinbergerShayevitzQuadraticLoss.cubeAvg φ| ≤ WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => |φ x|
+'WeinbergerShayevitzQuadraticLoss.abs_cubeAvg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.abs_cubeAvg_le_one : ∀ {n : ℕ} {φ : (Fin n → Bool) → ℝ},
+  WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ → |WeinbergerShayevitzQuadraticLoss.cubeAvg φ| ≤ 1
+'WeinbergerShayevitzQuadraticLoss.abs_cubeAvg_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.sum_cube_succ : ∀ {n : ℕ} (φ : (Fin (n + 1) → Bool) → ℝ),
+  ∑ x, φ x = ∑ z, φ (Fin.cons true z) + ∑ z, φ (Fin.cons false z)
+'WeinbergerShayevitzQuadraticLoss.sum_cube_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_succ : ∀ {n : ℕ} (φ : (Fin (n + 1) → Bool) → ℝ),
+  WeinbergerShayevitzQuadraticLoss.cubeAvg φ =
+    ((WeinbergerShayevitzQuadraticLoss.cubeAvg fun z => φ (Fin.cons true z)) +
+        WeinbergerShayevitzQuadraticLoss.cubeAvg fun z => φ (Fin.cons false z)) /
+      2
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_splitA : ∀ {n : ℕ} (φ : (Fin (n + 1) → Bool) → ℝ),
+  WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitA φ) =
+    WeinbergerShayevitzQuadraticLoss.cubeAvg φ
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_splitA' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.splitA_add_splitB : ∀ {n : ℕ} (φ : (Fin (n + 1) → Bool) → ℝ) (z : Fin n → Bool),
+  WeinbergerShayevitzQuadraticLoss.splitA φ z + WeinbergerShayevitzQuadraticLoss.splitB φ z = φ (Fin.cons true z)
+'WeinbergerShayevitzQuadraticLoss.splitA_add_splitB' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.splitA_sub_splitB : ∀ {n : ℕ} (φ : (Fin (n + 1) → Bool) → ℝ) (z : Fin n → Bool),
+  WeinbergerShayevitzQuadraticLoss.splitA φ z - WeinbergerShayevitzQuadraticLoss.splitB φ z = φ (Fin.cons false z)
+'WeinbergerShayevitzQuadraticLoss.splitA_sub_splitB' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.abs_avg_add_splitB_le_one : ∀ {n : ℕ} {φ : (Fin (n + 1) → Bool) → ℝ},
+  WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+    |WeinbergerShayevitzQuadraticLoss.cubeAvg φ +
+          WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ)| ≤
+      1
+'WeinbergerShayevitzQuadraticLoss.abs_avg_add_splitB_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.abs_avg_sub_splitB_le_one : ∀ {n : ℕ} {φ : (Fin (n + 1) → Bool) → ℝ},
+  WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+    |WeinbergerShayevitzQuadraticLoss.cubeAvg φ -
+          WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ)| ≤
+      1
+'WeinbergerShayevitzQuadraticLoss.abs_avg_sub_splitB_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.isBoundedTable_child : ∀ {n : ℕ} {φ : (Fin (n + 1) → Bool) → ℝ},
+  WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+    ∀ {c : ℝ},
+      |c| ≤ 1 →
+        WeinbergerShayevitzQuadraticLoss.IsBoundedTable fun z =>
+          WeinbergerShayevitzQuadraticLoss.splitA φ z + c * WeinbergerShayevitzQuadraticLoss.splitB φ z
+'WeinbergerShayevitzQuadraticLoss.isBoundedTable_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.isBoundedTable_convex : ∀ {n : ℕ} {φ ψ : (Fin n → Bool) → ℝ},
+  WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+    WeinbergerShayevitzQuadraticLoss.IsBoundedTable ψ →
+      ∀ {t : ℝ}, 0 ≤ t → t ≤ 1 → WeinbergerShayevitzQuadraticLoss.IsBoundedTable fun x => t * φ x + (1 - t) * ψ x
+'WeinbergerShayevitzQuadraticLoss.isBoundedTable_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.recGain_const : ∀ (r : ℝ) {n : ℕ} (c : ℝ),
+  (WeinbergerShayevitzQuadraticLoss.recGain r fun x => c) = 0
+'WeinbergerShayevitzQuadraticLoss.recGain_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.quad_perspective_add : ∀ {u₁ u₂ d₁ d₂ : ℝ},
+  0 ≤ u₁ → 0 ≤ u₂ → (u₁ = 0 → d₁ = 0) → (u₂ = 0 → d₂ = 0) → (d₁ + d₂) ^ 2 / (u₁ + u₂) ≤ d₁ ^ 2 / u₁ + d₂ ^ 2 / u₂
+'WeinbergerShayevitzQuadraticLoss.quad_perspective_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.quad_perspective_convex : ∀ {u₁ u₂ d₁ d₂ t : ℝ},
+  0 ≤ u₁ →
+    0 ≤ u₂ →
+      (u₁ = 0 → d₁ = 0) →
+        (u₂ = 0 → d₂ = 0) →
+          0 ≤ t →
+            t ≤ 1 → (t * d₁ + (1 - t) * d₂) ^ 2 / (t * u₁ + (1 - t) * u₂) ≤ t * (d₁ ^ 2 / u₁) + (1 - t) * (d₂ ^ 2 / u₂)
+'WeinbergerShayevitzQuadraticLoss.quad_perspective_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.stepJ_eq_half_sum : ∀ {m d : ℝ},
+  |m + d| ≤ 1 → |m - d| ≤ 1 → WeinbergerShayevitzQuadraticLoss.stepJ m d = (d ^ 2 / (1 + m) + d ^ 2 / (1 - m)) / 2
+'WeinbergerShayevitzQuadraticLoss.stepJ_eq_half_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.stepJ_convex : ∀ {m₁ d₁ m₂ d₂ t : ℝ},
+  |m₁ + d₁| ≤ 1 →
+    |m₁ - d₁| ≤ 1 →
+      |m₂ + d₂| ≤ 1 →
+        |m₂ - d₂| ≤ 1 →
+          0 ≤ t →
+            t ≤ 1 →
+              WeinbergerShayevitzQuadraticLoss.stepJ (t * m₁ + (1 - t) * m₂) (t * d₁ + (1 - t) * d₂) ≤
+                t * WeinbergerShayevitzQuadraticLoss.stepJ m₁ d₁ +
+                  (1 - t) * WeinbergerShayevitzQuadraticLoss.stepJ m₂ d₂
+'WeinbergerShayevitzQuadraticLoss.stepJ_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.recGain_convex : ∀ {r : ℝ},
+  |r| ≤ 1 →
+    ∀ {n : ℕ} {φ ψ : (Fin n → Bool) → ℝ},
+      WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+        WeinbergerShayevitzQuadraticLoss.IsBoundedTable ψ →
+          ∀ {t : ℝ},
+            0 ≤ t →
+              t ≤ 1 →
+                (WeinbergerShayevitzQuadraticLoss.recGain r fun x => t * φ x + (1 - t) * ψ x) ≤
+                  t * WeinbergerShayevitzQuadraticLoss.recGain r φ +
+                    (1 - t) * WeinbergerShayevitzQuadraticLoss.recGain r ψ
+'WeinbergerShayevitzQuadraticLoss.recGain_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.stepJ_le_two_sqrt_diff : ∀ {m d : ℝ},
+  |m + d| ≤ 1 →
+    |m - d| ≤ 1 →
+      WeinbergerShayevitzQuadraticLoss.stepJ m d ≤ 2 * √(1 - m ^ 2) - (√(1 - (m + d) ^ 2) + √(1 - (m - d) ^ 2))
+'WeinbergerShayevitzQuadraticLoss.stepJ_le_two_sqrt_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.stepJ_nonneg : ∀ {m d : ℝ}, |m| ≤ 1 → 0 ≤ WeinbergerShayevitzQuadraticLoss.stepJ m d
+'WeinbergerShayevitzQuadraticLoss.stepJ_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.recGain_nonneg : ∀ {r : ℝ},
+  |r| ≤ 1 →
+    ∀ {n : ℕ} {φ : (Fin n → Bool) → ℝ},
+      WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ → 0 ≤ WeinbergerShayevitzQuadraticLoss.recGain r φ
+'WeinbergerShayevitzQuadraticLoss.recGain_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.recGain_le_two_sqrt_var : ∀ {r : ℝ},
+  |r| ≤ 1 →
+    ∀ {n : ℕ} {φ : (Fin n → Bool) → ℝ},
+      WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+        WeinbergerShayevitzQuadraticLoss.recGain r φ ≤ 2 * √(1 - WeinbergerShayevitzQuadraticLoss.cubeAvg φ ^ 2)
+'WeinbergerShayevitzQuadraticLoss.recGain_le_two_sqrt_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.recGain_le_two : ∀ {r : ℝ},
+  |r| ≤ 1 →
+    ∀ {n : ℕ} {φ : (Fin n → Bool) → ℝ},
+      WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ → WeinbergerShayevitzQuadraticLoss.recGain r φ ≤ 2
+'WeinbergerShayevitzQuadraticLoss.recGain_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.recT_nonneg : ∀ (r : ℝ) {n : ℕ} (φ : (Fin n → Bool) → ℝ),
+  0 ≤ WeinbergerShayevitzQuadraticLoss.recT r φ
+'WeinbergerShayevitzQuadraticLoss.recT_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.recT_smul : ∀ (r : ℝ) {n : ℕ} (c : ℝ) (φ : (Fin n → Bool) → ℝ),
+  (WeinbergerShayevitzQuadraticLoss.recT r fun x => c * φ x) = c ^ 2 * WeinbergerShayevitzQuadraticLoss.recT r φ
+'WeinbergerShayevitzQuadraticLoss.recT_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.recT_parallelogram : ∀ (r : ℝ) {n : ℕ} (φ ψ : (Fin n → Bool) → ℝ),
+  ((WeinbergerShayevitzQuadraticLoss.recT r fun x => φ x + ψ x) +
+      WeinbergerShayevitzQuadraticLoss.recT r fun x => φ x - ψ x) =
+    2 * WeinbergerShayevitzQuadraticLoss.recT r φ + 2 * WeinbergerShayevitzQuadraticLoss.recT r ψ
+'WeinbergerShayevitzQuadraticLoss.recT_parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.recT_split : ∀ (r : ℝ) {n : ℕ} (φ : (Fin (n + 1) → Bool) → ℝ),
+  WeinbergerShayevitzQuadraticLoss.recT r φ =
+    WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ) ^ 2 +
+        WeinbergerShayevitzQuadraticLoss.recT r (WeinbergerShayevitzQuadraticLoss.splitA φ) +
+      r ^ 2 * WeinbergerShayevitzQuadraticLoss.recT r (WeinbergerShayevitzQuadraticLoss.splitB φ)
+'WeinbergerShayevitzQuadraticLoss.recT_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.tableVar_nonneg : ∀ {n : ℕ} (φ : (Fin n → Bool) → ℝ),
+  0 ≤ WeinbergerShayevitzQuadraticLoss.tableVar φ
+'WeinbergerShayevitzQuadraticLoss.tableVar_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.tableVar_succ : ∀ {n : ℕ} (φ : (Fin (n + 1) → Bool) → ℝ),
+  WeinbergerShayevitzQuadraticLoss.tableVar φ =
+    WeinbergerShayevitzQuadraticLoss.tableVar (WeinbergerShayevitzQuadraticLoss.splitA φ) +
+        WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ) ^ 2 +
+      WeinbergerShayevitzQuadraticLoss.tableVar (WeinbergerShayevitzQuadraticLoss.splitB φ)
+'WeinbergerShayevitzQuadraticLoss.tableVar_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.deg1Coeff_zero : ∀ {n : ℕ} (φ : (Fin (n + 1) → Bool) → ℝ),
+  WeinbergerShayevitzQuadraticLoss.deg1Coeff φ 0 =
+    WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ)
+'WeinbergerShayevitzQuadraticLoss.deg1Coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.deg1Coeff_succ : ∀ {n : ℕ} (φ : (Fin (n + 1) → Bool) → ℝ) (i : Fin n),
+  WeinbergerShayevitzQuadraticLoss.deg1Coeff φ i.succ =
+    WeinbergerShayevitzQuadraticLoss.deg1Coeff (WeinbergerShayevitzQuadraticLoss.splitA φ) i
+'WeinbergerShayevitzQuadraticLoss.deg1Coeff_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.deg1Weight_succ : ∀ {n : ℕ} (φ : (Fin (n + 1) → Bool) → ℝ),
+  WeinbergerShayevitzQuadraticLoss.deg1Weight φ =
+    WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ) ^ 2 +
+      WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.splitA φ)
+'WeinbergerShayevitzQuadraticLoss.deg1Weight_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.deg1Weight_le_tableVar : ∀ {n : ℕ} (φ : (Fin n → Bool) → ℝ),
+  WeinbergerShayevitzQuadraticLoss.deg1Weight φ ≤ WeinbergerShayevitzQuadraticLoss.tableVar φ
+'WeinbergerShayevitzQuadraticLoss.deg1Weight_le_tableVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.recT_le_tableVar : ∀ {r : ℝ},
+  |r| ≤ 1 →
+    ∀ {n : ℕ} (φ : (Fin n → Bool) → ℝ),
+      WeinbergerShayevitzQuadraticLoss.recT r φ ≤ WeinbergerShayevitzQuadraticLoss.tableVar φ
+'WeinbergerShayevitzQuadraticLoss.recT_le_tableVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.recT_le_deg1_add_sq_rem : ∀ {r : ℝ},
+  |r| ≤ 1 →
+    ∀ {n : ℕ} (φ : (Fin n → Bool) → ℝ),
+      WeinbergerShayevitzQuadraticLoss.recT r φ ≤
+        WeinbergerShayevitzQuadraticLoss.deg1Weight φ +
+          r ^ 2 * (WeinbergerShayevitzQuadraticLoss.tableVar φ - WeinbergerShayevitzQuadraticLoss.deg1Weight φ)
+'WeinbergerShayevitzQuadraticLoss.recT_le_deg1_add_sq_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.recGain_le_denom_control : ∀ {r μ t : ℝ},
+  |r| ≤ 1 →
+    |μ| ≤ 1 →
+      0 < t →
+        0 < 1 - μ ^ 2 - 2 * t →
+          ∀ {n : ℕ} {φ : (Fin n → Bool) → ℝ},
+            WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+              WeinbergerShayevitzQuadraticLoss.recGain r φ ≤
+                WeinbergerShayevitzQuadraticLoss.recT r φ / (1 - μ ^ 2 - 2 * t) +
+                  2 *
+                      ((WeinbergerShayevitzQuadraticLoss.cubeAvg φ - μ) ^ 2 +
+                        r ^ 2 * WeinbergerShayevitzQuadraticLoss.recT r φ) /
+                    t ^ 2
+'WeinbergerShayevitzQuadraticLoss.recGain_le_denom_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bscBit : ℝ → Bool → Bool → ℝ
+'WeinbergerShayevitzQuadraticLoss.bscBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.softJointProb : ℝ →
+  {n : ℕ} → ((Fin n → Bool) → ℝ) → (Fin n → Bool) → (Fin n → Bool) → Bool → ℝ
+'WeinbergerShayevitzQuadraticLoss.softJointProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.softPrefixProb : ℝ →
+  {n : ℕ} → ((Fin n → Bool) → ℝ) → (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ
+'WeinbergerShayevitzQuadraticLoss.softPrefixProb' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.softPrefixDiff : ℝ →
+  {n : ℕ} → ((Fin n → Bool) → ℝ) → (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ
+'WeinbergerShayevitzQuadraticLoss.softPrefixDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.softGain : ℝ → {n : ℕ} → ((Fin n → Bool) → ℝ) → ℝ
+'WeinbergerShayevitzQuadraticLoss.softGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.restrictCoord : {n : ℕ} →
+  Fin (n + 1) → Bool → ((Fin (n + 1) → Bool) → ℝ) → (Fin n → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.restrictCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.bscBit_nonneg : ∀ {α : ℝ},
+  0 ≤ α → α ≤ 1 → ∀ (x y : Bool), 0 ≤ WeinbergerShayevitzQuadraticLoss.bscBit α x y
+'WeinbergerShayevitzQuadraticLoss.bscBit_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bscBit_sum_y : ∀ (α : ℝ) (x : Bool),
+  WeinbergerShayevitzQuadraticLoss.bscBit α x true + WeinbergerShayevitzQuadraticLoss.bscBit α x false = 1
+'WeinbergerShayevitzQuadraticLoss.bscBit_sum_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bscBit_sum_x : ∀ (α : ℝ) (y : Bool),
+  WeinbergerShayevitzQuadraticLoss.bscBit α true y + WeinbergerShayevitzQuadraticLoss.bscBit α false y = 1
+'WeinbergerShayevitzQuadraticLoss.bscBit_sum_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bscBit_corr : ∀ (r : ℝ) (x y : Bool),
+  WeinbergerShayevitzQuadraticLoss.bscBit ((1 - r) / 2) x y =
+    (1 + r * WeinbergerShayevitzQuadraticLoss.bitSign x * WeinbergerShayevitzQuadraticLoss.bitSign y) / 2
+'WeinbergerShayevitzQuadraticLoss.bscBit_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bscBit_sum_y_sign : ∀ (α : ℝ) (x : Bool),
+  WeinbergerShayevitzQuadraticLoss.bscBit α x true * WeinbergerShayevitzQuadraticLoss.bitSign true +
+      WeinbergerShayevitzQuadraticLoss.bscBit α x false * WeinbergerShayevitzQuadraticLoss.bitSign false =
+    (1 - 2 * α) * WeinbergerShayevitzQuadraticLoss.bitSign x
+'WeinbergerShayevitzQuadraticLoss.bscBit_sum_y_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.bscWeight_nonneg : ∀ {α : ℝ},
+  0 ≤ α → α ≤ 1 → ∀ {n : ℕ} (x y : Fin n → Bool), 0 ≤ WeinbergerShayevitzQuadraticLoss.bscWeight α x y
+'WeinbergerShayevitzQuadraticLoss.bscWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.jointProb_nonneg : ∀ {α : ℝ},
+  0 ≤ α → α ≤ 1 → ∀ {n : ℕ} (x y : Fin n → Bool), 0 ≤ WeinbergerShayevitzQuadraticLoss.jointProb α x y
+'WeinbergerShayevitzQuadraticLoss.jointProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bscWeight_succ : ∀ (α : ℝ) {n : ℕ} (x0 y0 : Bool) (z w : Fin n → Bool),
+  WeinbergerShayevitzQuadraticLoss.bscWeight α (Fin.cons x0 z) (Fin.cons y0 w) =
+    WeinbergerShayevitzQuadraticLoss.bscBit α x0 y0 * WeinbergerShayevitzQuadraticLoss.bscWeight α z w
+'WeinbergerShayevitzQuadraticLoss.bscWeight_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.bscWeight_insertNth : ∀ (α : ℝ) {n : ℕ} (j : Fin (n + 1)) (x0 y0 : Bool)
+  (z w : Fin n → Bool),
+  WeinbergerShayevitzQuadraticLoss.bscWeight α (j.insertNth x0 z) (j.insertNth y0 w) =
+    WeinbergerShayevitzQuadraticLoss.bscBit α x0 y0 * WeinbergerShayevitzQuadraticLoss.bscWeight α z w
+'WeinbergerShayevitzQuadraticLoss.bscWeight_insertNth' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.sum_bscWeight_y : ∀ (α : ℝ) {n : ℕ} (x : Fin n → Bool),
+  ∑ y, WeinbergerShayevitzQuadraticLoss.bscWeight α x y = 1
+'WeinbergerShayevitzQuadraticLoss.sum_bscWeight_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.sum_jointProb_xy : ∀ (α : ℝ) {n : ℕ},
+  ∑ x, ∑ y, WeinbergerShayevitzQuadraticLoss.jointProb α x y = 1
+'WeinbergerShayevitzQuadraticLoss.sum_jointProb_xy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.sum_cube_insertNth : ∀ {n : ℕ} (j : Fin (n + 1)) (φ : (Fin (n + 1) → Bool) → ℝ),
+  ∑ x, φ x = ∑ z, φ (j.insertNth true z) + ∑ z, φ (j.insertNth false z)
+'WeinbergerShayevitzQuadraticLoss.sum_cube_insertNth' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.sum_partition_prefix_advice : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n)
+  (F : (Fin n → Bool) → (Fin n → Bool) → ℝ),
+  ∑ x, ∑ y, F x y = ∑ pre, ∑ b, ∑ x, ∑ y, if f x = b ∧ ∀ (j : Fin ↑i), y ⟨↑j, ⋯⟩ = pre j then F x y else 0
+'WeinbergerShayevitzQuadraticLoss.sum_partition_prefix_advice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.prefixAdviceProb_nonneg : ∀ {α : ℝ},
+  0 ≤ α →
+    α ≤ 1 →
+      ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin ↑i → Bool) (b : Bool),
+        0 ≤ WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b
+'WeinbergerShayevitzQuadraticLoss.prefixAdviceProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb_nonneg : ∀ {α : ℝ},
+  0 ≤ α →
+    α ≤ 1 →
+      ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin ↑i → Bool) (b : Bool),
+        0 ≤ WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b
+'WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb_le : ∀ {α : ℝ},
+  0 ≤ α →
+    α ≤ 1 →
+      ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin ↑i → Bool) (b : Bool),
+        WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b ≤
+          WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b
+'WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.bucket_sq_err_eq : ∀ {α : ℝ} {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n)
+  (pre : Fin ↑i → Bool) (b : Bool) (c : ℝ),
+  (∑ x,
+      ∑ y,
+        if f x = b ∧ ∀ (j : Fin ↑i), y ⟨↑j, ⋯⟩ = pre j then
+          WeinbergerShayevitzQuadraticLoss.jointProb α x y * (WeinbergerShayevitzQuadraticLoss.bitVal (y i) - c) ^ 2
+        else 0) =
+    WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b * (1 - c) ^ 2 +
+      (WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b -
+          WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b) *
+        c ^ 2
+'WeinbergerShayevitzQuadraticLoss.bucket_sq_err_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.seqPredError_decomp : ∀ {α : ℝ},
+  0 ≤ α →
+    α ≤ 1 →
+      ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (q : (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ),
+        WeinbergerShayevitzQuadraticLoss.seqPredError α f q =
+          ∑ i,
+              ∑ pre,
+                ∑ b,
+                  WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b *
+                      WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b *
+                    (1 - WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b) +
+            ∑ i,
+              ∑ pre,
+                ∑ b,
+                  WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b *
+                    (q i pre b - WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b) ^ 2
+'WeinbergerShayevitzQuadraticLoss.seqPredError_decomp' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form : ∀ {n : ℕ} (α : ℝ),
+  0 ≤ α →
+    α ≤ 1 →
+      ∀ (f : (Fin n → Bool) → Bool),
+        WeinbergerShayevitzQuadraticLoss.smse α f =
+            ∑ i,
+              ∑ pre,
+                ∑ b,
+                  WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b *
+                      WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b *
+                    (1 - WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b) ∧
+          ∀ (q : (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ),
+            WeinbergerShayevitzQuadraticLoss.smse α f ≤ WeinbergerShayevitzQuadraticLoss.seqPredError α f q
+'WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+WeinbergerShayevitzQuadraticLoss.softJointProb_boolToSign : ∀ (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool)
+  (x y : Fin n → Bool) (b : Bool),
+  WeinbergerShayevitzQuadraticLoss.softJointProb α (WeinbergerShayevitzQuadraticLoss.boolToSign f) x y b =
+    if f x = b then WeinbergerShayevitzQuadraticLoss.jointProb α x y else 0
+'WeinbergerShayevitzQuadraticLoss.softJointProb_boolToSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.softPrefixProb_boolToSign : ∀ (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n)
+  (pre : Fin ↑i → Bool) (b : Bool),
+  WeinbergerShayevitzQuadraticLoss.softPrefixProb α (WeinbergerShayevitzQuadraticLoss.boolToSign f) i pre b =
+    WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b
+'WeinbergerShayevitzQuadraticLoss.softPrefixProb_boolToSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.softPrefixDiff_boolToSign : ∀ (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n)
+  (pre : Fin ↑i → Bool) (b : Bool),
+  WeinbergerShayevitzQuadraticLoss.softPrefixDiff α (WeinbergerShayevitzQuadraticLoss.boolToSign f) i pre b =
+    2 * WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b -
+      WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b
+'WeinbergerShayevitzQuadraticLoss.softPrefixDiff_boolToSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.sum_prefixAdviceProb_eq_one : ∀ (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool)
+  (i : Fin n), ∑ pre, ∑ b, WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b = 1
+'WeinbergerShayevitzQuadraticLoss.sum_prefixAdviceProb_eq_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.sub_four_smse_eq_softGain : ∀ {n : ℕ} (α : ℝ),
+  0 ≤ α →
+    α ≤ 1 →
+      ∀ (f : (Fin n → Bool) → Bool),
+        ↑n - 4 * WeinbergerShayevitzQuadraticLoss.smse α f =
+          WeinbergerShayevitzQuadraticLoss.softGain α (WeinbergerShayevitzQuadraticLoss.boolToSign f)
+'WeinbergerShayevitzQuadraticLoss.sub_four_smse_eq_softGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.softPrefixProb_zero : ∀ {n : ℕ} (r : ℝ) (φ : (Fin (n + 1) → Bool) → ℝ)
+  (pre : Fin ↑0 → Bool) (b : Bool),
+  WeinbergerShayevitzQuadraticLoss.softPrefixProb ((1 - r) / 2) φ 0 pre b =
+    (1 + WeinbergerShayevitzQuadraticLoss.bitSign b * WeinbergerShayevitzQuadraticLoss.cubeAvg φ) / 2
+'WeinbergerShayevitzQuadraticLoss.softPrefixProb_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.softPrefixDiff_zero : ∀ {n : ℕ} (r : ℝ) (φ : (Fin (n + 1) → Bool) → ℝ)
+  (pre : Fin ↑0 → Bool) (b : Bool),
+  WeinbergerShayevitzQuadraticLoss.softPrefixDiff ((1 - r) / 2) φ 0 pre b =
+    WeinbergerShayevitzQuadraticLoss.bitSign b * r *
+        WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.splitB φ) /
+      2
+'WeinbergerShayevitzQuadraticLoss.softPrefixDiff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.softPrefixProb_succ : ∀ {n : ℕ} (r : ℝ) (φ : (Fin (n + 1) → Bool) → ℝ) (k : Fin n)
+  (y0 : Bool) (pre' : Fin ↑k → Bool) (b : Bool),
+  WeinbergerShayevitzQuadraticLoss.softPrefixProb ((1 - r) / 2) φ k.succ (Fin.cons y0 pre') b =
+    1 / 2 *
+      WeinbergerShayevitzQuadraticLoss.softPrefixProb ((1 - r) / 2)
+        (fun z =>
+          WeinbergerShayevitzQuadraticLoss.splitA φ z +
+            r * WeinbergerShayevitzQuadraticLoss.bitSign y0 * WeinbergerShayevitzQuadraticLoss.splitB φ z)
+        k pre' b
+'WeinbergerShayevitzQuadraticLoss.softPrefixProb_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.softPrefixDiff_succ : ∀ {n : ℕ} (r : ℝ) (φ : (Fin (n + 1) → Bool) → ℝ) (k : Fin n)
+  (y0 : Bool) (pre' : Fin ↑k → Bool) (b : Bool),
+  WeinbergerShayevitzQuadraticLoss.softPrefixDiff ((1 - r) / 2) φ k.succ (Fin.cons y0 pre') b =
+    1 / 2 *
+      WeinbergerShayevitzQuadraticLoss.softPrefixDiff ((1 - r) / 2)
+        (fun z =>
+          WeinbergerShayevitzQuadraticLoss.splitA φ z +
+            r * WeinbergerShayevitzQuadraticLoss.bitSign y0 * WeinbergerShayevitzQuadraticLoss.splitB φ z)
+        k pre' b
+'WeinbergerShayevitzQuadraticLoss.softPrefixDiff_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.softGain_eq_sq_mul_recGain : ∀ {r : ℝ},
+  |r| ≤ 1 →
+    ∀ {n : ℕ} {φ : (Fin n → Bool) → ℝ},
+      WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+        WeinbergerShayevitzQuadraticLoss.softGain ((1 - r) / 2) φ = r ^ 2 * WeinbergerShayevitzQuadraticLoss.recGain r φ
+'WeinbergerShayevitzQuadraticLoss.softGain_eq_sq_mul_recGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.sub_four_smse_eq_sq_mul_recGain : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) {r : ℝ},
+  |r| ≤ 1 →
+    ↑n - 4 * WeinbergerShayevitzQuadraticLoss.smse ((1 - r) / 2) f =
+      r ^ 2 * WeinbergerShayevitzQuadraticLoss.recGain r (WeinbergerShayevitzQuadraticLoss.boolToSign f)
+'WeinbergerShayevitzQuadraticLoss.sub_four_smse_eq_sq_mul_recGain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.normGain_eq_recGain : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) {r : ℝ},
+  0 < r →
+    r ≤ 1 →
+      WeinbergerShayevitzQuadraticLoss.normGain r f =
+        WeinbergerShayevitzQuadraticLoss.recGain r (WeinbergerShayevitzQuadraticLoss.boolToSign f)
+'WeinbergerShayevitzQuadraticLoss.normGain_eq_recGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.recGain_signedDictator : ∀ (r : ℝ) {n : ℕ} (j : Fin n) (σ : Bool),
+  WeinbergerShayevitzQuadraticLoss.recGain r
+      (WeinbergerShayevitzQuadraticLoss.boolToSign (WeinbergerShayevitzQuadraticLoss.signedDictator σ j)) =
+    1
+'WeinbergerShayevitzQuadraticLoss.recGain_signedDictator' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.smse_dictator : ∀ {n : ℕ} (j : Fin n) (σ : Bool) (α : ℝ),
+  0 ≤ α →
+    α ≤ 1 →
+      WeinbergerShayevitzQuadraticLoss.smse α (WeinbergerShayevitzQuadraticLoss.signedDictator σ j) =
+        (↑n - (1 - 2 * α) ^ 2) / 4
+'WeinbergerShayevitzQuadraticLoss.smse_dictator' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.recGain_maj3 : ∀ {n : ℕ} (hn : 3 ≤ n) {r : ℝ},
+  |r| ≤ 1 →
+    WeinbergerShayevitzQuadraticLoss.recGain r
+        (WeinbergerShayevitzQuadraticLoss.boolToSign (WeinbergerShayevitzQuadraticLoss.maj3 hn)) =
+      1 / 4 + 1 / (4 - r ^ 2) + (2 + r ^ 2 + r ^ 4) / 8
+'WeinbergerShayevitzQuadraticLoss.recGain_maj3' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.smse_maj3 : ∀ {n : ℕ} (hn : 3 ≤ n) (α : ℝ),
+  0 ≤ α →
+    α ≤ 1 →
+      have u := (1 - 2 * α) ^ 2;
+      WeinbergerShayevitzQuadraticLoss.smse α (WeinbergerShayevitzQuadraticLoss.maj3 hn) =
+        (↑n - u * (1 / 4 + 1 / (4 - u) + (2 + u + u ^ 2) / 8)) / 4
+'WeinbergerShayevitzQuadraticLoss.smse_maj3' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.softJointProb_nonneg : ∀ {α : ℝ},
+  0 ≤ α →
+    α ≤ 1 →
+      ∀ {n : ℕ} {φ : (Fin n → Bool) → ℝ},
+        WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+          ∀ (x y : Fin n → Bool) (b : Bool), 0 ≤ WeinbergerShayevitzQuadraticLoss.softJointProb α φ x y b
+'WeinbergerShayevitzQuadraticLoss.softJointProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.sum_softPrefixProb_eq_one : ∀ (α : ℝ) {n : ℕ} (φ : (Fin n → Bool) → ℝ) (i : Fin n),
+  ∑ pre, ∑ b, WeinbergerShayevitzQuadraticLoss.softPrefixProb α φ i pre b = 1
+'WeinbergerShayevitzQuadraticLoss.sum_softPrefixProb_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.softGain_coord_term_le : ∀ {n : ℕ} (j : Fin (n + 1)) {r : ℝ},
+  |r| ≤ 1 →
+    ∀ {φ : (Fin (n + 1) → Bool) → ℝ},
+      WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+        ∑ pre,
+            ∑ b,
+              WeinbergerShayevitzQuadraticLoss.softPrefixDiff ((1 - r) / 2) φ j pre b ^ 2 /
+                WeinbergerShayevitzQuadraticLoss.softPrefixProb ((1 - r) / 2) φ j pre b ≤
+          r ^ 2
+'WeinbergerShayevitzQuadraticLoss.softGain_coord_term_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.softGain_le_add_restrict : ∀ {n : ℕ} (j : Fin (n + 1)) {r : ℝ},
+  |r| ≤ 1 →
+    ∀ {φ : (Fin (n + 1) → Bool) → ℝ},
+      WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+        WeinbergerShayevitzQuadraticLoss.softGain ((1 - r) / 2) φ ≤
+          r ^ 2 +
+            (WeinbergerShayevitzQuadraticLoss.softGain ((1 - r) / 2)
+                  (WeinbergerShayevitzQuadraticLoss.restrictCoord j true φ) +
+                WeinbergerShayevitzQuadraticLoss.softGain ((1 - r) / 2)
+                  (WeinbergerShayevitzQuadraticLoss.restrictCoord j false φ)) /
+              2
+'WeinbergerShayevitzQuadraticLoss.softGain_le_add_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.recGain_le_one_add_restrict : ∀ {n : ℕ} (j : Fin (n + 1)) {s : ℝ},
+  0 < s →
+    s ≤ 1 →
+      ∀ {φ : (Fin (n + 1) → Bool) → ℝ},
+        WeinbergerShayevitzQuadraticLoss.IsBoundedTable φ →
+          WeinbergerShayevitzQuadraticLoss.recGain s φ ≤
+            1 +
+              (WeinbergerShayevitzQuadraticLoss.recGain s (WeinbergerShayevitzQuadraticLoss.restrictCoord j true φ) +
+                  WeinbergerShayevitzQuadraticLoss.recGain s
+                    (WeinbergerShayevitzQuadraticLoss.restrictCoord j false φ)) /
+                2
+'WeinbergerShayevitzQuadraticLoss.recGain_le_one_add_restrict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.linForm : {n : ℕ} → (Fin n → ℝ) → (Fin n → Bool) → ℝ
+'WeinbergerShayevitzQuadraticLoss.linForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_sq_mul_le : ∀ {n : ℕ} (u v : (Fin n → Bool) → ℝ),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => u x * v x) ^ 2 ≤
+    (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => u x ^ 2) *
+      WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => v x ^ 2
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_sq_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.linForm_succ : ∀ {n : ℕ} (a : Fin (n + 1) → ℝ) (b : Bool) (z : Fin n → Bool),
+  WeinbergerShayevitzQuadraticLoss.linForm a (Fin.cons b z) =
+    a 0 * WeinbergerShayevitzQuadraticLoss.bitSign b + WeinbergerShayevitzQuadraticLoss.linForm (fun i => a i.succ) z
+'WeinbergerShayevitzQuadraticLoss.linForm_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_eq_zero : ∀ {n : ℕ} (a : Fin n → ℝ),
+  WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.linForm a) = 0
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_sq : ∀ {n : ℕ} (a : Fin n → ℝ),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => WeinbergerShayevitzQuadraticLoss.linForm a x ^ 2) = ∑ i, a i ^ 2
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_cube : ∀ {n : ℕ} (a : Fin n → ℝ),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => WeinbergerShayevitzQuadraticLoss.linForm a x ^ 3) = 0
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_four : ∀ {n : ℕ} (a : Fin n → ℝ),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => WeinbergerShayevitzQuadraticLoss.linForm a x ^ 4) =
+    3 * (∑ i, a i ^ 2) ^ 2 - 2 * ∑ i, a i ^ 4
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_four_le : ∀ {n : ℕ} (a : Fin n → ℝ),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => WeinbergerShayevitzQuadraticLoss.linForm a x ^ 4) ≤
+    3 * (∑ i, a i ^ 2) ^ 2
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_four_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_six_le : ∀ {n : ℕ} (a : Fin n → ℝ),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => WeinbergerShayevitzQuadraticLoss.linForm a x ^ 6) ≤
+    15 * (∑ i, a i ^ 2) ^ 3
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_six_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+WeinbergerShayevitzQuadraticLoss.add_two_pow_six_le : ∀ (u : ℝ), 0 ≤ u → (u + 2) ^ 6 ≤ 32 * (u ^ 6 + 64)
+'WeinbergerShayevitzQuadraticLoss.add_two_pow_six_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.boolVar_eq_tableVar : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool),
+  WeinbergerShayevitzQuadraticLoss.boolVar f =
+    WeinbergerShayevitzQuadraticLoss.tableVar (WeinbergerShayevitzQuadraticLoss.boolToSign f)
+'WeinbergerShayevitzQuadraticLoss.boolVar_eq_tableVar' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.highDegWeight_nonneg : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool),
+  0 ≤ WeinbergerShayevitzQuadraticLoss.highDegWeight f
+'WeinbergerShayevitzQuadraticLoss.highDegWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.deg1Weight_le_one : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool),
+  WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f) ≤ 1
+'WeinbergerShayevitzQuadraticLoss.deg1Weight_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_approx_sub_sq : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool),
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x =>
+      (WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.boolToSign f) +
+            WeinbergerShayevitzQuadraticLoss.linForm
+              (WeinbergerShayevitzQuadraticLoss.deg1Coeff (WeinbergerShayevitzQuadraticLoss.boolToSign f)) x -
+          WeinbergerShayevitzQuadraticLoss.boolToSign f x) ^
+        2) =
+    WeinbergerShayevitzQuadraticLoss.highDegWeight f
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_approx_sub_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_B_sq_exact : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool),
+  have F := WeinbergerShayevitzQuadraticLoss.boolToSign f;
+  have μ := WeinbergerShayevitzQuadraticLoss.cubeAvg F;
+  have a := WeinbergerShayevitzQuadraticLoss.deg1Coeff F;
+  have W := WeinbergerShayevitzQuadraticLoss.deg1Weight F;
+  have D := WeinbergerShayevitzQuadraticLoss.highDegWeight f;
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => ((μ + WeinbergerShayevitzQuadraticLoss.linForm a x) ^ 2 - 1) ^ 2) =
+    D ^ 2 + 4 * μ ^ 2 * W + 2 * (W ^ 2 - ∑ i, a i ^ 4)
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_B_sq_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.cubeAvg_B_sq_le_51_sqrt_D : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool),
+  have F := WeinbergerShayevitzQuadraticLoss.boolToSign f;
+  have μ := WeinbergerShayevitzQuadraticLoss.cubeAvg F;
+  have a := WeinbergerShayevitzQuadraticLoss.deg1Coeff F;
+  (WeinbergerShayevitzQuadraticLoss.cubeAvg fun x => ((μ + WeinbergerShayevitzQuadraticLoss.linForm a x) ^ 2 - 1) ^ 2) ≤
+    51 * √(WeinbergerShayevitzQuadraticLoss.highDegWeight f)
+'WeinbergerShayevitzQuadraticLoss.cubeAvg_B_sq_le_51_sqrt_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.disagreementProb_signedDictator : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (σ : Bool)
+  (j : Fin n),
+  WeinbergerShayevitzQuadraticLoss.disagreementProb f (WeinbergerShayevitzQuadraticLoss.signedDictator σ j) =
+    (1 -
+        WeinbergerShayevitzQuadraticLoss.bitSign σ *
+          WeinbergerShayevitzQuadraticLoss.deg1Coeff (WeinbergerShayevitzQuadraticLoss.boolToSign f) j) /
+      2
+'WeinbergerShayevitzQuadraticLoss.disagreementProb_signedDictator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool),
+  0 < WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f) →
+    ∃ σ j,
+      WeinbergerShayevitzQuadraticLoss.disagreementProb f (WeinbergerShayevitzQuadraticLoss.signedDictator σ j) ≤
+        (WeinbergerShayevitzQuadraticLoss.highDegWeight f +
+            51 * √(WeinbergerShayevitzQuadraticLoss.highDegWeight f) /
+              (2 * WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f))) /
+          2
+'WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+WeinbergerShayevitzQuadraticLoss.minSmse_le : ∀ (α : ℝ) {n : ℕ} (g : (Fin n → Bool) → Bool),
+  WeinbergerShayevitzQuadraticLoss.minSmse α n ≤ WeinbergerShayevitzQuadraticLoss.smse α g
+'WeinbergerShayevitzQuadraticLoss.minSmse_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (r : ℝ),
+  0 < r → r ≤ 1 → WeinbergerShayevitzQuadraticLoss.normGain r f ≤ 2 * √(WeinbergerShayevitzQuadraticLoss.boolVar f)
+'WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (r t : ℝ),
+  0 < r →
+    r ≤ 1 →
+      0 < t →
+        2 * t < WeinbergerShayevitzQuadraticLoss.boolVar f →
+          WeinbergerShayevitzQuadraticLoss.normGain r f ≤
+            (WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f) +
+                  r ^ 2 * WeinbergerShayevitzQuadraticLoss.highDegWeight f) /
+                (WeinbergerShayevitzQuadraticLoss.boolVar f - 2 * t) +
+              2 * r ^ 2 * WeinbergerShayevitzQuadraticLoss.boolVar f / t ^ 2
+'WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (σ : Bool)
+  (j : Fin n) (s : ℝ),
+  0 < s →
+    s ≤ 1 →
+      WeinbergerShayevitzQuadraticLoss.normGain s f ≤
+        1 +
+          4 *
+            √(WeinbergerShayevitzQuadraticLoss.disagreementProb f (WeinbergerShayevitzQuadraticLoss.signedDictator σ j))
+'WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.highDegWeight_bound_of_gain_ge : ∀ {n : ℕ} (f : (Fin n → Bool) → Bool) {r δ t : ℝ},
+  0 < r →
+    r ≤ 1 →
+      0 ≤ δ →
+        δ ≤ 1 / 2 →
+          0 < t →
+            t < 1 / 32 →
+              1 - δ ≤ WeinbergerShayevitzQuadraticLoss.normGain r f →
+                1 / 16 ≤ WeinbergerShayevitzQuadraticLoss.boolVar f ∧
+                  (1 - r ^ 2) * WeinbergerShayevitzQuadraticLoss.highDegWeight f ≤ 2 * t + δ + 2 * r ^ 2 / t ^ 2
+'WeinbergerShayevitzQuadraticLoss.highDegWeight_bound_of_gain_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+WeinbergerShayevitzQuadraticLoss.high_noise_stability : ∀ (ε : ℝ),
+  0 < ε →
+    ∃ δ,
+      0 < δ ∧
+        δ ≤ 1 ∧
+          ∀ (n : ℕ) (f : (Fin n → Bool) → Bool) (r : ℝ),
+            0 < r →
+              r ≤ δ →
+                1 - δ ≤ WeinbergerShayevitzQuadraticLoss.normGain r f →
+                  ∃ σ j,
+                    WeinbergerShayevitzQuadraticLoss.disagreementProb f
+                        (WeinbergerShayevitzQuadraticLoss.signedDictator σ j) <
+                      ε
+'WeinbergerShayevitzQuadraticLoss.high_noise_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+@WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound : ∀ {n : ℕ},
+  3 ≤ n →
+    ∀ (f : (Fin n → Bool) → Bool) (r s : ℝ),
+      0 < r →
+        r ≤ 1 / 10 ^ 40 →
+          0 < s →
+            s ≤ 1 →
+              9 / 10 ≤ s ^ 2 →
+                1 / 10 ^ 20 * r ^ 2 / 4 ≤
+                  max (WeinbergerShayevitzQuadraticLoss.smseRegret ((1 - r) / 2) f)
+                    (WeinbergerShayevitzQuadraticLoss.smseRegret ((1 - s) / 2) f)
+'WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum : ∀ (f : (n : ℕ) → (Fin n → Bool) → Bool),
+  ¬∀ (α : ℝ),
+      0 < α →
+        α < 1 / 2 → Filter.Tendsto (fun n => WeinbergerShayevitzQuadraticLoss.smseRegret α (f n)) Filter.atTop (nhds 0)
+'WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

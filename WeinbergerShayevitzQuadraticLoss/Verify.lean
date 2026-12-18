@@ -1,0 +1,455 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+public import WeinbergerShayevitzQuadraticLoss
+
+/-!
+# Verification Entrypoint
+
+Runs `#check` and `#print axioms` on all 147 public declarations
+(21 specification definitions, 10 compared theorems, and all supporting public lemmas).
+-/
+
+#check @WeinbergerShayevitzQuadraticLoss.bitVal
+#print axioms WeinbergerShayevitzQuadraticLoss.bitVal
+
+#check @WeinbergerShayevitzQuadraticLoss.bitSign
+#print axioms WeinbergerShayevitzQuadraticLoss.bitSign
+
+#check @WeinbergerShayevitzQuadraticLoss.bscWeight
+#print axioms WeinbergerShayevitzQuadraticLoss.bscWeight
+
+#check @WeinbergerShayevitzQuadraticLoss.jointProb
+#print axioms WeinbergerShayevitzQuadraticLoss.jointProb
+
+#check @WeinbergerShayevitzQuadraticLoss.prefixAdviceProb
+#print axioms WeinbergerShayevitzQuadraticLoss.prefixAdviceProb
+
+#check @WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb
+#print axioms WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb
+
+#check @WeinbergerShayevitzQuadraticLoss.bayesPredictor
+#print axioms WeinbergerShayevitzQuadraticLoss.bayesPredictor
+
+#check @WeinbergerShayevitzQuadraticLoss.seqPredError
+#print axioms WeinbergerShayevitzQuadraticLoss.seqPredError
+
+#check @WeinbergerShayevitzQuadraticLoss.smse
+#print axioms WeinbergerShayevitzQuadraticLoss.smse
+
+#check @WeinbergerShayevitzQuadraticLoss.minSmse
+#print axioms WeinbergerShayevitzQuadraticLoss.minSmse
+
+#check @WeinbergerShayevitzQuadraticLoss.smseRegret
+#print axioms WeinbergerShayevitzQuadraticLoss.smseRegret
+
+#check @WeinbergerShayevitzQuadraticLoss.boolToSign
+#print axioms WeinbergerShayevitzQuadraticLoss.boolToSign
+
+#check @WeinbergerShayevitzQuadraticLoss.signedDictator
+#print axioms WeinbergerShayevitzQuadraticLoss.signedDictator
+
+#check @WeinbergerShayevitzQuadraticLoss.maj3
+#print axioms WeinbergerShayevitzQuadraticLoss.maj3
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg
+
+#check @WeinbergerShayevitzQuadraticLoss.deg1Coeff
+#print axioms WeinbergerShayevitzQuadraticLoss.deg1Coeff
+
+#check @WeinbergerShayevitzQuadraticLoss.deg1Weight
+#print axioms WeinbergerShayevitzQuadraticLoss.deg1Weight
+
+#check @WeinbergerShayevitzQuadraticLoss.boolVar
+#print axioms WeinbergerShayevitzQuadraticLoss.boolVar
+
+#check @WeinbergerShayevitzQuadraticLoss.highDegWeight
+#print axioms WeinbergerShayevitzQuadraticLoss.highDegWeight
+
+#check @WeinbergerShayevitzQuadraticLoss.disagreementProb
+#print axioms WeinbergerShayevitzQuadraticLoss.disagreementProb
+
+#check @WeinbergerShayevitzQuadraticLoss.normGain
+#print axioms WeinbergerShayevitzQuadraticLoss.normGain
+
+#check @WeinbergerShayevitzQuadraticLoss.IsBoundedTable
+#print axioms WeinbergerShayevitzQuadraticLoss.IsBoundedTable
+
+#check @WeinbergerShayevitzQuadraticLoss.splitA
+#print axioms WeinbergerShayevitzQuadraticLoss.splitA
+
+#check @WeinbergerShayevitzQuadraticLoss.splitB
+#print axioms WeinbergerShayevitzQuadraticLoss.splitB
+
+#check @WeinbergerShayevitzQuadraticLoss.stepJ
+#print axioms WeinbergerShayevitzQuadraticLoss.stepJ
+
+#check @WeinbergerShayevitzQuadraticLoss.recGain
+#print axioms WeinbergerShayevitzQuadraticLoss.recGain
+
+#check @WeinbergerShayevitzQuadraticLoss.recT
+#print axioms WeinbergerShayevitzQuadraticLoss.recT
+
+#check @WeinbergerShayevitzQuadraticLoss.tableVar
+#print axioms WeinbergerShayevitzQuadraticLoss.tableVar
+
+#check @WeinbergerShayevitzQuadraticLoss.bitSign_sq
+#print axioms WeinbergerShayevitzQuadraticLoss.bitSign_sq
+
+#check @WeinbergerShayevitzQuadraticLoss.bitSign_abs
+#print axioms WeinbergerShayevitzQuadraticLoss.bitSign_abs
+
+#check @WeinbergerShayevitzQuadraticLoss.bitSign_not
+#print axioms WeinbergerShayevitzQuadraticLoss.bitSign_not
+
+#check @WeinbergerShayevitzQuadraticLoss.isBoundedTable_boolToSign
+#print axioms WeinbergerShayevitzQuadraticLoss.isBoundedTable_boolToSign
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_const
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_const
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_zero
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_zero
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_add
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_add
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_sub
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_sub
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_mul_left
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_mul_left
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_mul_right
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_mul_right
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_mono
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_mono
+
+#check @WeinbergerShayevitzQuadraticLoss.abs_cubeAvg_le
+#print axioms WeinbergerShayevitzQuadraticLoss.abs_cubeAvg_le
+
+#check @WeinbergerShayevitzQuadraticLoss.abs_cubeAvg_le_one
+#print axioms WeinbergerShayevitzQuadraticLoss.abs_cubeAvg_le_one
+
+#check @WeinbergerShayevitzQuadraticLoss.sum_cube_succ
+#print axioms WeinbergerShayevitzQuadraticLoss.sum_cube_succ
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_succ
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_succ
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_splitA
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_splitA
+
+#check @WeinbergerShayevitzQuadraticLoss.splitA_add_splitB
+#print axioms WeinbergerShayevitzQuadraticLoss.splitA_add_splitB
+
+#check @WeinbergerShayevitzQuadraticLoss.splitA_sub_splitB
+#print axioms WeinbergerShayevitzQuadraticLoss.splitA_sub_splitB
+
+#check @WeinbergerShayevitzQuadraticLoss.abs_avg_add_splitB_le_one
+#print axioms WeinbergerShayevitzQuadraticLoss.abs_avg_add_splitB_le_one
+
+#check @WeinbergerShayevitzQuadraticLoss.abs_avg_sub_splitB_le_one
+#print axioms WeinbergerShayevitzQuadraticLoss.abs_avg_sub_splitB_le_one
+
+#check @WeinbergerShayevitzQuadraticLoss.isBoundedTable_child
+#print axioms WeinbergerShayevitzQuadraticLoss.isBoundedTable_child
+
+#check @WeinbergerShayevitzQuadraticLoss.isBoundedTable_convex
+#print axioms WeinbergerShayevitzQuadraticLoss.isBoundedTable_convex
+
+#check @WeinbergerShayevitzQuadraticLoss.recGain_const
+#print axioms WeinbergerShayevitzQuadraticLoss.recGain_const
+
+#check @WeinbergerShayevitzQuadraticLoss.quad_perspective_add
+#print axioms WeinbergerShayevitzQuadraticLoss.quad_perspective_add
+
+#check @WeinbergerShayevitzQuadraticLoss.quad_perspective_convex
+#print axioms WeinbergerShayevitzQuadraticLoss.quad_perspective_convex
+
+#check @WeinbergerShayevitzQuadraticLoss.stepJ_eq_half_sum
+#print axioms WeinbergerShayevitzQuadraticLoss.stepJ_eq_half_sum
+
+#check @WeinbergerShayevitzQuadraticLoss.stepJ_convex
+#print axioms WeinbergerShayevitzQuadraticLoss.stepJ_convex
+
+#check @WeinbergerShayevitzQuadraticLoss.recGain_convex
+#print axioms WeinbergerShayevitzQuadraticLoss.recGain_convex
+
+#check @WeinbergerShayevitzQuadraticLoss.stepJ_le_two_sqrt_diff
+#print axioms WeinbergerShayevitzQuadraticLoss.stepJ_le_two_sqrt_diff
+
+#check @WeinbergerShayevitzQuadraticLoss.stepJ_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.stepJ_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.recGain_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.recGain_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.recGain_le_two_sqrt_var
+#print axioms WeinbergerShayevitzQuadraticLoss.recGain_le_two_sqrt_var
+
+#check @WeinbergerShayevitzQuadraticLoss.recGain_le_two
+#print axioms WeinbergerShayevitzQuadraticLoss.recGain_le_two
+
+#check @WeinbergerShayevitzQuadraticLoss.recT_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.recT_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.recT_smul
+#print axioms WeinbergerShayevitzQuadraticLoss.recT_smul
+
+#check @WeinbergerShayevitzQuadraticLoss.recT_parallelogram
+#print axioms WeinbergerShayevitzQuadraticLoss.recT_parallelogram
+
+#check @WeinbergerShayevitzQuadraticLoss.recT_split
+#print axioms WeinbergerShayevitzQuadraticLoss.recT_split
+
+#check @WeinbergerShayevitzQuadraticLoss.tableVar_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.tableVar_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.tableVar_succ
+#print axioms WeinbergerShayevitzQuadraticLoss.tableVar_succ
+
+#check @WeinbergerShayevitzQuadraticLoss.deg1Coeff_zero
+#print axioms WeinbergerShayevitzQuadraticLoss.deg1Coeff_zero
+
+#check @WeinbergerShayevitzQuadraticLoss.deg1Coeff_succ
+#print axioms WeinbergerShayevitzQuadraticLoss.deg1Coeff_succ
+
+#check @WeinbergerShayevitzQuadraticLoss.deg1Weight_succ
+#print axioms WeinbergerShayevitzQuadraticLoss.deg1Weight_succ
+
+#check @WeinbergerShayevitzQuadraticLoss.deg1Weight_le_tableVar
+#print axioms WeinbergerShayevitzQuadraticLoss.deg1Weight_le_tableVar
+
+#check @WeinbergerShayevitzQuadraticLoss.recT_le_tableVar
+#print axioms WeinbergerShayevitzQuadraticLoss.recT_le_tableVar
+
+#check @WeinbergerShayevitzQuadraticLoss.recT_le_deg1_add_sq_rem
+#print axioms WeinbergerShayevitzQuadraticLoss.recT_le_deg1_add_sq_rem
+
+#check @WeinbergerShayevitzQuadraticLoss.recGain_le_denom_control
+#print axioms WeinbergerShayevitzQuadraticLoss.recGain_le_denom_control
+
+#check @WeinbergerShayevitzQuadraticLoss.bscBit
+#print axioms WeinbergerShayevitzQuadraticLoss.bscBit
+
+#check @WeinbergerShayevitzQuadraticLoss.softJointProb
+#print axioms WeinbergerShayevitzQuadraticLoss.softJointProb
+
+#check @WeinbergerShayevitzQuadraticLoss.softPrefixProb
+#print axioms WeinbergerShayevitzQuadraticLoss.softPrefixProb
+
+#check @WeinbergerShayevitzQuadraticLoss.softPrefixDiff
+#print axioms WeinbergerShayevitzQuadraticLoss.softPrefixDiff
+
+#check @WeinbergerShayevitzQuadraticLoss.softGain
+#print axioms WeinbergerShayevitzQuadraticLoss.softGain
+
+#check @WeinbergerShayevitzQuadraticLoss.restrictCoord
+#print axioms WeinbergerShayevitzQuadraticLoss.restrictCoord
+
+#check @WeinbergerShayevitzQuadraticLoss.bscBit_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.bscBit_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.bscBit_sum_y
+#print axioms WeinbergerShayevitzQuadraticLoss.bscBit_sum_y
+
+#check @WeinbergerShayevitzQuadraticLoss.bscBit_sum_x
+#print axioms WeinbergerShayevitzQuadraticLoss.bscBit_sum_x
+
+#check @WeinbergerShayevitzQuadraticLoss.bscBit_corr
+#print axioms WeinbergerShayevitzQuadraticLoss.bscBit_corr
+
+#check @WeinbergerShayevitzQuadraticLoss.bscBit_sum_y_sign
+#print axioms WeinbergerShayevitzQuadraticLoss.bscBit_sum_y_sign
+
+#check @WeinbergerShayevitzQuadraticLoss.bscWeight_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.bscWeight_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.jointProb_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.jointProb_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.bscWeight_succ
+#print axioms WeinbergerShayevitzQuadraticLoss.bscWeight_succ
+
+#check @WeinbergerShayevitzQuadraticLoss.bscWeight_insertNth
+#print axioms WeinbergerShayevitzQuadraticLoss.bscWeight_insertNth
+
+#check @WeinbergerShayevitzQuadraticLoss.sum_bscWeight_y
+#print axioms WeinbergerShayevitzQuadraticLoss.sum_bscWeight_y
+
+#check @WeinbergerShayevitzQuadraticLoss.sum_jointProb_xy
+#print axioms WeinbergerShayevitzQuadraticLoss.sum_jointProb_xy
+
+#check @WeinbergerShayevitzQuadraticLoss.sum_cube_insertNth
+#print axioms WeinbergerShayevitzQuadraticLoss.sum_cube_insertNth
+
+#check @WeinbergerShayevitzQuadraticLoss.sum_partition_prefix_advice
+#print axioms WeinbergerShayevitzQuadraticLoss.sum_partition_prefix_advice
+
+#check @WeinbergerShayevitzQuadraticLoss.prefixAdviceProb_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.prefixAdviceProb_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb_le
+#print axioms WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb_le
+
+#check @WeinbergerShayevitzQuadraticLoss.bucket_sq_err_eq
+#print axioms WeinbergerShayevitzQuadraticLoss.bucket_sq_err_eq
+
+#check @WeinbergerShayevitzQuadraticLoss.seqPredError_decomp
+#print axioms WeinbergerShayevitzQuadraticLoss.seqPredError_decomp
+
+#check @WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form
+#print axioms WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form
+
+#check @WeinbergerShayevitzQuadraticLoss.softJointProb_boolToSign
+#print axioms WeinbergerShayevitzQuadraticLoss.softJointProb_boolToSign
+
+#check @WeinbergerShayevitzQuadraticLoss.softPrefixProb_boolToSign
+#print axioms WeinbergerShayevitzQuadraticLoss.softPrefixProb_boolToSign
+
+#check @WeinbergerShayevitzQuadraticLoss.softPrefixDiff_boolToSign
+#print axioms WeinbergerShayevitzQuadraticLoss.softPrefixDiff_boolToSign
+
+#check @WeinbergerShayevitzQuadraticLoss.sum_prefixAdviceProb_eq_one
+#print axioms WeinbergerShayevitzQuadraticLoss.sum_prefixAdviceProb_eq_one
+
+#check @WeinbergerShayevitzQuadraticLoss.sub_four_smse_eq_softGain
+#print axioms WeinbergerShayevitzQuadraticLoss.sub_four_smse_eq_softGain
+
+#check @WeinbergerShayevitzQuadraticLoss.softPrefixProb_zero
+#print axioms WeinbergerShayevitzQuadraticLoss.softPrefixProb_zero
+
+#check @WeinbergerShayevitzQuadraticLoss.softPrefixDiff_zero
+#print axioms WeinbergerShayevitzQuadraticLoss.softPrefixDiff_zero
+
+#check @WeinbergerShayevitzQuadraticLoss.softPrefixProb_succ
+#print axioms WeinbergerShayevitzQuadraticLoss.softPrefixProb_succ
+
+#check @WeinbergerShayevitzQuadraticLoss.softPrefixDiff_succ
+#print axioms WeinbergerShayevitzQuadraticLoss.softPrefixDiff_succ
+
+#check @WeinbergerShayevitzQuadraticLoss.softGain_eq_sq_mul_recGain
+#print axioms WeinbergerShayevitzQuadraticLoss.softGain_eq_sq_mul_recGain
+
+#check @WeinbergerShayevitzQuadraticLoss.sub_four_smse_eq_sq_mul_recGain
+#print axioms WeinbergerShayevitzQuadraticLoss.sub_four_smse_eq_sq_mul_recGain
+
+#check @WeinbergerShayevitzQuadraticLoss.normGain_eq_recGain
+#print axioms WeinbergerShayevitzQuadraticLoss.normGain_eq_recGain
+
+#check @WeinbergerShayevitzQuadraticLoss.recGain_signedDictator
+#print axioms WeinbergerShayevitzQuadraticLoss.recGain_signedDictator
+
+#check @WeinbergerShayevitzQuadraticLoss.smse_dictator
+#print axioms WeinbergerShayevitzQuadraticLoss.smse_dictator
+
+#check @WeinbergerShayevitzQuadraticLoss.recGain_maj3
+#print axioms WeinbergerShayevitzQuadraticLoss.recGain_maj3
+
+#check @WeinbergerShayevitzQuadraticLoss.smse_maj3
+#print axioms WeinbergerShayevitzQuadraticLoss.smse_maj3
+
+#check @WeinbergerShayevitzQuadraticLoss.softJointProb_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.softJointProb_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.sum_softPrefixProb_eq_one
+#print axioms WeinbergerShayevitzQuadraticLoss.sum_softPrefixProb_eq_one
+
+#check @WeinbergerShayevitzQuadraticLoss.softGain_coord_term_le
+#print axioms WeinbergerShayevitzQuadraticLoss.softGain_coord_term_le
+
+#check @WeinbergerShayevitzQuadraticLoss.softGain_le_add_restrict
+#print axioms WeinbergerShayevitzQuadraticLoss.softGain_le_add_restrict
+
+#check @WeinbergerShayevitzQuadraticLoss.recGain_le_one_add_restrict
+#print axioms WeinbergerShayevitzQuadraticLoss.recGain_le_one_add_restrict
+
+#check @WeinbergerShayevitzQuadraticLoss.linForm
+#print axioms WeinbergerShayevitzQuadraticLoss.linForm
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_sq_mul_le
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_sq_mul_le
+
+#check @WeinbergerShayevitzQuadraticLoss.linForm_succ
+#print axioms WeinbergerShayevitzQuadraticLoss.linForm_succ
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_eq_zero
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_eq_zero
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_sq
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_sq
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_cube
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_cube
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_four
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_four
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_four_le
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_four_le
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_six_le
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_linForm_pow_six_le
+
+#check @WeinbergerShayevitzQuadraticLoss.add_two_pow_six_le
+#print axioms WeinbergerShayevitzQuadraticLoss.add_two_pow_six_le
+
+#check @WeinbergerShayevitzQuadraticLoss.boolVar_eq_tableVar
+#print axioms WeinbergerShayevitzQuadraticLoss.boolVar_eq_tableVar
+
+#check @WeinbergerShayevitzQuadraticLoss.highDegWeight_nonneg
+#print axioms WeinbergerShayevitzQuadraticLoss.highDegWeight_nonneg
+
+#check @WeinbergerShayevitzQuadraticLoss.deg1Weight_le_one
+#print axioms WeinbergerShayevitzQuadraticLoss.deg1Weight_le_one
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_approx_sub_sq
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_approx_sub_sq
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_B_sq_exact
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_B_sq_exact
+
+#check @WeinbergerShayevitzQuadraticLoss.cubeAvg_B_sq_le_51_sqrt_D
+#print axioms WeinbergerShayevitzQuadraticLoss.cubeAvg_B_sq_le_51_sqrt_D
+
+#check @WeinbergerShayevitzQuadraticLoss.disagreementProb_signedDictator
+#print axioms WeinbergerShayevitzQuadraticLoss.disagreementProb_signedDictator
+
+#check @WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound
+#print axioms WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound
+
+#check @WeinbergerShayevitzQuadraticLoss.minSmse_le
+#print axioms WeinbergerShayevitzQuadraticLoss.minSmse_le
+
+#check @WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var
+#print axioms WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var
+
+#check @WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound
+#print axioms WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound
+
+#check @WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound
+#print axioms WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound
+
+#check @WeinbergerShayevitzQuadraticLoss.highDegWeight_bound_of_gain_ge
+#print axioms WeinbergerShayevitzQuadraticLoss.highDegWeight_bound_of_gain_ge
+
+#check @WeinbergerShayevitzQuadraticLoss.high_noise_stability
+#print axioms WeinbergerShayevitzQuadraticLoss.high_noise_stability
+
+#check @WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound
+#print axioms WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound
+
+#check @WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum
+#print axioms WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum

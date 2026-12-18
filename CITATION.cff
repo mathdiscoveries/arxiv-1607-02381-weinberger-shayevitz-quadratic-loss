@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
+title: "No Simultaneous Asymptotic Optimum for Sequential Quadratic Prediction"
+abstract: "Generated and checked by AI systems directed by the author. Covers 10 of 10 compared statements unconditionally in pure-kernel Lean 4 with zero external hypotheses. No human mathematician has yet refereed the proof."
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+url: "https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss"

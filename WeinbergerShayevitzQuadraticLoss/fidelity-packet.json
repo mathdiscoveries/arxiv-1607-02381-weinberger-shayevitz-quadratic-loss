@@ -1,0 +1,342 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.bayesPredictor",
+      "type": "ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ",
+      "type_typed": "ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin (↑i : ℕ) → Bool) → Bool → ℝ",
+      "value": "fun (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin ↑i → Bool) (b : Bool) =>\n  WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b /\n    WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b",
+      "value_typed": "fun (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin (↑i : ℕ) → Bool) (b : Bool) =>\n  WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb α f i pre b /\n    WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.bitSign",
+      "type": "Bool → ℝ",
+      "value": "fun (b : Bool) => if b = true then 1 else -1"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.bitVal",
+      "type": "Bool → ℝ",
+      "value": "fun (b : Bool) => if b = true then 1 else 0"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.boolToSign",
+      "type": "{n : ℕ} → ((Fin n → Bool) → Bool) → (Fin n → Bool) → ℝ",
+      "value": "fun {n : ℕ} (f : (Fin n → Bool) → Bool) (x : Fin n → Bool) => WeinbergerShayevitzQuadraticLoss.bitSign (f x)"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.boolVar",
+      "type": "{n : ℕ} → ((Fin n → Bool) → Bool) → ℝ",
+      "value": "fun {n : ℕ} (f : (Fin n → Bool) → Bool) =>\n  1 - WeinbergerShayevitzQuadraticLoss.cubeAvg (WeinbergerShayevitzQuadraticLoss.boolToSign f) ^ 2"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.bscWeight",
+      "type": "ℝ → {n : ℕ} → (Fin n → Bool) → (Fin n → Bool) → ℝ",
+      "value": "fun (α : ℝ) {n : ℕ} (x y : Fin n → Bool) => ∏ i : Fin n, if x i = y i then 1 - α else α"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.cubeAvg",
+      "type": "{n : ℕ} → ((Fin n → Bool) → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (φ : (Fin n → Bool) → ℝ) => 1 / 2 ^ n * ∑ x : Fin n → Bool, φ x"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.deg1Coeff",
+      "type": "{n : ℕ} → ((Fin n → Bool) → ℝ) → Fin n → ℝ",
+      "value": "fun {n : ℕ} (φ : (Fin n → Bool) → ℝ) (i : Fin n) =>\n  WeinbergerShayevitzQuadraticLoss.cubeAvg fun (x : Fin n → Bool) =>\n    φ x * WeinbergerShayevitzQuadraticLoss.bitSign (x i)"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.deg1Weight",
+      "type": "{n : ℕ} → ((Fin n → Bool) → ℝ) → ℝ",
+      "value": "fun {n : ℕ} (φ : (Fin n → Bool) → ℝ) => ∑ i : Fin n, WeinbergerShayevitzQuadraticLoss.deg1Coeff φ i ^ 2"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.disagreementProb",
+      "type": "{n : ℕ} → ((Fin n → Bool) → Bool) → ((Fin n → Bool) → Bool) → ℝ",
+      "value": "fun {n : ℕ} (f g : (Fin n → Bool) → Bool) =>\n  WeinbergerShayevitzQuadraticLoss.cubeAvg fun (x : Fin n → Bool) => if f x ≠ g x then 1 else 0"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.highDegWeight",
+      "type": "{n : ℕ} → ((Fin n → Bool) → Bool) → ℝ",
+      "value": "fun {n : ℕ} (f : (Fin n → Bool) → Bool) =>\n  WeinbergerShayevitzQuadraticLoss.boolVar f -\n    WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f)"
+    },
+    {
+      "equations": [
+        {
+          "name": "WeinbergerShayevitzQuadraticLoss.jointProb.eq_1",
+          "statement": "∀ (α : ℝ) {n : ℕ} (x y : Fin n → Bool), WeinbergerShayevitzQuadraticLoss.jointProb α x y = 1 / 2 ^ n * WeinbergerShayevitzQuadraticLoss.bscWeight α x y"
+        }
+      ],
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.jointProb",
+      "type": "ℝ → {n : ℕ} → (Fin n → Bool) → (Fin n → Bool) → ℝ",
+      "value": "fun (α : ℝ) {n : ℕ} (x y : Fin n → Bool) => 1 / 2 ^ n * WeinbergerShayevitzQuadraticLoss.bscWeight α x y"
+    },
+    {
+      "equations": [
+        {
+          "name": "WeinbergerShayevitzQuadraticLoss.maj3.eq_1",
+          "statement": "∀ {n : ℕ} (hn : 3 ≤ n) (x : Fin n → Bool), WeinbergerShayevitzQuadraticLoss.maj3 hn x = (x ⟨0, ⋯⟩ && x ⟨1, ⋯⟩ || x ⟨0, ⋯⟩ && x ⟨2, ⋯⟩ || x ⟨1, ⋯⟩ && x ⟨2, ⋯⟩)"
+        }
+      ],
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.maj3",
+      "type": "{n : ℕ} → 3 ≤ n → (Fin n → Bool) → Bool",
+      "value": "fun {n : ℕ} (hn : 3 ≤ n) (x : Fin n → Bool) => x ⟨0, ⋯⟩ && x ⟨1, ⋯⟩ || x ⟨0, ⋯⟩ && x ⟨2, ⋯⟩ || x ⟨1, ⋯⟩ && x ⟨2, ⋯⟩"
+    },
+    {
+      "equations": [
+        {
+          "name": "WeinbergerShayevitzQuadraticLoss.minSmse.eq_1",
+          "statement": "∀ (α : ℝ) (n : ℕ), WeinbergerShayevitzQuadraticLoss.minSmse α n = (Finset.image (fun (g : (Fin n → Bool) → Bool) => WeinbergerShayevitzQuadraticLoss.smse α g) Finset.univ).min' ⋯"
+        }
+      ],
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.minSmse",
+      "type": "ℝ → ℕ → ℝ",
+      "value": "fun (α : ℝ) (n : ℕ) =>\n  (Finset.image (fun (g : (Fin n → Bool) → Bool) => WeinbergerShayevitzQuadraticLoss.smse α g) Finset.univ).min' ⋯"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "WeinbergerShayevitzQuadraticLoss.normGain.eq_1",
+          "statement": "∀ (r : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool), WeinbergerShayevitzQuadraticLoss.normGain r f = ((↑n : ℝ) - 4 * WeinbergerShayevitzQuadraticLoss.smse ((1 - r) / 2) f) / r ^ 2"
+        }
+      ],
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.normGain",
+      "type": "ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → ℝ",
+      "value": "fun (r : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) =>\n  (↑n - 4 * WeinbergerShayevitzQuadraticLoss.smse ((1 - r) / 2) f) / r ^ 2",
+      "value_typed": "fun (r : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) =>\n  ((↑n : ℝ) - 4 * WeinbergerShayevitzQuadraticLoss.smse ((1 - r) / 2) f) / r ^ 2"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb",
+      "type": "ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ",
+      "type_typed": "ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin (↑i : ℕ) → Bool) → Bool → ℝ",
+      "value": "fun (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin ↑i → Bool) (b : Bool) =>\n  ∑ x : Fin n → Bool,\n    ∑ y : Fin n → Bool,\n      if f x = b ∧ (∀ (j : Fin ↑i), y ⟨↑j, ⋯⟩ = pre j) ∧ y i = true then\n        WeinbergerShayevitzQuadraticLoss.jointProb α x y\n      else 0",
+      "value_typed": "fun (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin (↑i : ℕ) → Bool) (b : Bool) =>\n  ∑ x : Fin n → Bool,\n    ∑ y : Fin n → Bool,\n      if f x = b ∧ (∀ (j : Fin (↑i : ℕ)), y ⟨(↑j : ℕ), ⋯⟩ = pre j) ∧ y i = true then\n        WeinbergerShayevitzQuadraticLoss.jointProb α x y\n      else 0"
+    },
+    {
+      "equations": [
+        {
+          "name": "WeinbergerShayevitzQuadraticLoss.prefixAdviceProb.eq_1",
+          "statement": "∀ (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin (↑i : ℕ) → Bool) (b : Bool), WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b = ∑ x : Fin n → Bool, ∑ y : Fin n → Bool, if f x = b ∧ ∀ (j : Fin (↑i : ℕ)), y ⟨(↑j : ℕ), ⋯⟩ = pre j then WeinbergerShayevitzQuadraticLoss.jointProb α x y else 0"
+        }
+      ],
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.prefixAdviceProb",
+      "type": "ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ",
+      "type_typed": "ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → (i : Fin n) → (Fin (↑i : ℕ) → Bool) → Bool → ℝ",
+      "value": "fun (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin ↑i → Bool) (b : Bool) =>\n  ∑ x : Fin n → Bool,\n    ∑ y : Fin n → Bool,\n      if f x = b ∧ ∀ (j : Fin ↑i), y ⟨↑j, ⋯⟩ = pre j then WeinbergerShayevitzQuadraticLoss.jointProb α x y else 0",
+      "value_typed": "fun (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) (i : Fin n) (pre : Fin (↑i : ℕ) → Bool) (b : Bool) =>\n  ∑ x : Fin n → Bool,\n    ∑ y : Fin n → Bool,\n      if f x = b ∧ ∀ (j : Fin (↑i : ℕ)), y ⟨(↑j : ℕ), ⋯⟩ = pre j then WeinbergerShayevitzQuadraticLoss.jointProb α x y\n      else 0"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.seqPredError",
+      "type": "ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → ((i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ) → ℝ",
+      "type_typed": "ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → ((i : Fin n) → (Fin (↑i : ℕ) → Bool) → Bool → ℝ) → ℝ",
+      "value": "fun (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) (q : (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ) =>\n  ∑ i : Fin n,\n    ∑ x : Fin n → Bool,\n      ∑ y : Fin n → Bool,\n        WeinbergerShayevitzQuadraticLoss.jointProb α x y *\n          (WeinbergerShayevitzQuadraticLoss.bitVal (y i) - q i (fun (j : Fin ↑i) => y ⟨↑j, ⋯⟩) (f x)) ^ 2",
+      "value_typed": "fun (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) (q : (i : Fin n) → (Fin (↑i : ℕ) → Bool) → Bool → ℝ) =>\n  ∑ i : Fin n,\n    ∑ x : Fin n → Bool,\n      ∑ y : Fin n → Bool,\n        WeinbergerShayevitzQuadraticLoss.jointProb α x y *\n          (WeinbergerShayevitzQuadraticLoss.bitVal (y i) - q i (fun (j : Fin (↑i : ℕ)) => y ⟨(↑j : ℕ), ⋯⟩) (f x)) ^ 2"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.signedDictator",
+      "type": "{n : ℕ} → Bool → Fin n → (Fin n → Bool) → Bool",
+      "value": "fun {n : ℕ} (σ : Bool) (j : Fin n) (x : Fin n → Bool) => if σ = true then x j else !x j"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.smse",
+      "type": "ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → ℝ",
+      "value": "fun (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) =>\n  WeinbergerShayevitzQuadraticLoss.seqPredError α f (WeinbergerShayevitzQuadraticLoss.bayesPredictor α f)"
+    },
+    {
+      "kind": "def",
+      "name": "WeinbergerShayevitzQuadraticLoss.smseRegret",
+      "type": "ℝ → {n : ℕ} → ((Fin n → Bool) → Bool) → ℝ",
+      "value": "fun (α : ℝ) {n : ℕ} (f : (Fin n → Bool) → Bool) =>\n  WeinbergerShayevitzQuadraticLoss.smse α f - WeinbergerShayevitzQuadraticLoss.minSmse α n"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.bayesPredictor",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.cubeAvg",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.jointProb",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.normGain",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_dictator",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_maj3",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
+      "statement": "∀ {n : ℕ} (f : (Fin n → Bool) → Bool), 0 < WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f) → ∃ (σ : Bool) (j : Fin n), WeinbergerShayevitzQuadraticLoss.disagreementProb f (WeinbergerShayevitzQuadraticLoss.signedDictator σ j) ≤ (WeinbergerShayevitzQuadraticLoss.highDegWeight f + 51 * √(WeinbergerShayevitzQuadraticLoss.highDegWeight f) / (2 * WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f))) / 2",
+      "statement_sha256": "f615267ac1911115abab363fddb562740d20c857a77746dfb803728357393026"
+    },
+    {
+      "name": "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
+      "statement": "∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (r t : ℝ), 0 < r → r ≤ 1 → 0 < t → 2 * t < WeinbergerShayevitzQuadraticLoss.boolVar f → WeinbergerShayevitzQuadraticLoss.normGain r f ≤ (WeinbergerShayevitzQuadraticLoss.deg1Weight (WeinbergerShayevitzQuadraticLoss.boolToSign f) + r ^ 2 * WeinbergerShayevitzQuadraticLoss.highDegWeight f) / (WeinbergerShayevitzQuadraticLoss.boolVar f - 2 * t) + 2 * r ^ 2 * WeinbergerShayevitzQuadraticLoss.boolVar f / t ^ 2",
+      "statement_sha256": "0f1833ad8e7c15e98a5121e906857017ed2e14601b3ad56337f73ac19f28caa8"
+    },
+    {
+      "name": "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var",
+      "statement": "∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (r : ℝ), 0 < r → r ≤ 1 → WeinbergerShayevitzQuadraticLoss.normGain r f ≤ 2 * √(WeinbergerShayevitzQuadraticLoss.boolVar f)",
+      "statement_sha256": "15b078bf31515de276f627b35410610816a798c49bf1b2eede22f056066f528d"
+    },
+    {
+      "name": "WeinbergerShayevitzQuadraticLoss.high_noise_stability",
+      "statement": "∀ (ε : ℝ), 0 < ε → ∃ (δ : ℝ), 0 < δ ∧ δ ≤ 1 ∧ ∀ (n : ℕ) (f : (Fin n → Bool) → Bool) (r : ℝ), 0 < r → r ≤ δ → 1 - δ ≤ WeinbergerShayevitzQuadraticLoss.normGain r f → ∃ (σ : Bool) (j : Fin n), WeinbergerShayevitzQuadraticLoss.disagreementProb f (WeinbergerShayevitzQuadraticLoss.signedDictator σ j) < ε",
+      "statement_sha256": "25e9fbcb9bc3e0ef72b621c1744469949a49de4aaef29a3b4bdb757706938282"
+    },
+    {
+      "name": "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound",
+      "statement": "∀ {n : ℕ} (f : (Fin n → Bool) → Bool) (σ : Bool) (j : Fin n) (s : ℝ), 0 < s → s ≤ 1 → WeinbergerShayevitzQuadraticLoss.normGain s f ≤ 1 + 4 * √(WeinbergerShayevitzQuadraticLoss.disagreementProb f (WeinbergerShayevitzQuadraticLoss.signedDictator σ j))",
+      "statement_sha256": "ca5a0d00f64977d71c9be75b2d314c404b335314f3387b623251437ab7178f94"
+    },
+    {
+      "name": "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum",
+      "statement": "∀ (f : (n : ℕ) → (Fin n → Bool) → Bool), ¬∀ (α : ℝ), 0 < α → α < 1 / 2 → Filter.Tendsto (fun (n : ℕ) => WeinbergerShayevitzQuadraticLoss.smseRegret α (f n)) Filter.atTop (nhds 0)",
+      "statement_sha256": "9d63aef7f8f756b10fabcce1565aaaae3819ff2aa93de5ff315284fdc41dfdfb"
+    },
+    {
+      "name": "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form",
+      "statement": "∀ {n : ℕ} (α : ℝ), 0 ≤ α → α ≤ 1 → ∀ (f : (Fin n → Bool) → Bool), WeinbergerShayevitzQuadraticLoss.smse α f = ∑ i : Fin n, ∑ pre : Fin ↑i → Bool, ∑ b : Bool, WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b * WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b * (1 - WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b) ∧ ∀ (q : (i : Fin n) → (Fin ↑i → Bool) → Bool → ℝ), WeinbergerShayevitzQuadraticLoss.smse α f ≤ WeinbergerShayevitzQuadraticLoss.seqPredError α f q",
+      "statement_sha256": "fc826a50f1ec5abf94ef36ed80288bd2cf7b22a67a1b80f7ce792adc33f1e3de",
+      "statement_typed": "∀ {n : ℕ} (α : ℝ), 0 ≤ α → α ≤ 1 → ∀ (f : (Fin n → Bool) → Bool), WeinbergerShayevitzQuadraticLoss.smse α f = ∑ i : Fin n, ∑ pre : Fin (↑i : ℕ) → Bool, ∑ b : Bool, WeinbergerShayevitzQuadraticLoss.prefixAdviceProb α f i pre b * WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b * (1 - WeinbergerShayevitzQuadraticLoss.bayesPredictor α f i pre b) ∧ ∀ (q : (i : Fin n) → (Fin (↑i : ℕ) → Bool) → Bool → ℝ), WeinbergerShayevitzQuadraticLoss.smse α f ≤ WeinbergerShayevitzQuadraticLoss.seqPredError α f q"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "WeinbergerShayevitzQuadraticLoss.smse_dictator",
+      "statement": "∀ {n : ℕ} (j : Fin n) (σ : Bool) (α : ℝ), 0 ≤ α → α ≤ 1 → WeinbergerShayevitzQuadraticLoss.smse α (WeinbergerShayevitzQuadraticLoss.signedDictator σ j) = (↑n - (1 - 2 * α) ^ 2) / 4",
+      "statement_sha256": "67a6aaffe18a3da8404921dbba9e0aba214e6bdd3b86294db554b6ff6af07ba2",
+      "statement_typed": "∀ {n : ℕ} (j : Fin n) (σ : Bool) (α : ℝ), 0 ≤ α → α ≤ 1 → WeinbergerShayevitzQuadraticLoss.smse α (WeinbergerShayevitzQuadraticLoss.signedDictator σ j) = ((↑n : ℝ) - (1 - 2 * α) ^ 2) / 4"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "WeinbergerShayevitzQuadraticLoss.smse_maj3",
+      "statement": "∀ {n : ℕ} (hn : 3 ≤ n) (α : ℝ),\n  0 ≤ α →\n    α ≤ 1 →\n      have u := (1 - 2 * α) ^ 2;\n      WeinbergerShayevitzQuadraticLoss.smse α (WeinbergerShayevitzQuadraticLoss.maj3 hn) = (↑n - u * (1 / 4 + 1 / (4 - u) + (2 + u + u ^ 2) / 8)) / 4",
+      "statement_sha256": "b80a9023d34390814c2d86ada105f5959a8c099ec43e705bf0deb02728475aff",
+      "statement_typed": "∀ {n : ℕ} (hn : 3 ≤ n) (α : ℝ),\n  0 ≤ α →\n    α ≤ 1 →\n      have u := (1 - 2 * α) ^ 2;\n      WeinbergerShayevitzQuadraticLoss.smse α (WeinbergerShayevitzQuadraticLoss.maj3 hn) = ((↑n : ℝ) - u * (1 / 4 + 1 / (4 - u) + (2 + u + u ^ 2) / 8)) / 4"
+    },
+    {
+      "name": "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
+      "statement": "∀ {n : ℕ}, 3 ≤ n → ∀ (f : (Fin n → Bool) → Bool) (r s : ℝ), 0 < r → r ≤ 1 / 10 ^ 40 → 0 < s → s ≤ 1 → 9 / 10 ≤ s ^ 2 → 1 / 10 ^ 20 * r ^ 2 / 4 ≤ max (WeinbergerShayevitzQuadraticLoss.smseRegret ((1 - r) / 2) f) (WeinbergerShayevitzQuadraticLoss.smseRegret ((1 - s) / 2) f)",
+      "statement_sha256": "1964eccedc154a48e013610b7d8c08a5de01c701ba9c91db483ab4980bb2fe37"
+    }
+  ]
+}
