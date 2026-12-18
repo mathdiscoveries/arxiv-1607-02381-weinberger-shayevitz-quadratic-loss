@@ -9,8 +9,11 @@ public import WeinbergerShayevitzQuadraticLoss
 /-!
 # Verification Entrypoint
 
-Runs `#check` and `#print axioms` on all 147 public declarations
-(21 specification definitions, 10 compared theorems, and all supporting public lemmas).
+Runs 147 explicit `#check` and `#print axioms` queries across 147 distinct declaration
+names in the implementation modules (`Defs`, `RecursionBounds`, `DirectToRec`,
+`Stability`, and `Main`), covering 21 specification definitions, the 10 compared
+theorems selected in `comparator.json`, and 116 supporting public declarations
+(excluding the separate test module `Sanity.lean`).
 -/
 
 #check @WeinbergerShayevitzQuadraticLoss.bitVal

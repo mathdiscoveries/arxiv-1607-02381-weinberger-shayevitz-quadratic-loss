@@ -353,25 +353,25 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "WeinbergerShayevitzQuadraticLoss/Sanity.lean",
   "source_files": 8,
-  "sources_sha256": "10f553319ac67ae6558b2b7f1a231b322bad839c19b997f5adf0218de0a2867c",
+  "sources_sha256": "c3213021d48c49f496419a34f60dc09edbd4f7e07bb232627d6e495d102cc40a",
   "per_file_sha256": {
     "WeinbergerShayevitzQuadraticLoss.lean": "9c1b0f9ccb6840e19e9b5ca0ee1f78a4d5db61272d2b16a79828cad53eaeb567",
-    "WeinbergerShayevitzQuadraticLoss/Defs.lean": "f6842aa07225fb69f55c4f7d58c0c423b3208e448f756cabd6bdd8856724cb50",
+    "WeinbergerShayevitzQuadraticLoss/Defs.lean": "13494d4c6024a35c043de546acdf00aec4a2119576b9abc13ec2f40f71d0cfeb",
     "WeinbergerShayevitzQuadraticLoss/DirectToRec.lean": "eeffe880e2a2c6e8192438045968433ff6fcaaa9dc67f78282d02de257af07fe",
     "WeinbergerShayevitzQuadraticLoss/Main.lean": "e418a4baf53993765c8b4e5cb7a6ddc5538e7a93232f5c92e98a2d07a4498293",
     "WeinbergerShayevitzQuadraticLoss/RecursionBounds.lean": "94e0992aaecfaad7fe635c6ff78ba2d26ec1a28fc4d3a630246c479e231f42ca",
-    "WeinbergerShayevitzQuadraticLoss/Sanity.lean": "5ab5fa30857296c39cd2648d720af6e10456eafadc6802a24cb949d01e247025",
-    "WeinbergerShayevitzQuadraticLoss/Stability.lean": "0bc3118613bea58ce6dff54c04dcbc334d72fe09e3324af8a413d8d0ab07862a",
-    "WeinbergerShayevitzQuadraticLoss/Verify.lean": "3204950fd4d613c42e08dec9bb867a3771c0cf1e07b36ea132799d7047f22374"
+    "WeinbergerShayevitzQuadraticLoss/Sanity.lean": "ac7f3506e61415eb963c00a553b3f43974fe3a3cba70bc3e1016fae48742478e",
+    "WeinbergerShayevitzQuadraticLoss/Stability.lean": "062d6956e2e8469f17235481ebc7c679514859bba2abc7903f9d14a343f5fa8d",
+    "WeinbergerShayevitzQuadraticLoss/Verify.lean": "bd5c8a08f3dfd2696258978fc5a3e4d7956f884b3db11760975c90d57b9d6498"
   },
   "inputs_sha256": {
-    "WeinbergerShayevitzQuadraticLoss/Verify.lean": "3204950fd4d613c42e08dec9bb867a3771c0cf1e07b36ea132799d7047f22374",
+    "WeinbergerShayevitzQuadraticLoss/Verify.lean": "bd5c8a08f3dfd2696258978fc5a3e4d7956f884b3db11760975c90d57b9d6498",
     "WeinbergerShayevitzQuadraticLoss.lean": "9c1b0f9ccb6840e19e9b5ca0ee1f78a4d5db61272d2b16a79828cad53eaeb567",
-    "WeinbergerShayevitzQuadraticLoss/Defs.lean": "f6842aa07225fb69f55c4f7d58c0c423b3208e448f756cabd6bdd8856724cb50",
+    "WeinbergerShayevitzQuadraticLoss/Defs.lean": "13494d4c6024a35c043de546acdf00aec4a2119576b9abc13ec2f40f71d0cfeb",
     "WeinbergerShayevitzQuadraticLoss/DirectToRec.lean": "eeffe880e2a2c6e8192438045968433ff6fcaaa9dc67f78282d02de257af07fe",
     "WeinbergerShayevitzQuadraticLoss/Main.lean": "e418a4baf53993765c8b4e5cb7a6ddc5538e7a93232f5c92e98a2d07a4498293",
     "WeinbergerShayevitzQuadraticLoss/RecursionBounds.lean": "94e0992aaecfaad7fe635c6ff78ba2d26ec1a28fc4d3a630246c479e231f42ca",
-    "WeinbergerShayevitzQuadraticLoss/Stability.lean": "0bc3118613bea58ce6dff54c04dcbc334d72fe09e3324af8a413d8d0ab07862a",
+    "WeinbergerShayevitzQuadraticLoss/Stability.lean": "062d6956e2e8469f17235481ebc7c679514859bba2abc7903f9d14a343f5fa8d",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "6d3a6f3e3a7ee7dd357241a1c0e5c3ea85ecbf640ce377031c0df718925e14f8"
   },

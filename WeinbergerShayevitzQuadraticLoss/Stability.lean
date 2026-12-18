@@ -16,7 +16,7 @@ import Mathlib.Tactic.Ring
 /-!
 # Quantitative High-Noise Concentration onto a Signed Dictator
 
-Elementary inductive moment bounds for degree-1 linear forms `L(x) = ∑_i a_i X_i`:
+Elementary inductive moment bounds for degree-1 linear forms `L(x) = ∑_i a_i Z_i` (`Z_i = 2 X_i - 1 = bitSign (x i)`):
 - `E[L] = 0`, `E[L²] = W`, `E[L³] = 0`, exact `E[L⁴] = 3 W² - 2 ∑_i a_i⁴`, `E[L⁶] ≤ 15 W³`;
 - Pointwise `(u + 2)⁶ ≤ 32 (u⁶ + 64)` and Cauchy–Schwarz `E[(A² - 1)²] ≤ 51 √D`;
 - Exact identity `E[(A² - 1)²] = D² + 4 μ² W + 2 (W² - ∑_i a_i⁴) ≥ 2 W (1 - D - max_i a_i²)`;
@@ -29,7 +29,7 @@ namespace WeinbergerShayevitzQuadraticLoss
 
 open scoped BigOperators
 
-/-- Linear form `L_a(x) = ∑_i a_i X_i` on the Boolean cube. -/
+/-- Linear form `L_a(x) = ∑_i a_i Z_i` (`Z_i = 2 X_i - 1 = bitSign (x i)`) on the Boolean cube. -/
 noncomputable def linForm {n : ℕ} (a : Fin n → ℝ) : (Fin n → Bool) → ℝ :=
   fun x => ∑ i : Fin n, a i * bitSign (x i)
 

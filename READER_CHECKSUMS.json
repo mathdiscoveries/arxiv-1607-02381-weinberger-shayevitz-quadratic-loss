@@ -11,34 +11,399 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "Challenge.lean",
+      "source_sha256": "12c2333c66882792075557aace428c9b5389f8576c6273c78104f8b56c4402cd",
+      "source_lines": 250,
+      "reader_sha256": "12c2333c66882792075557aace428c9b5389f8576c6273c78104f8b56c4402cd",
+      "reader_lines": 250,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "698d11bcd241cf4172a25b371e92ba0231a49df9298df43c78c7b4f4730855f8",
+      "dossier_code_sha256": "c78aeb2fd83ec3f4c3e86fd1ae92a8f8dd74fcb373d29518d58d31924ac84070",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          79,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "README.md",
-      "source_sha256": "5fbb2fdf0389a43665879488a4255f2438ba226a5b472de3011dcacd92ed8925",
+      "source_sha256": "19aab1d2f48b4b7d0bfb9a67e7637d0f9d04a1fc43c8527c56c7e822c27733ec",
       "source_lines": 40,
-      "reader_sha256": "d6dd100c2dce7a23b74f67bb6f5b22cf62bb84c91963e7162699142d2115ae0e",
+      "reader_sha256": "e6521d54bcfaba1f7d240f8afd6ce9c1d9707a609c39a4d6422082c6a59077a8",
       "reader_lines": 42,
       "summary": "reader checksum note added"
     },
     {
+      "path": "WeinbergerShayevitzQuadraticLoss/Defs.lean",
+      "source_sha256": "13494d4c6024a35c043de546acdf00aec4a2119576b9abc13ec2f40f71d0cfeb",
+      "source_lines": 135,
+      "reader_sha256": "13494d4c6024a35c043de546acdf00aec4a2119576b9abc13ec2f40f71d0cfeb",
+      "reader_lines": 135,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "f6842aa07225fb69f55c4f7d58c0c423b3208e448f756cabd6bdd8856724cb50",
+      "dossier_code_sha256": "f7120b913139b66cb9e2975add12f612bbdb8001634124ae3e94ccef3cfc1855",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "WeinbergerShayevitzQuadraticLoss/Sanity.lean",
+      "source_sha256": "ac7f3506e61415eb963c00a553b3f43974fe3a3cba70bc3e1016fae48742478e",
+      "source_lines": 422,
+      "reader_sha256": "ac7f3506e61415eb963c00a553b3f43974fe3a3cba70bc3e1016fae48742478e",
+      "reader_lines": 422,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "5ab5fa30857296c39cd2648d720af6e10456eafadc6802a24cb949d01e247025",
+      "dossier_code_sha256": "5101c53aadb44f1a261654f906e8446df73402f0da096fbab087f2e856eb0609",
+      "dossier_doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          33,
+          false,
+          "mod_doc"
+        ],
+        [
+          302,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "WeinbergerShayevitzQuadraticLoss/Stability.lean",
+      "source_sha256": "062d6956e2e8469f17235481ebc7c679514859bba2abc7903f9d14a343f5fa8d",
+      "source_lines": 451,
+      "reader_sha256": "062d6956e2e8469f17235481ebc7c679514859bba2abc7903f9d14a343f5fa8d",
+      "reader_lines": 451,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "0bc3118613bea58ce6dff54c04dcbc334d72fe09e3324af8a413d8d0ab07862a",
+      "dossier_code_sha256": "6d85680e841ca4054da267883e6e175933e4d56b43d2ae15ea1870ab48424028",
+      "dossier_doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          346,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "WeinbergerShayevitzQuadraticLoss/Verify.lean",
+      "source_sha256": "bd5c8a08f3dfd2696258978fc5a3e4d7956f884b3db11760975c90d57b9d6498",
+      "source_lines": 458,
+      "reader_sha256": "bd5c8a08f3dfd2696258978fc5a3e4d7956f884b3db11760975c90d57b9d6498",
+      "reader_lines": 458,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "3204950fd4d613c42e08dec9bb867a3771c0cf1e07b36ea132799d7047f22374",
+      "dossier_code_sha256": "ba19b3b2196e934ed487b6afda35b04d2e6299cd5d94d5128265a8393b81e75a",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "WeinbergerShayevitzQuadraticLoss/fidelity.json",
-      "source_sha256": "4a58c33dd17dc97d572b3a251a05bc2cf18bf973f46a2e4dd1356928f06e393a",
+      "source_sha256": "385fde6e69449d76e5f6e1560900edaccb0990da3680cefcda9d5fa7e04282bf",
       "source_lines": 660,
-      "reader_sha256": "d083b20f64802309d3ba7babf6bbc751542bd77d51660f87d5a4d8ac697fa6e8",
+      "reader_sha256": "7f373ad1e30e98707a42e65682372ab129f1d8e7cc55d3e782b43e6b67b705ad",
       "reader_lines": 570,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "WeinbergerShayevitzQuadraticLoss/receipt.json",
-      "source_sha256": "d8adedd299e9d9f55c716286ee3d1d832d1f39f31c66ef4cc86d6532972c7c01",
-      "source_lines": 2348,
-      "reader_sha256": "1bf80db06f6266ab67e777d9f8ca002f0f62452fbd13041f640bf9c70c2b256b",
+      "source_sha256": "4d7126513e5bf2d7b157223ba77c3a12e893ea46a1c4135c98dcf402163ef988",
+      "source_lines": 2364,
+      "reader_sha256": "eda49b9fb535dcdff6009c9b0361bee3e7e46d6498270c6194be3f04394a9cfb",
       "reader_lines": 2149,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "9cf8051749c596f1f6f78e376d50146bf3d1d701c5e40744ca1dc00cb1dd2a55",
+      "source_sha256": "93d3437515faa750c98b7de91074786a20d751132a2e8e8d56ce2c8d166f738f",
       "source_lines": 232,
-      "reader_sha256": "69b657773b7ebf0570bead0eba36e8a82df4309896d331c294f927e19ea9352a",
+      "reader_sha256": "5cba0e3a0c651f3808cb6964548ea4cbc20cebbb4ef7eb0e5016d32a8d8e2aab",
       "reader_lines": 232,
       "summary": "standalone reader metadata export"
     }

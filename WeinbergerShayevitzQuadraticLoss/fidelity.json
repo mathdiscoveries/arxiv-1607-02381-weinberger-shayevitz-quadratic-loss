@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "WeinbergerShayevitzQuadraticLoss",
   "spec_module": "Challenge",
-  "sources_sha256": "10f553319ac67ae6558b2b7f1a231b322bad839c19b997f5adf0218de0a2867c",
+  "sources_sha256": "c3213021d48c49f496419a34f60dc09edbd4f7e07bb232627d6e495d102cc40a",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "info-coding",
@@ -11,7 +11,7 @@
     "specification_definitions": 21,
     "compared_theorems": 10,
     "supporting": 116,
-    "note": "Receipt reports 147 axiom queries and 147 distinct declaration types. The comparator covers 21 definitions and 10 theorems. The remaining 116 are supporting declarations. Verify.lean was outside the blind packet."
+    "note": "Local receipt.json records 147 explicit #check/#print axioms queries over 147 distinct declaration names in the WeinbergerShayevitzQuadraticLoss implementation modules (Defs, RecursionBounds, DirectToRec, Stability, and Main; excluding Sanity.lean): 21 specification definitions checked by the local specification audit, 10 theorems selected by comparator.json (which selects 10 theorems and 0 definitions), and 116 supporting declarations. Verify.lean was outside the blind packet."
   },
   "open_problems": [],
   "external_hypotheses": [],

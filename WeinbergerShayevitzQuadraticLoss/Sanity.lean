@@ -13,11 +13,15 @@ import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 
 /-!
-# Sanity Tests and Hypothesis-Satisfiability Witnesses
+# Sanity Tests and Premise/Binder Checks
 
 Covers affirmative and negative tests for all 21 specification definitions in
-`Challenge.lean` (42 tests) and explicit hypothesis-satisfiability witnesses for
-all compared theorems (10 witnesses).
+`Challenge.lean` (42 tests) and 10 premise/binder checks for C01–C10: 8 full
+hypothesis-satisfiability witnesses (C01–C07, C09), an outer-premise witness for
+C08 (`high_noise_stability_nonvacuous`, witnessing `ε > 0` without testing the
+inner correlation or gain premises), and a binder-inhabitation check for C10
+(`no_simultaneous_asymptotic_optimum_nonvacuous`, constructing an input sequence
+without applying the headline theorem).
 -/
 
 @[expose] public section
@@ -367,7 +371,7 @@ theorem normGain_neg : normGain (1 / 2 : ℝ) constTrue1 ≠ 1 := by
     rw [h0, h1', hbt]; norm_num
   rw [hc]; norm_num
 
-/-! ### Hypothesis-Satisfiability Witnesses for All Compared Theorems (C01–C10) -/
+/-! ### Premise and Binder-Inhabitation Checks for Compared Theorems (C01–C10) -/
 
 theorem smse_bayes_optimal_and_var_form_nonvacuous :
     ∃ (n : ℕ) (α : ℝ) (_ : 0 ≤ α) (_ : α ≤ 1) (_ : (Fin n → Bool) → Bool), True :=

@@ -107,7 +107,7 @@ def maj3 {n : ℕ} (hn : 3 ≤ n) : (Fin n → Bool) → Bool :=
 noncomputable def cubeAvg {n : ℕ} (φ : (Fin n → Bool) → ℝ) : ℝ :=
   (1 / (2 : ℝ) ^ n) * ∑ x : Fin n → Bool, φ x
 
-/-- Degree-1 Walsh–Fourier coefficient `a_i = E[φ(X) X_i]`. -/
+/-- Degree-1 Walsh–Fourier coefficient `a_i = E[φ(X) Z_i]` with signed coordinate `Z_i = 2 X_i - 1 = bitSign (x i)`. -/
 noncomputable def deg1Coeff {n : ℕ} (φ : (Fin n → Bool) → ℝ) (i : Fin n) : ℝ :=
   cubeAvg (fun x => φ x * bitSign (x i))
 
