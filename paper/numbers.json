@@ -1,0 +1,7184 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "maj3_u90_norm_gain",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "maj3_u90_norm_excess",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "maj3_u90_gain_excess",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "maj3_u90_smse_gap",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "maj3_n3_1920_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "maj3_n4_1920_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dict_n3_1920_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "maj3_noiseless_gain",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "maj3_n3_noiseless",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "maj3_n4_noiseless",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "crossover_cubic_residual",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n1_c0_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n1_c0_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n1_c0_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n1_c0_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n1_c0_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n1_c0_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n1_c1_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n1_c1_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n1_c1_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n1_c1_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n1_c1_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n1_c1_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n1_c1_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n1_c1_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n1_c1_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c0_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c0_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c0_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c0_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c0_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c0_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c1_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c1_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c1_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c1_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c1_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c1_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c1_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c1_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c1_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n2_c1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c2_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c2_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c2_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c2_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c2_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c2_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c2_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c2_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c2_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n2_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c3_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c3_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c3_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c3_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c3_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c3_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c3_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c3_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c3_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c4_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c4_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c4_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c4_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c4_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c4_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c4_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c4_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c4_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n2_c4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c5_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c5_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c5_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c5_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c5_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c5_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c5_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c5_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c5_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c6_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c6_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c6_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c6_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c6_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c6_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c6_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c6_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c6_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c7_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c7_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c7_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c7_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c7_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c7_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n2_c7_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n2_c7_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n2_c7_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n2_c7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c0_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c0_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c0_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c0_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c0_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c0_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c1_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c1_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c1_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c1_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c1_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c1_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c1_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c1_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c1_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c2_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c2_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c2_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c2_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c2_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c2_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c2_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c2_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c2_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c3_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c3_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c3_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c3_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c3_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c3_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c3_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c3_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c3_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c4_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c4_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c4_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c4_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c4_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c4_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c4_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c4_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c4_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c5_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c5_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c5_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c5_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c5_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c5_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c5_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c5_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c5_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c6_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c6_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c6_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c6_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c6_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c6_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c6_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c6_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c6_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c7_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c7_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c7_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c7_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c7_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c7_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c7_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c7_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c7_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c8_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c8_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c8_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c8_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c8_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c8_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c8_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c8_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c8_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c9_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c9_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c9_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c9_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c9_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c9_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c9_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c9_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c9_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c10_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c10_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c10_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c10_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c10_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c10_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c10_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c10_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c10_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c11_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c11_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c11_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c11_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c11_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c11_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c11_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c11_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c11_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c12_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c12_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c12_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c12_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c12_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c12_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c12_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c12_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c12_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c13_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c13_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c13_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c13_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c13_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c13_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c13_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c13_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c13_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c14_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c14_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c14_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c14_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c14_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c14_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c14_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c14_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c14_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c15_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c15_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c15_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c15_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c15_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c15_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c15_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c15_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c15_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c16_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c16_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c16_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c16_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c16_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c16_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c16_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c16_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c16_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c17_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c17_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c17_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c17_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c17_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c17_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c17_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c17_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c17_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c18_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c18_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c18_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c18_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c18_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c18_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c18_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c18_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c18_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c19_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c19_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c19_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c19_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c19_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c19_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c19_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c19_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c19_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c20_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c20_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c20_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c20_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c20_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c20_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c20_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c20_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c20_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c21_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c21_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c21_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c21_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c21_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c21_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c21_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c21_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c21_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c22_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c22_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c22_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c22_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c22_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c22_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c22_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c22_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c22_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c23_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c23_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c23_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c23_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c23_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c23_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c23_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c23_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c23_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c23_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c23",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c24_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c24_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c24_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c24_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c24_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c24_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c24_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c24_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c24_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c25_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c25_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c25_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c25_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c25_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c25_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c25_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c25_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c25_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c26_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c26_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c26_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c26_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c26_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c26_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c26_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c26_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c26_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c27_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c27_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c27_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c27_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c27_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c27_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c27_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c27_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c27_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c27_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c28_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c28_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c28_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c28_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c28_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c28_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c28_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c28_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c28_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c29_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c29_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c29_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c29_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c29_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c29_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c29_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c29_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c29_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c29_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c30_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c30_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c30_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c30_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c30_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c30_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c30_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c30_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c30_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c31_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c31_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c31_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c31_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c31_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c31_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c31_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c31_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c31_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c32_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c32_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c32_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c32_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c32_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c32_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c32_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c32_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c32_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c33_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c33_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c33_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c33_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c33_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c33_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c33_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c33_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c33_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c34_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c34_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c34_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c34_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c34_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c34_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c34_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c34_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c34_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c34",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c35_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c35_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c35_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c35_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c35_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c35_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c35_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c35_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c35_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c36_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c36_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c36_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c36_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c36_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c36_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c36_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c36_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c36_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c37_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c37_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c37_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c37_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c37_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c37_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c37_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c37_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c37_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c38_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c38_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c38_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c38_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c38_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c38_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c38_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c38_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c38_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c39_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c39_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c39_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c39_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c39_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c39_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c39_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c39_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c39_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c39_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c40_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c40_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c40_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c40_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c40_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c40_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c40_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c40_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c40_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c41_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c41_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c41_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c41_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c41_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c41_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c41_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c41_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c41_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c42_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c42_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c42_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c42_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c42_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c42_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c42_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c42_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c42_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c43_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c43_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c43_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c43_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c43_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c43_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c43_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c43_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c43_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c43_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c43",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c44_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c44_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c44_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c44_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c44_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c44_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c44_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c44_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c44_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c45_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c45_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c45_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c45_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c45_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c45_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c45_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c45_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c45_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c46_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c46_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c46_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c46_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c46_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c46_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c46_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c46_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c46_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c46_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c47_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c47_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c47_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c47_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c47_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c47_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c47_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c47_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c47_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c48_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c48_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c48_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c48_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c48_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c48_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c48_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c48_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c48_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c48",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c49_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c49_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c49_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c49_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c49_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c49_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c49_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c49_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c49_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c50_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c50_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c50_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c50_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c50_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c50_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c50_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c50_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c50_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c51_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c51_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c51_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c51_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c51_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c51_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c51_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c51_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c51_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c52_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c52_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c52_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c52_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c52_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c52_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c52_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c52_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c52_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c53_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c53_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c53_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c53_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c53_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c53_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c53_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c53_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c53_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c54_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c54_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c54_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c54_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c54_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c54_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c54_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c54_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c54_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c55_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c55_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c55_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c55_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c55_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c55_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c55_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c55_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c55_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c56_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c56_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c56_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c56_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c56_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c56_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c56_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c56_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c56_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c57_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c57_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c57_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c57_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c57_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c57_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c57_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c57_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c57_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c58_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c58_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c58_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c58_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c58_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c58_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c58_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c58_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c58_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c59_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c59_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c59_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c59_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c59_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c59_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c59_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c59_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c59_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c60_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c60_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c60_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c60_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c60_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c60_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c60_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c60_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c60_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c61_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c61_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c61_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c61_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c61_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c61_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c61_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c61_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c61_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c62_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c62_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c62_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c62_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c62_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c62_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c62_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c62_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c62_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c63_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c63_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c63_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c63_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c63_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c63_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c63_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c63_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c63_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c63",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c64_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c64_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c64_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c64_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c64_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c64_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c64_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c64_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c64_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c64",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c65_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c65_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c65_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c65_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c65_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c65_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c65_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c65_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c65_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c66_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c66_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c66_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c66_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c66_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c66_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c66_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c66_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c66_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c67_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c67_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c67_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c67_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c67_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c67_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c67_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c67_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c67_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c68_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c68_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c68_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c68_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c68_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c68_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c68_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c68_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c68_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c68",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c69_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c69_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c69_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c69_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c69_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c69_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c69_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c69_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c69_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c70_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c70_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c70_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c70_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c70_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c70_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c70_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c70_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c70_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c71_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c71_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c71_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c71_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c71_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c71_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c71_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c71_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c71_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c71_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c72_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c72_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c72_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c72_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c72_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c72_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c72_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c72_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c72_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c73_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c73_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c73_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c73_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c73_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c73_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c73_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c73_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c73_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c74_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c74_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c74_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c74_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c74_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c74_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c74_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c74_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c74_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c75_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c75_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c75_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c75_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c75_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c75_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c75_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c75_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c75_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c76_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c76_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c76_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c76_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c76_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c76_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c76_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c76_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c76_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c77_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c77_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c77_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c77_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c77_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c77_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c77_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c77_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c77_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c77_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c77",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c78_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c78_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c78_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c78_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c78_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c78_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c78_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c78_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c78_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c78_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c79_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c79_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c79_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c79_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c79_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c79_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c79_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c79_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c79_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c80_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c80_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c80_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c80_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c80_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c80_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c80_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c80_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c80_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c80",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c81_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c81_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c81_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c81_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c81_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c81_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c81_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c81_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c81_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c82_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c82_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c82_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c82_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c82_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c82_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c82_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c82_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c82_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c83_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c83_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c83_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c83_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c83_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c83_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c83_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c83_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c83_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c84_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c84_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c84_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c84_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c84_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c84_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c84_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c84_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c84_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c85_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c85_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c85_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c85_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c85_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c85_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c85_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c85_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c85_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c86_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c86_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c86_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c86_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c86_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c86_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c86_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c86_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c86_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c87_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c87_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c87_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c87_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c87_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c87_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c87_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c87_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c87_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c88_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c88_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c88_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c88_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c88_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c88_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c88_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c88_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c88_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c89_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c89_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c89_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c89_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c89_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c89_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c89_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c89_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c89_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c90_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c90_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c90_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c90_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c90_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c90_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c90_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c90_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c90_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c91_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c91_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c91_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c91_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c91_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c91_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c91_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c91_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c91_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c92_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c92_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c92_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c92_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c92_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c92_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c92_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c92_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c92_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c93_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c93_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c93_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c93_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c93_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c93_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c93_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c93_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c93_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c94_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c94_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c94_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c94_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c94_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c94_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c94_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c94_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c94_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c95_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c95_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c95_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c95_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c95_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c95_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c95_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c95_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c95_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c95",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c96_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c96_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c96_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c96_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c96_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c96_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c96_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c96_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c96_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c97_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c97_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c97_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c97_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c97_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c97_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c97_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c97_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c97_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c98_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c98_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c98_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c98_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c98_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c98_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c98_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c98_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c98_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c99_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c99_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c99_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c99_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c99_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c99_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c99_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c99_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c99_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c100_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c100_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c100_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c100_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c100_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c100_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c100_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c100_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c100_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c101_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c101_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c101_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c101_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c101_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c101_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c101_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c101_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c101_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c102_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c102_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c102_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c102_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c102_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c102_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c102_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c102_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c102_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c103_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c103_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c103_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c103_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c103_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c103_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c103_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c103_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c103_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c104_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c104_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c104_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c104_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c104_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c104_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c104_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c104_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c104_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c105_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c105_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c105_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c105_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c105_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c105_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c105_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c105_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c105_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c106_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c106_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c106_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c106_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c106_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c106_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c106_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c106_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c106_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c107_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c107_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c107_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c107_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c107_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c107_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c107_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c107_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c107_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c108_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c108_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c108_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c108_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c108_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c108_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c108_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c108_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c108_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c109_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c109_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c109_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c109_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c109_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c109_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c109_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c109_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c109_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c110_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c110_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c110_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c110_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c110_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c110_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c110_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c110_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c110_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c111_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c111_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c111_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c111_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c111_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c111_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c111_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c111_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c111_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c112_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c112_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c112_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c112_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c112_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c112_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c112_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c112_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c112_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c113_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c113_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c113_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c113_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c113_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c113_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c113_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c113_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c113_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c113_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c113",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c114_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c114_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c114_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c114_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c114_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c114_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c114_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c114_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c114_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c114_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c115_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c115_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c115_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c115_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c115_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c115_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c115_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c115_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c115_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c116_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c116_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c116_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c116_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c116_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c116_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c116_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c116_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c07_n3_c116_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c116_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c117_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c117_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c117_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c117_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c117_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c117_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c117_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c117_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c117_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c118_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c118_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c118_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c118_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c118_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c118_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c118_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c118_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c118_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c119_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c119_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c119_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c119_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c119_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c119_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c119_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c119_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c119_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c119",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c120_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c120_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c120_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c120_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c120_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c120_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c120_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c120_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c120_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c121_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c121_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c121_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c121_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c121_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c121_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c121_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c121_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c121_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c122_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c122_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c122_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c122_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c122_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c122_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c122_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c122_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c122_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c123_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c123_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c123_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c123_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c123_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c123_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c123_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c123_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c123_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c124_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c124_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c124_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c124_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c124_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c124_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c124_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c124_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c124_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c125_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c125_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c125_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c125_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c125_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c125_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c125_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c125_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c125_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c126_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c126_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c126_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c126_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c126_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c126_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c126_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c126_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c126_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c127_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c127_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c127_r1/10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c127_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c127_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c127_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n3_c127_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c04_n3_c127_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c05_n3_c127_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c06_n3_c127",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i0_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i0_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i1_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i1_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i2_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i2_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i3_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i3_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i4_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i4_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i5_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i5_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i6_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i6_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i7_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i7_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i8_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i8_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i9_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i9_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i10_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i10_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i11_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i11_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i12_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i12_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i13_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i13_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i14_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i14_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i15_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i15_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i16_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i16_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i17_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i17_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i18_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i18_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i19_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n4_i19_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i0_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i0_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i1_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i1_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i2_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i2_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i3_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i3_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i4_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i4_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i5_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i5_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i6_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i6_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i7_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i7_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i8_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i8_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i9_r1/2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "direct_eq_rec_n5_i9_r19/20",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_tiny_opt_is_dictator",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_low10_opt_is_dictator",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_1920_opt_is_maj3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_noiseless_opt_is_maj3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_opt_count_high_eq_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_opt_count_1920_eq_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_opt_count_0_eq_32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_exceeds_c09_floor",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n4_balmaj4_beats_maj3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n4_maj3_beats_dict",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n4_dict_beats_thresh4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n4_balmaj4_0_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n4_thresh4_0_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_minimax_within_half_r_sq_low10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n3_minimax_within_half_r_sq_tiny",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "and3_noiseless_regret_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_smse_low10_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "n4_parity_low10_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "maj3_quarter_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "maj3_quarter_smse_exact",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "maj3_profile_rows": "$0$ (noiseless) & $1$ & $\\tfrac{13}{12}$ & $\\tfrac{23}{48}$ \\\\\n$\\tfrac{1}{40}$ ($0.025$) & $\\tfrac{361}{400}$ & $\\approx 1.037467$ & $\\approx 0.515922$ \\\\\n$\\approx 0.025658$ & $\\tfrac{9}{10}$ & $\\tfrac{25701}{24800}$ & $\\approx 0.516826$ \\\\\n$\\alpha_* \\approx 0.047885$ & $\\approx 0.817630$ & $1$ & $\\approx 0.545592$ \\\\\n$\\tfrac{1}{4}$ ($0.25$) & $\\tfrac{1}{4}$ & $\\tfrac{1547}{1920}$ & $\\tfrac{21493}{30720}$ \\\\\n$\\tfrac{9}{20}$ ($0.45$) & $\\tfrac{1}{100}$ & $\\approx 0.751889$ & $\\approx 0.748120$ \\\\",
+    "n3_comparison_rows": "Dictator $\\pm X_j$ & $1.000000$ & $1.000000$ & $0.747500$ & $0.524375$ & $0.008453$ \\\\\nMajority $\\mathrm{Maj}_3$ & $0.751889$ & $1.037467$ & $0.748120$ & $0.515922$ & $0.000620$ \\\\\nBiased $\\mathrm{AND}_3$ & $0.429276$ & $0.539880$ & $0.748927$ & $0.628190$ & $0.112268$ \\\\\nParity $\\mathrm{XOR}_3$ & $0.000100$ & $0.814506$ & $0.750000$ & $0.566227$ & $0.050305$ \\\\\nConstant $0$ & $0.000000$ & $0.000000$ & $0.750000$ & $0.750000$ & $0.234078$ \\\\",
+    "n4_comparison_rows": "Dictator $\\pm X_j$ & $1.000000$ & $1.000000$ & $0.997500$ & $0.774375$ & $3/4$ \\\\\nPadded $\\mathrm{Maj}_3$ & $0.751889$ & $1.037467$ & $0.998120$ & $0.765922$ & $35/48$ \\\\\nTie-broken $\\mathrm{Maj}_4$ & $0.751194$ & $1.058358$ & $0.998122$ & $0.761208$ & $967/1344$ \\\\\nThreshold $\\sum x_i \\ge 2$ & $0.656161$ & $0.930236$ & $0.998360$ & $0.790116$ & $4643/6160$ \\\\\nParity $\\mathrm{XOR}_4$ & $0.000001$ & $0.735092$ & $1.000000$ & $0.834145$ & $3/4$ \\\\"
+  },
+  "values": {
+    "alpha_star": {
+      "auxiliary": false,
+      "key": "alpha_star",
+      "note": "Crossover BSC noise alpha_* = (1 - r_*)/2",
+      "ratio": null,
+      "raw": "0.047885",
+      "tex": "0.047885",
+      "word": null
+    },
+    "alpha_u90": {
+      "auxiliary": false,
+      "key": "alpha_u90",
+      "note": "Crossover alpha at s = sqrt(9/10)",
+      "ratio": null,
+      "raw": "0.025658",
+      "tex": "0.025658",
+      "word": null
+    },
+    "and3_noiseless_regret_dec": {
+      "auxiliary": false,
+      "key": "and3_noiseless_regret_dec",
+      "note": "Rounded noiseless regret of biased AND_3",
+      "ratio": null,
+      "raw": "0.130952",
+      "tex": "0.130952",
+      "word": null
+    },
+    "and3_noiseless_regret_frac": {
+      "auxiliary": false,
+      "key": "and3_noiseless_regret_frac",
+      "note": "Exact noiseless regret of biased AND_3",
+      "ratio": null,
+      "raw": "11/84",
+      "tex": "\\tfrac{11}{84}",
+      "word": null
+    },
+    "c04_checks": {
+      "auxiliary": false,
+      "key": "c04_checks",
+      "note": "Exact C04 predicate checks across n=1..3",
+      "ratio": null,
+      "raw": "414",
+      "tex": "414",
+      "word": "four hundred fourteen"
+    },
+    "c05_checks": {
+      "auxiliary": false,
+      "key": "c05_checks",
+      "note": "Exact C05 predicate checks at t=v/4 (v>0) across n=1..3",
+      "ratio": null,
+      "raw": "405",
+      "tex": "405",
+      "word": "four hundred five"
+    },
+    "c06_checks": {
+      "auxiliary": false,
+      "key": "c06_checks",
+      "note": "Exact C06 nontrivial predicate checks (W>0, 2*eps>D) across n=1..3",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "c07_checks": {
+      "auxiliary": false,
+      "key": "c07_checks",
+      "note": "Exact C07 nontrivial predicate checks (g_r>1) across n=1..3",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "c09_floor_tiny_sci": {
+      "auxiliary": false,
+      "key": "c09_floor_tiny_sci",
+      "note": "Proven universal C09 lower bound at r=10^{-40}",
+      "ratio": null,
+      "raw": "2.5e-101",
+      "tex": "2.5 \\times 10^{-101}",
+      "word": null
+    },
+    "d_cap_g_u90_frac": {
+      "auxiliary": false,
+      "key": "d_cap_g_u90_frac",
+      "note": "Exact unnormalized gain excess G(Maj_3) - G(Dict) at u = 9/10",
+      "ratio": null,
+      "raw": "8109/248000",
+      "tex": "\\tfrac{8109}{248000}",
+      "word": null
+    },
+    "d_smse_1920_dec": {
+      "auxiliary": false,
+      "key": "d_smse_1920_dec",
+      "note": "SMSE advantage of Maj_3 over dictator at s=19/20",
+      "ratio": null,
+      "raw": "0.008453",
+      "tex": "0.008453",
+      "word": null
+    },
+    "d_smse_u90_dec": {
+      "auxiliary": false,
+      "key": "d_smse_u90_dec",
+      "note": "Decimal total SMSE advantage at u = 9/10",
+      "ratio": null,
+      "raw": "0.008174",
+      "tex": "0.008174",
+      "word": null
+    },
+    "d_smse_u90_frac": {
+      "auxiliary": false,
+      "key": "d_smse_u90_frac",
+      "note": "Exact total SMSE advantage of Maj_3 over dictator at u = 9/10",
+      "ratio": null,
+      "raw": "8109/992000",
+      "tex": "\\tfrac{8109}{992000}",
+      "word": null
+    },
+    "dg_maj3_u90_frac": {
+      "auxiliary": false,
+      "key": "dg_maj3_u90_frac",
+      "note": "Exact normalized gain excess of Maj_3 over dictator at u = 9/10",
+      "ratio": null,
+      "raw": "901/24800",
+      "tex": "\\tfrac{901}{24800}",
+      "word": null
+    },
+    "direct_rec_checks": {
+      "auxiliary": false,
+      "key": "direct_rec_checks",
+      "note": "Exact direct Bayes SMSE vs recursion checks",
+      "ratio": null,
+      "raw": "474",
+      "tex": "474",
+      "word": "four hundred seventy-four"
+    },
+    "g_maj3_1920_dec": {
+      "auxiliary": false,
+      "key": "g_maj3_1920_dec",
+      "note": "Normalized gain of Maj_3 at s = 19/20",
+      "ratio": null,
+      "raw": "1.037467",
+      "tex": "1.037467",
+      "word": null
+    },
+    "g_maj3_noiseless_frac": {
+      "auxiliary": false,
+      "key": "g_maj3_noiseless_frac",
+      "note": "Exact noiseless normalized gain of Maj_3",
+      "ratio": null,
+      "raw": "13/12",
+      "tex": "\\tfrac{13}{12}",
+      "word": null
+    },
+    "g_maj3_u90_dec": {
+      "auxiliary": false,
+      "key": "g_maj3_u90_dec",
+      "note": "Decimal normalized gain of Maj_3 at u = 9/10",
+      "ratio": null,
+      "raw": "1.036331",
+      "tex": "1.036331",
+      "word": null
+    },
+    "g_maj3_u90_frac": {
+      "auxiliary": false,
+      "key": "g_maj3_u90_frac",
+      "note": "Exact normalized gain of Maj_3 at u = 9/10",
+      "ratio": null,
+      "raw": "25701/24800",
+      "tex": "\\tfrac{25701}{24800}",
+      "word": null
+    },
+    "min_max_regret_n3_low10": {
+      "auxiliary": false,
+      "key": "min_max_regret_n3_low10",
+      "note": "Rounded minimax two-noise regret at n=3 for (r=1/10, s=19/20)",
+      "ratio": null,
+      "raw": "0.00062",
+      "tex": "0.000620",
+      "word": null
+    },
+    "min_max_regret_n3_low10_frac": {
+      "auxiliary": false,
+      "key": "min_max_regret_n3_low10_frac",
+      "note": "Exact rational minimax two-noise regret at n=3 for (r=1/10, s=19/20)",
+      "ratio": null,
+      "raw": "7919701/12768000000",
+      "tex": "\\tfrac{7919701}{12768000000}",
+      "word": null
+    },
+    "min_max_regret_n3_tiny_sci": {
+      "auxiliary": false,
+      "key": "min_max_regret_n3_tiny_sci",
+      "note": "Rounded minimax two-noise regret at n=3 for (r=10^{-40}, s=19/20)",
+      "ratio": null,
+      "raw": "6.25e-82",
+      "tex": "6.25 \\times 10^{-82}",
+      "word": null
+    },
+    "n3_opt_count_0": {
+      "auxiliary": false,
+      "key": "n3_opt_count_0",
+      "note": "Exact count of optimal 3-bit functions at alpha = 0",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "n3_opt_count_1920": {
+      "auxiliary": false,
+      "key": "n3_opt_count_1920",
+      "note": "Exact count of optimal 3-bit functions at s = 19/20",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "n3_opt_count_high": {
+      "auxiliary": false,
+      "key": "n3_opt_count_high",
+      "note": "Exact count of high-noise optimal 3-bit functions (signed dictators)",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "n3_sym_reps": {
+      "auxiliary": false,
+      "key": "n3_sym_reps",
+      "note": "Complement-symmetry representatives on 3 bits",
+      "ratio": null,
+      "raw": "128",
+      "tex": "128",
+      "word": "one hundred twenty-eight"
+    },
+    "n3_total_funcs": {
+      "auxiliary": false,
+      "key": "n3_total_funcs",
+      "note": "Total Boolean functions on 3 bits",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "n4_balmaj4_0_frac": {
+      "auxiliary": false,
+      "key": "n4_balmaj4_0_frac",
+      "note": "Exact noiseless SMSE of first-bit tie-broken Maj_4",
+      "ratio": null,
+      "raw": "967/1344",
+      "tex": "\\tfrac{967}{1344}",
+      "word": null
+    },
+    "n4_balmaj4_1920_dec": {
+      "auxiliary": false,
+      "key": "n4_balmaj4_1920_dec",
+      "note": "Exact SMSE of tie-broken 4-bit majority at n=4, s=19/20",
+      "ratio": null,
+      "raw": "0.761208",
+      "tex": "0.761208",
+      "word": null
+    },
+    "n4_dict_1920_dec": {
+      "auxiliary": false,
+      "key": "n4_dict_1920_dec",
+      "note": "Exact SMSE of dictator at n=4, s=19/20",
+      "ratio": null,
+      "raw": "0.774375",
+      "tex": "0.774375",
+      "word": null
+    },
+    "n4_maj3_1920_dec": {
+      "auxiliary": false,
+      "key": "n4_maj3_1920_dec",
+      "note": "Exact SMSE of padded Maj_3 at n=4, s=19/20",
+      "ratio": null,
+      "raw": "0.765922",
+      "tex": "0.765922",
+      "word": null
+    },
+    "n4_thresh4_1920_dec": {
+      "auxiliary": false,
+      "key": "n4_thresh4_1920_dec",
+      "note": "Exact SMSE of 4-bit threshold (weight >= 2) at n=4, s=19/20",
+      "ratio": null,
+      "raw": "0.790116",
+      "tex": "0.790116",
+      "word": null
+    },
+    "parity_smse_low10_dec8": {
+      "auxiliary": false,
+      "key": "parity_smse_low10_dec8",
+      "note": "Exact 8-decimal parity SMSE at alpha=0.45",
+      "ratio": null,
+      "raw": "0.74999975",
+      "tex": "0.74999975",
+      "word": null
+    },
+    "r_star": {
+      "auxiliary": false,
+      "key": "r_star",
+      "note": "Crossover correlation r_* = sqrt(u_*)",
+      "ratio": null,
+      "raw": "0.904229",
+      "tex": "0.904229",
+      "word": null
+    },
+    "smse_dict_n3_1920_dec": {
+      "auxiliary": false,
+      "key": "smse_dict_n3_1920_dec",
+      "note": "Exact SMSE of dictator at n=3, s=19/20",
+      "ratio": null,
+      "raw": "0.524375",
+      "tex": "0.524375",
+      "word": null
+    },
+    "smse_maj3_n3_0_frac": {
+      "auxiliary": false,
+      "key": "smse_maj3_n3_0_frac",
+      "note": "Exact noiseless SMSE of Maj_3 at n=3",
+      "ratio": null,
+      "raw": "23/48",
+      "tex": "\\tfrac{23}{48}",
+      "word": null
+    },
+    "smse_maj3_n3_1920_dec": {
+      "auxiliary": false,
+      "key": "smse_maj3_n3_1920_dec",
+      "note": "Exact SMSE of Maj_3 at n=3, s=19/20",
+      "ratio": null,
+      "raw": "0.515922",
+      "tex": "0.515922",
+      "word": null
+    },
+    "smse_maj3_n4_0_frac": {
+      "auxiliary": false,
+      "key": "smse_maj3_n4_0_frac",
+      "note": "Exact noiseless SMSE of Maj_3 at n=4",
+      "ratio": null,
+      "raw": "35/48",
+      "tex": "\\tfrac{35}{48}",
+      "word": null
+    },
+    "u_star": {
+      "auxiliary": false,
+      "key": "u_star",
+      "note": "Crossover squared correlation u_* where g(Maj_3) = 1",
+      "ratio": null,
+      "raw": "0.81763",
+      "tex": "0.817630",
+      "word": null
+    }
+  }
+}
