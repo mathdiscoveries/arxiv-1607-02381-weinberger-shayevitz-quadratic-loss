@@ -147,6 +147,25 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "arXiv:1311.3179v1 (2013). Summarizes Jendrej-Oleszkiewicz-Wojtaszczyk quantitative FKN stability (Theorem 1, pp. 2-3 and bibliography p. 10 inspected directly from PDF)."
+  - title: "The \"Most informative boolean function\" conjecture holds for high noise"
+    authors:
+      - "Alex Samorodnitsky"
+    id: "arXiv:1510.08656"
+    type: paper
+    location: "https://arxiv.org/abs/1510.08656"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:1510.08656v1 (29 October 2015). Background, not formalized in Lean. Earlier high-noise result for the logarithmic-loss problem (Lemma 1.3 and Section 2: a function of maximal mutual information is close to a dictator); does not mention quadratic loss. PDF Sections 1-3 read; proof not independently certified here."
+  - title: "Progress on the Courtade-Kumar Conjecture: Optimal High-Noise Entropy Bounds and Generalized Coordinate-wise Mutual Information"
+    authors:
+      - "Adel Javanmard"
+      - "David P. Woodruff"
+    id: "arXiv:2601.09679"
+    type: paper
+    location: "https://arxiv.org/abs/2601.09679"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2601.09679v1 (14 January 2026). Background, not formalized in Lean. Earlier high-noise result for the logarithmic-loss problem (Theorems 3 and 4: optimal first-order entropy bound, and closeness to a dictator for functions of maximal mutual information); does not mention quadratic loss. PDF Sections 1 and 3.1 with Theorems 3-5 read; proofs not independently certified here."
 
 status:
   scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the WeinbergerShayevitzQuadraticLoss library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 10 Palomar Comparator specification sorry placeholders). Proves all 10 of 10 compared claims unconditionally in pure-kernel Lean 4 with zero external hypotheses."
