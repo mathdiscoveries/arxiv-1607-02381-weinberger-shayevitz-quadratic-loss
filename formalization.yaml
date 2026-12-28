@@ -8,18 +8,16 @@ project:
     compared statements unconditionally with zero external hypotheses, resolving
     Weinberger and Shayevitz's no-simultaneous-asymptotic-optimum conjecture for
     sequential prediction under quadratic loss (arXiv:1607.02381v1, Section V,
-    p. 16). Modeling uniform inputs X in {0, 1}^n through independent BSC(alpha)
-    channels directly via the Bayes-optimal sequential predictor Q_i, it proves
-    the exact conditional-variance identity and Bayes optimality, exact SMSE
-    formulas for signed dictators and three-bit majority (n >= 3),
-    logarithm-free dimension-free bounds g_r <= 2 sqrt(v) and denominator
-    control g_r <= (W + r^2 D)/(v - 2t) + 2 r^2 v/t^2, quantitative high-noise
-    concentration onto a signed dictator, the near-dictator cap
-    g_s <= 1 + 4 sqrt(eps), dimension-uniform high-noise stability for arbitrary
-    unbalanced Boolean functions, an explicit two-noise regret lower bound
-    10^(-20) r^2 / 4 across all n >= 3, 0 < r <= 10^(-40), and 0 < s <= 1 with
-    s^2 >= 9/10, and the non-existence of any sequence simultaneously minimizing
-    additive SMSE across alpha in (0, 1/2).
+    p. 16). For uniform inputs and independent BSC(α) noise, we prove the
+    conditional-variance identity, sequential Bayes optimality and exact SMSE formulas
+    for signed dictators and three-bit majority (n ≥ 3). For 0 < r ≤ 1, the
+    logarithm-free dimension-free bounds are g_r ≤ 2√v and, if 0 < 2t < v, g_r ≤
+    (W+r²D)/(v−2t) + 2r²v/t². We prove quantitative high-noise concentration onto a
+    signed dictator for degree-one Fourier weight W > 0 and dimension-uniform high-noise
+    stability without assuming balance. Uniform disagreement probability ε with a signed
+    dictator gives g_s ≤ 1 + 4√ε for 0 < s ≤ 1. Every Boolean function on n ≥ 3 bits
+    incurs two-noise regret ≥ 10⁻²⁰r²/4 for 0 < r ≤ 10⁻⁴⁰, 0 < s ≤ 1 and s² ≥ 9/10. No
+    sequence asymptotically minimizes additive SMSE for every α in (0, 1/2).
     https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss
   authors:
     - "Tyler B. Hughes"
@@ -48,19 +46,9 @@ sources:
     id: "arXiv:1607.02381"
     type: paper
     location: "https://arxiv.org/abs/1607.02381"
-    relationship: background
+    relationship: formalizes
     author_endorsement: n/a
-    note: "arXiv:1607.02381v1 (2016); published in IEEE Trans. Inf. Theory 63(7):4202-4217 (2017), doi:10.1109/TIT.2017.2686437. Introduces the sequential mean-squared error M_alpha(f) (Section I, eq. (4)), derives the exact dictator benchmark M_alpha(+-X_j) = (n - (1 - 2 alpha)^2)/4 for all n >= 1 and alpha in [0, 1/2] (Section II, formalized in C02), proves the noiseless (alpha = 0) lower bound (n - 2 ln 2)/4 and asymptotic n -> infinity optimality of n-bit majority (Theorem 2, eqs. (5)-(6)) plus the noisy (alpha in (0, 1/2]) universal lower bound and asymptotic n -> infinity majority-vs.-dictator crossover (n-bit majority beats dictator for alpha in [0, alpha_low], alpha_low approx 0.0057, while dictator beats n-bit majority for alpha in [alpha_high, 1/2) for some alpha_high < 1/2; Theorem 3, eqs. (12)-(15) and Section II), and states the no-simultaneous-asymptotic-optimum conjecture (Abstract, Section I, Section V p. 16). Those earlier comparisons contrast only n-bit majority against dictators as n -> infinity, whereas this package proves dimension-uniform high-noise stability over all Boolean functions (C04-C06, C08), the exact finite-dimension n >= 3 three-bit majority formula (C03), the near-dictator cap (C07), the explicit n >= 3 two-noise regret floor (C09), and the resolution of the conjecture (C10). Full arXiv v1 PDF and TeX source checked directly."
-  - title: "On the Optimal Boolean Function for Prediction Under Quadratic Loss"
-    authors:
-      - "Nir Weinberger"
-      - "Ofer Shayevitz"
-    id: "doi:10.1109/TIT.2017.2686437"
-    type: paper
-    location: "https://doi.org/10.1109/TIT.2017.2686437"
-    relationship: background
-    author_endorsement: n/a
-    note: "IEEE Transactions on Information Theory 63(7):4202-4217 (July 2017), Zbl 1370.94615. Published journal version of arXiv:1607.02381v1; published abstract verified via OpenAlex W2602115942 to retain the conjecture verbatim (paywalled journal PDF unread; mathematical text checked from arXiv:1607.02381v1)."
+    note: "arXiv:1607.02381v1 (2016); published in IEEE Trans. Inf. Theory 63(7):4202-4217 (2017), doi:10.1109/TIT.2017.2686437. Introduces the sequential mean-squared error M_alpha(f) (Section I, eq. (4)), derives the exact dictator benchmark M_alpha(+-X_j) = (n - (1 - 2 alpha)^2)/4 for all n >= 1 and alpha in [0, 1/2] (Section II), proves the noiseless (alpha = 0) lower bound (n - 2 ln 2)/4 and asymptotic n -> infinity optimality of n-bit majority (Theorem 2, eqs. (5)-(6)) plus the noisy (alpha in (0, 1/2]) universal lower bound and asymptotic n -> infinity majority-vs.-dictator crossover (n-bit majority beats dictator for alpha in [0, alpha_low], alpha_low approx 0.0057, while dictator beats n-bit majority for alpha in [alpha_high, 1/2) for some alpha_high < 1/2; Theorem 3, eqs. (12)-(15) and Section II), and states the no-simultaneous-asymptotic-optimum conjecture (Abstract, Section I, Section V p. 16). Those earlier comparisons contrast only n-bit majority against dictators as n -> infinity, whereas this package proves dimension-uniform high-noise stability over all Boolean functions (C04-C06, C08), the exact finite-dimension n >= 3 three-bit majority formula (C03), the near-dictator cap (C07), the explicit n >= 3 two-noise regret floor (C09), and the resolution of the conjecture (C10). Section II establishes the dictator benchmark that C02 formalizes. Full arXiv v1 PDF and TeX source checked directly. Published abstract verified via OpenAlex W2602115942 to retain the conjecture verbatim (paywalled journal PDF unread)."
   - title: "Guessing With a Bit of Help"
     authors:
       - "Nir Weinberger"
@@ -113,9 +101,28 @@ sources:
     id: "arXiv:2609.31797"
     type: paper
     location: "https://arxiv.org/abs/2609.31797"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "arXiv:2609.31797v1 (September 2026). Dimension-independent stability for the logarithmic-loss Courtade-Kumar inequality (Theorem 1.1 inspected from PDF pp. 1-4; implies high-noise quadratic-loss stability (C08) via I(f(X);Y) >= r^2 g_r(f)/2, and with the near-dictator cap (C07) and the comparison with three-bit majority (C03) the no-simultaneous-asymptotic-optimum conjecture (C10) and, for every n >= 3, every Boolean f, 0 < r <= 10^(-7) and 0 < s <= 1 with s^2 >= 9/10, a two-noise regret lower bound of 10^(-12) r^2/4 (a stronger bound than C09), without stating or proving Weinberger-Shayevitz's sequential quadratic-loss theorem; proof not independently certified here). The companion paper gives this deduction. The Lean proofs of C08, C09 and C10 are independent of Theorem 1.1."
+  - title: "The \"Most informative boolean function\" conjecture holds for high noise"
+    authors:
+      - "Alex Samorodnitsky"
+    id: "arXiv:1510.08656"
+    type: paper
+    location: "https://arxiv.org/abs/1510.08656"
     relationship: background
     author_endorsement: n/a
-    note: "arXiv:2609.31797v1 (September 2026). Dimension-independent stability for the logarithmic-loss Courtade-Kumar inequality (Theorem 1.1 inspected from PDF pp. 1-4; implies high-noise quadratic-loss stability via I(f(X);Y) >= r^2 g_r(f)/2 without stating or proving Weinberger-Shayevitz's sequential quadratic-loss theorem; proof not independently certified here)."
+    note: "arXiv:1510.08656v1 (29 October 2015). Background, not formalized in Lean. Earlier high-noise result for the logarithmic-loss problem (Lemma 1.3 and Section 2: a function of maximal mutual information is close to a dictator); does not mention quadratic loss. PDF Sections 1-3 read; proof not independently certified here."
+  - title: "Progress on the Courtade-Kumar Conjecture: Optimal High-Noise Entropy Bounds and Generalized Coordinate-wise Mutual Information"
+    authors:
+      - "Adel Javanmard"
+      - "David P. Woodruff"
+    id: "arXiv:2601.09679"
+    type: paper
+    location: "https://arxiv.org/abs/2601.09679"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2601.09679v1 (14 January 2026). Background, not formalized in Lean. Earlier high-noise result for the logarithmic-loss problem (Theorems 3 and 4: optimal first-order entropy bound, and closeness to a dictator for functions of maximal mutual information); does not mention quadratic loss. PDF Sections 1 and 3.1 with Theorems 3-5 read; proofs not independently certified here."
   - title: "Boolean functions whose Fourier transform is concentrated on the first two levels"
     authors:
       - "Ehud Friedgut"
@@ -147,25 +154,6 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "arXiv:1311.3179v1 (2013). Summarizes Jendrej-Oleszkiewicz-Wojtaszczyk quantitative FKN stability (Theorem 1, pp. 2-3 and bibliography p. 10 inspected directly from PDF)."
-  - title: "The \"Most informative boolean function\" conjecture holds for high noise"
-    authors:
-      - "Alex Samorodnitsky"
-    id: "arXiv:1510.08656"
-    type: paper
-    location: "https://arxiv.org/abs/1510.08656"
-    relationship: background
-    author_endorsement: n/a
-    note: "arXiv:1510.08656v1 (29 October 2015). Background, not formalized in Lean. Earlier high-noise result for the logarithmic-loss problem (Lemma 1.3 and Section 2: a function of maximal mutual information is close to a dictator); does not mention quadratic loss. PDF Sections 1-3 read; proof not independently certified here."
-  - title: "Progress on the Courtade-Kumar Conjecture: Optimal High-Noise Entropy Bounds and Generalized Coordinate-wise Mutual Information"
-    authors:
-      - "Adel Javanmard"
-      - "David P. Woodruff"
-    id: "arXiv:2601.09679"
-    type: paper
-    location: "https://arxiv.org/abs/2601.09679"
-    relationship: background
-    author_endorsement: n/a
-    note: "arXiv:2601.09679v1 (14 January 2026). Background, not formalized in Lean. Earlier high-noise result for the logarithmic-loss problem (Theorems 3 and 4: optimal first-order entropy bound, and closeness to a dictator for functions of maximal mutual information); does not mention quadratic loss. PDF Sections 1 and 3.1 with Theorems 3-5 read; proofs not independently certified here."
 
 status:
   scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the WeinbergerShayevitzQuadraticLoss library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 10 Palomar Comparator specification sorry placeholders). Proves all 10 of 10 compared claims unconditionally in pure-kernel Lean 4 with zero external hypotheses."
@@ -178,7 +166,7 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4 kernel checking (archived lake build and Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
@@ -191,10 +179,9 @@ fidelity:
   divergences: "None. All 10 of 10 compared theorems (C01-C10) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and exact statement fidelity."
 
 review:
-  status: agent-reviewed
-  reviewers:
-    - "AI systems (automated statement-fidelity assessment)"
-  notes: "Checked via WeinbergerShayevitzQuadraticLoss/Verify.lean (147 explicit axiom queries over 147 distinct declaration names in the implementation modules Defs, RecursionBounds, DirectToRec, Stability, and Main, excluding Sanity.lean: 21 specification definitions audited locally, 10 compared theorems selected by comparator.json, and 116 supporting declarations; standard axioms only) and WeinbergerShayevitzQuadraticLoss/Sanity.lean (52 public theorems plus helper definitions id1 and constTrue1: 21 affirmative and 21 negative definition tests, 8 full hypothesis-satisfiability witnesses for C01-C07 and C09, 1 outer-premise witness for C08 witnessing eps > 0 without testing the inner correlation or gain premises, and 1 binder-inhabitation check for C10 constructing an input sequence without applying the headline theorem). Automated statement-fidelity assessment documented in WeinbergerShayevitzQuadraticLoss/fidelity.json mapped and compared all 10 formal theorem statements against the informal mathematical statements and all 21 definitions on the domain-model surface, returning PASS with 0 blocking reds (10/10 claims exact, 21/21 domain-model checks exact, 25/25 footgun signoffs justified, 0 external hypotheses)."
+  status: unchecked
+  reviewers: []
+  notes: "Checked via WeinbergerShayevitzQuadraticLoss/Verify.lean (147 explicit axiom queries over 147 distinct declaration names in the implementation modules Defs, RecursionBounds, DirectToRec, Stability, and Main, excluding Sanity.lean: 21 specification definitions audited locally, 10 compared theorems selected by comparator.json, and 116 supporting declarations; standard axioms only) and WeinbergerShayevitzQuadraticLoss/Sanity.lean (52 public theorems plus helper definitions id1 and constTrue1: 21 affirmative and 21 negative definition tests, 8 full hypothesis-satisfiability witnesses for C01-C07 and C09, 1 outer-premise witness for C08 witnessing eps > 0 without testing the inner correlation or gain premises, and 1 binder-inhabitation check for C10 constructing an input sequence without applying the headline theorem)."
 
 alignment:
   namespace: "WeinbergerShayevitzQuadraticLoss"
@@ -223,7 +210,7 @@ alignment:
       lean: "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound"
       module: "Challenge"
       status: proved
-      note: "Dimension-free high-noise denominator-control bound g_r(f) <= (W + r^2 D)/(v - 2t) + 2 r^2 v / t^2."
+      note: "For 0 < r <= 1, t > 0 and 2t < v, the dimension-free high-noise bound is g_r(f) <= (W + r^2 D)/(v - 2t) + 2 r^2 v / t^2."
     - source: "C06 (Challenge.lean)"
       lean: "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound"
       module: "Challenge"
@@ -243,7 +230,7 @@ alignment:
       lean: "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound"
       module: "Challenge"
       status: proved
-      note: "Explicit quantitative two-noise additive regret lower bound 10^(-20) r^2 / 4 across all n >= 3, all Boolean f, 0 < r <= 10^(-40), and s^2 >= 9/10."
+      note: "Explicit quantitative two-noise additive regret lower bound 10^(-20) r^2 / 4 across all n >= 3, all Boolean f, 0 < r <= 10^(-40), 0 < s <= 1, and s^2 >= 9/10."
     - source: "C10 (Challenge.lean)"
       lean: "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum"
       module: "Challenge"

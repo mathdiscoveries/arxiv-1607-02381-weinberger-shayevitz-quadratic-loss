@@ -21,10 +21,11 @@ import Mathlib.Tactic.Ring
 Proves:
 - `smse_bayes_optimal_and_var_form` (C01): exact equivalence of `M_α(f) = ∑ E[(Y_i - Q_i)²]`
   with `∑ E[Q_i (1 - Q_i)]` and Bayes optimality over all sequential predictors `q`;
-- Exact soft-table bridge `n - 4 * smse ((1 - r)/2) f = r² * recGain r (boolToSign f)`;
+- For `|r| ≤ 1`, the exact soft-table bridge `n - 4 * smse ((1 - r)/2) f = r² * recGain r (boolToSign f)`;
 - Exact formulas `smse_dictator` (C02) and `smse_maj3` (C03);
-- Coordinate-conditioning upper bound `recGain s (boolToSign f) ≤ 1 + (recGain s f_+ + recGain s f_-)/2`
-  for any coordinate `j : Fin n`.
+- For `0 < s ≤ 1`, a table `φ` on `n + 1` bits with `|φ x| ≤ 1` for every `x` and any
+  `j : Fin (n + 1)`, let `φ_+` and `φ_-` be the restrictions at `x j = true` and
+  `x j = false`, respectively. Then `recGain s φ ≤ 1 + (recGain s φ_+ + recGain s φ_-)/2`.
 -/
 
 @[expose] public section
@@ -37,7 +38,9 @@ open scoped BigOperators
 def bscBit (α : ℝ) (x y : Bool) : ℝ :=
   if x = y then 1 - α else α
 
-/-- Soft joint probability `P(X = x, Y = y, F = b)` for a soft table `φ : (Fin n → Bool) → ℝ`. -/
+/-- For this and the following soft probabilities, assume `0 ≤ α ≤ 1` and `|φ x| ≤ 1` for all `x`.
+The joint probability `P(X = x, Y = y, F = b)` uses advice with conditional probability
+`P(F = b | X = x) = (1 + bitSign b * φ x) / 2`, independent of the channel given `X`. -/
 noncomputable def softJointProb (α : ℝ) {n : ℕ} (φ : (Fin n → Bool) → ℝ)
     (x y : Fin n → Bool) (b : Bool) : ℝ :=
   jointProb α x y * ((1 + bitSign b * φ x) / 2)
@@ -430,7 +433,7 @@ theorem sub_four_smse_eq_softGain {n : ℕ} (α : ℝ) (hα0 : 0 ≤ α) (hα1 :
   · field_simp [ne_of_gt hppos]
     ring
 
-/-! ### Exact recursion identity `softGain ((1 - r)/2) φ = r² * recGain r φ` -/
+/-! ### Exact recursion identity `softGain ((1 - r)/2) φ = r² * recGain r φ` for `|r| ≤ 1` and `IsBoundedTable φ` -/
 
 theorem softPrefixProb_zero {n : ℕ} (r : ℝ) (φ : (Fin (n + 1) → Bool) → ℝ)
     (pre : Fin (0 : Fin (n + 1)).val → Bool) (b : Bool) :

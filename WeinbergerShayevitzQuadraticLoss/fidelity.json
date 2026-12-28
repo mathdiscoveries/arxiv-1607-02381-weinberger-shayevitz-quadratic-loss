@@ -1,570 +1,505 @@
 {
   "schema_version": 2,
-  "target": "WeinbergerShayevitzQuadraticLoss",
-  "spec_module": "Challenge",
-  "sources_sha256": "c3213021d48c49f496419a34f60dc09edbd4f7e07bb232627d6e495d102cc40a",
-  "verdict": "PASS",
-  "blocking_reds": 0,
-  "discipline": "info-coding",
+  "discipline": "stat-ml",
+  "sources_sha256": "1f079af52f60228e90b4baf4ea61148b6de3d57596cbe021e114e26d2f8db6b9",
   "scope": {
     "axiom_reports": 147,
     "specification_definitions": 21,
     "compared_theorems": 10,
-    "supporting": 116,
-    "note": "Local receipt.json records 147 explicit #check/#print axioms queries over 147 distinct declaration names in the WeinbergerShayevitzQuadraticLoss implementation modules (Defs, RecursionBounds, DirectToRec, Stability, and Main; excluding Sanity.lean): 21 specification definitions checked by the local specification audit, 10 theorems selected by comparator.json (which selects 10 theorems and 0 definitions), and 116 supporting declarations. Verify.lean was outside the blind packet."
+    "supporting": 137,
+    "note": "WeinbergerShayevitzQuadraticLoss/Verify.lean runs #print axioms on 147 declarations: the 10 compared theorems and 137 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
   },
-  "open_problems": [],
-  "external_hypotheses": [],
   "claims": [
     {
+      "id": "C01",
       "claim_id": "C01",
-      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form",
+      "is_main": false,
       "informal_statement": "For every dimension `n : ℕ`, crossover probability `α ∈ [0, 1]`, and Boolean function `f : (Fin n → Bool) → Bool`:\n  1. `smse α f = ∑_{i=0}^{n-1} ∑_{pre, b} P(Y_{<i} = pre, f(X) = b) · Q_i(pre, b) · (1 - Q_i(pre, b))` (matching Weinberger–Shayevitz eq. (4)); and\n  2. for every sequential predictor `q : (i : Fin n) → (Fin i.val → Bool) → Bool → ℝ`, `smse α f ≤ seqPredError α f q`.",
+      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form",
       "lean_statement_sha256": "fc826a50f1ec5abf94ef36ed80288bd2cf7b22a67a1b80f7ce792adc33f1e3de",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.smse_bayes_optimal_and_var_form_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.smse_bayes_optimal_and_var_form_nonvacuous",
+      "justification": "Both conjuncts hold throughout [0,1]. The prefix and advice sums weight Q(1−Q) by the observation mass. In seqPredError_decomp the excess for any real predictor on precisely these observations is a sum of weighted squares, including zero contributions from impossible observations."
     },
     {
+      "id": "C02",
       "claim_id": "C02",
-      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.smse_dictator",
+      "is_main": false,
       "informal_statement": "For every `n : ℕ`, coordinate `j : Fin n`, sign `σ : Bool`, and crossover probability `α ∈ [0, 1]`, the signed dictator `signedDictator σ j` achieves exact sequential mean-squared error `smse α (signedDictator σ j) = (n - (1 - 2α)²) / 4`.",
+      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.smse_dictator",
       "lean_statement_sha256": "67a6aaffe18a3da8404921dbba9e0aba214e6bdd3b86294db554b6ff6af07ba2",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.smse_dictator_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.smse_dictator_nonvacuous",
+      "justification": "Both signs and every j in Fin n are quantified. recGain_signedDictator gives one, and sub_four_smse_eq_sq_mul_recGain gives the stated total cost even at α = 1/2 because the proof does not divide by the squared correlation."
     },
     {
+      "id": "C03",
       "claim_id": "C03",
-      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.smse_maj3",
+      "is_main": false,
       "informal_statement": "For every `n ≥ 3` and crossover probability `α ∈ [0, 1]`, with `u = (1 - 2α)²`, the three-bit majority `maj3 hn` achieves exact sequential mean-squared error `smse α (maj3 hn) = (n - u · (1/4 + 1/(4 - u) + (2 + u + u²)/8)) / 4`.",
+      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.smse_maj3",
       "lean_statement_sha256": "b80a9023d34390814c2d86ada105f5959a8c099ec43e705bf0deb02728475aff",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.smse_maj3_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.smse_maj3_nonvacuous",
+      "justification": "maj3 tests the first three bits for at least two true values. recGain_maj3 removes the unused tail and gives the three terms in the bracket, with r⁴ = u². The cost identity retains the factor u and covers both endpoints of [0,1] for every n ≥ 3."
     },
     {
+      "id": "C04",
       "claim_id": "C04",
-      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var",
+      "is_main": false,
       "informal_statement": "For every `n : ℕ`, Boolean function `f : (Fin n → Bool) → Bool` (with no balance restriction), and channel correlation `r ∈ (0, 1]`, the normalized prediction gain satisfies `normGain r f ≤ 2 √(boolVar f)`.",
+      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var",
       "lean_statement_sha256": "15b078bf31515de276f627b35410610816a798c49bf1b2eede22f056066f528d",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.gain_le_two_sqrt_var_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.gain_le_two_sqrt_var_nonvacuous",
+      "justification": "normGain_eq_recGain and recGain_le_two_sqrt_var apply to the signed table of every Boolean function for 0 < r ≤ 1. Its signed mean gives precisely the variance under the square root, including zero for constants."
     },
     {
+      "id": "C05",
       "claim_id": "C05",
-      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
+      "is_main": false,
       "informal_statement": "For every `n : ℕ`, Boolean function `f : (Fin n → Bool) → Bool`, correlation `r ∈ (0, 1]`, and threshold `t > 0` with `2t < boolVar f`,\n  `normGain r f ≤ (W + r² D) / (v - 2t) + 2 r² v / t²`,\n  where `v = boolVar f`, `W = deg1Weight (boolToSign f)`, and `D = highDegWeight f = v - W`.",
+      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
       "lean_statement_sha256": "0f1833ad8e7c15e98a5121e906857017ed2e14601b3ad56337f73ac19f28caa8",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.gain_high_noise_bound_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.gain_high_noise_bound_nonvacuous",
+      "justification": "With the reference mean set to the signed cube average, recGain_le_denom_control has zero initial squared displacement. The energy bounds W + r²D and v yield the two displayed fractions with exactly t > 0 and 2t < v for every allowed r."
     },
     {
+      "id": "C06",
       "claim_id": "C06",
-      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
+      "is_main": false,
       "informal_statement": "For every `n : ℕ` and Boolean function `f : (Fin n → Bool) → Bool` with positive degree-1 Fourier weight `W = deg1Weight (boolToSign f) > 0`, there exist a sign `σ : Bool` and coordinate `j : Fin n` such that\n  `disagreementProb f (signedDictator σ j) ≤ (D + 51 √D / (2 W)) / 2`,\n  where `D = highDegWeight f`.",
+      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
       "lean_statement_sha256": "f615267ac1911115abab363fddb562740d20c857a77746dfb803728357393026",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.dictator_disagreement_bound_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.dictator_disagreement_bound_nonvacuous",
+      "justification": "The sole weight premise is W > 0. A coordinate maximizing the squared first coefficient exists, and choosing its sign gives error (1−|aⱼ|)/2. The moment estimate cubeAvg_B_sq_le_51_sqrt_D yields the displayed bound with D = v−W, including D = 0."
     },
     {
+      "id": "C07",
       "claim_id": "C07",
-      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound",
+      "is_main": false,
       "informal_statement": "For every `n : ℕ`, Boolean function `f : (Fin n → Bool) → Bool`, sign `σ : Bool`, coordinate `j : Fin n`, and channel correlation `s ∈ (0, 1]`,\n  `normGain s f ≤ 1 + 4 √(disagreementProb f (signedDictator σ j))`.",
+      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound",
       "lean_statement_sha256": "ca5a0d00f64977d71c9be75b2d314c404b335314f3387b623251437ab7178f94",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.near_dictator_gain_bound_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.near_dictator_gain_bound_nonvacuous",
+      "justification": "recGain_le_one_add_restrict applies to any coordinate in its original position. The signed coefficient identity bounds the average variance of the two restrictions by four times the disagreement. This gives the stated factor 4 for every sign and 0 < s ≤ 1 without an extra closeness premise."
     },
     {
+      "id": "C08",
       "claim_id": "C08",
-      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.high_noise_stability",
+      "is_main": true,
       "informal_statement": "For every `ε > 0`, there exists `δ ∈ (0, 1]` such that for every dimension `n : ℕ`, every Boolean function `f : (Fin n → Bool) → Bool` (including unbalanced functions), and every correlation `r ∈ (0, δ]`, if `1 - δ ≤ normGain r f`, then there exist `σ : Bool` and `j : Fin n` with `disagreementProb f (signedDictator σ j) < ε`.",
+      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.high_noise_stability",
       "lean_statement_sha256": "25e9fbcb9bc3e0ef72b621c1744469949a49de4aaef29a3b4bdb757706938282",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.high_noise_stability_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.high_noise_stability_nonvacuous",
+      "justification": "The existential δ precedes n, f and r. Taking e = min(ε,1), Lean chooses δ = (e/820)⁴/64. Both r = δ and gain = 1−δ are included. The resulting signed coordinate has strictly smaller disagreement than ε for arbitrary Boolean f."
     },
     {
+      "id": "C09",
       "claim_id": "C09",
-      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
+      "is_main": true,
       "informal_statement": "For every `n ≥ 3`, every Boolean function `f : (Fin n → Bool) → Bool`, every `0 < r ≤ 10⁻⁴⁰`, and every `s ∈ (0, 1]` with `s² ≥ 9/10` (covering both `s = 19/20` and `s = √(9/10)`), the larger of the two additive total-cost SMSE regrets `smseRegret ((1 - r)/2) f` and `smseRegret ((1 - s)/2) f` is at least `10⁻²⁰ r² / 4`.",
+      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
       "lean_statement_sha256": "1964eccedc154a48e013610b7d8c08a5de01c701ba9c91db483ab4980bb2fe37",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.two_noise_regret_lower_bound_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "WeinbergerShayevitzQuadraticLoss.Sanity.two_noise_regret_lower_bound_nonvacuous",
+      "justification": "The maximum uses the same f and separate unrestricted minima at the two crossovers. The bound is 10⁻²⁰ r²/4 for every n ≥ 3 with the stated closed upper cutoff for r. The inclusive s² threshold admits √(9/10) and 19/20, and s = 1 is allowed."
     },
     {
+      "id": "C10",
       "claim_id": "C10",
-      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum",
+      "is_main": true,
       "informal_statement": "For every sequence of Boolean functions `f : (n : ℕ) → (Fin n → Bool) → Bool` (with no balance restriction), it is NOT the case that for all interior crossover probabilities `α ∈ (0, 1/2)`, the additive total-cost SMSE regret `smseRegret α (f n) = smse α (f n) - minSmse α n` tends to `0` as `n → ∞`.",
+      "lean_theorem": "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum",
       "lean_statement_sha256": "9d63aef7f8f756b10fabcce1565aaaae3819ff2aa93de5ff315284fdc41dfdfb",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "nonvacuous_witness": null
+      "witness_coverage": "inapplicable",
+      "justification": "The sequence is quantified outside the negated universal convergence statement. Filter.atTop and nhds 0 express convergence of additive total regret at each fixed interior α. Applying the two-noise bound at r = 10⁻⁴⁰ and s = 19/20 contradicts eventual strict upper bounds at both crossovers."
     }
   ],
   "domain_model_checks": [
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.bitVal",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §I, TeX 175 and 210–221, eq. (4)",
+      "discipline": "stat-ml",
+      "canonical_reference": "Nir Weinberger and Ofer Shayevitz, On the Optimal Boolean Function for Prediction under Quadratic Loss, arXiv:1607.02381v1 (2016), §§I–II, equations (3)–(4). See “Prediction and regret” in this work and the definition of bitVal in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 47. False and true score as 0 and 1 in the quadratic residual."
+      "notes": "Maps true to the real number 1 and false to the real number 0."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.bitSign",
-      "discipline": "info-coding",
-      "canonical_reference": "Uniform Walsh expansion on the cube of §I, the informal claim ledger C04–C07",
+      "discipline": "stat-ml",
+      "canonical_reference": "Ryan O’Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), chapter 1 (signed representation with the sign convention specified here). See “Supporting results” in this work and the definition of bitSign in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 51. True maps to +1 and false to −1. This sign convention is consistent on inputs and outputs."
+      "notes": "Encodes true as +1 and false as −1 in ℝ."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.bscWeight",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §I, TeX 144–153",
+      "discipline": "stat-ml",
+      "canonical_reference": "Nir Weinberger and Ofer Shayevitz, On the Optimal Boolean Function for Prediction under Quadratic Loss, arXiv:1607.02381v1 (2016), §§I–II, equations (3)–(4). See “Prediction and regret” in this work and the definition of bscWeight in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 56. Each coordinate contributes 1−α on a match and α on a flip. Summing over y gives one by the product rule."
+      "notes": "For any real α, multiplies one factor per coordinate of x and y. A match contributes 1−α and a mismatch contributes α. The empty product is 1."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.jointProb",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §I, TeX 144–153",
+      "discipline": "stat-ml",
+      "canonical_reference": "Nir Weinberger and Ofer Shayevitz, On the Optimal Boolean Function for Prediction under Quadratic Loss, arXiv:1607.02381v1 (2016), §§I–II, equations (3)–(4). See “Prediction and regret” in this work and the definition of jointProb in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 61. Exactly one factor 2⁻ⁿ multiplies the channel probability. Both marginals are uniform."
+      "notes": "Multiplies bscWeight α x y by the uniform input weight 1/2ⁿ. The parameter α is an unrestricted real."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.prefixAdviceProb",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §I, TeX 175 and 210–221, eq. (4)",
+      "discipline": "stat-ml",
+      "canonical_reference": "Nir Weinberger and Ofer Shayevitz, On the Optimal Boolean Function for Prediction under Quadratic Loss, arXiv:1607.02381v1 (2016), §§I–II, equations (3)–(4) (conditioning event). See “Prediction and regret” in this work and the definition of prefixAdviceProb in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 66. The event fixes f(x)=b and yⱼ=preⱼ for j<i. Every completion is summed, including both values at i."
+      "notes": "Sums jointProb α x y over all pairs with f x = b and y agreeing with pre at every index below i. The prefix at i = 0 is empty."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.prefixAdviceNextOneProb",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §I, TeX 175 and 210–221, eq. (4)",
+      "discipline": "stat-ml",
+      "canonical_reference": "Nir Weinberger and Ofer Shayevitz, On the Optimal Boolean Function for Prediction under Quadratic Loss, arXiv:1607.02381v1 (2016), §§I–II, equations (3)–(4) (joint event in the conditional probability). See “Prediction and regret” in this work and the definition of prefixAdviceNextOneProb in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 74. The numerator adds exactly yᵢ=true to the same event. It leaves the suffix free."
+      "notes": "Sums jointProb α x y when f x = b, the output before i equals pre and the bit y i is true. Later bits are unrestricted."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.bayesPredictor",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §I, TeX 175 and 210–221, eq. (4)",
+      "discipline": "stat-ml",
+      "canonical_reference": "Nir Weinberger and Ofer Shayevitz, On the Optimal Boolean Function for Prediction under Quadratic Loss, arXiv:1607.02381v1 (2016), §§I–II, equations (3)–(4) (conditional predictor, with the null-event convention specified here). See “Prediction and regret” in this work and the definition of bayesPredictor in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 83. The ratio is the conditional mean on positive cells. A zero cell gets 0 and contributes no mass."
+      "notes": "Divides prefixAdviceNextOneProb by prefixAdviceProb at the same α, f, i, prefix and bit. Real division returns zero whenever the denominator is zero."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.seqPredError",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §I, TeX 175 and 210–221, eq. (4)",
+      "discipline": "stat-ml",
+      "canonical_reference": "Nir Weinberger and Ofer Shayevitz, On the Optimal Boolean Function for Prediction under Quadratic Loss, arXiv:1607.02381v1 (2016), §§I–II, equations (3)–(4) (sequential quadratic loss). See “Supporting results” in this work and the definition of seqPredError in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 89. At i the forecast sees i, the first i outputs and one advice bit. The sum weights each squared 0/1 residual by the full joint law. Real forecasts include [0,1]."
+      "notes": "Sums jointProb α x y times the squared difference between bitVal (y i) and the real output of q over i, x and y. The arguments of q are i, the first i output bits and f x."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.smse",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §I, TeX 175 and 210–221, eq. (4)",
+      "discipline": "stat-ml",
+      "canonical_reference": "Nir Weinberger and Ofer Shayevitz, On the Optimal Boolean Function for Prediction under Quadratic Loss, arXiv:1607.02381v1 (2016), §§I–II, equations (3)–(4). See “Prediction and regret” in this work and the definition of smse in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 97. Substitution of the conditional mean gives the total error of eq. (4). The empty sum is zero."
+      "notes": "Evaluates seqPredError α f with bayesPredictor α f as the predictor. The value is a total over the coordinates."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.minSmse",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §II, eqs. (5)–(6) and TeX 315–316, §V 972–975",
+      "discipline": "stat-ml",
+      "canonical_reference": "Nir Weinberger and Ofer Shayevitz, On the Optimal Boolean Function for Prediction under Quadratic Loss, arXiv:1607.02381v1 (2016), §§I–II, equations (3)–(4) (Boolean optimization problem). See “Prediction and regret” in this work and the definition of minSmse in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 102. Finite image over all truth tables at fixed n and α. Constant false certifies nonemptiness even at n=0. Removing repeated costs preserves the minimum."
+      "notes": "Takes the finite minimum of smse α g over all Boolean maps g on the n-bit cube. The constant false map witnesses that the image is nonempty, including at n = 0."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.smseRegret",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §II, eqs. (5)–(6) and TeX 315–316, §V 972–975",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work. See “Prediction and regret” in this work and the definition of smseRegret in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 107. Real subtraction of that minimum from the chosen total cost gives a nonnegative gap with no n divisor."
+      "notes": "Subtracts minSmse α n from smse α f in ℝ at the same α and dimension, with no scaling by n."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.boolToSign",
-      "discipline": "info-coding",
-      "canonical_reference": "Uniform Walsh expansion on the cube of §I, the informal claim ledger C04–C07",
+      "discipline": "stat-ml",
+      "canonical_reference": "Ryan O’Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), chapter 1 (signed representation). See “Supporting results” in this work and the definition of boolToSign in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 111. F(x)=2f(x)−1 pointwise in 0/1 notation, hence F²=1."
+      "notes": "Returns the real-valued map sending each input x to bitSign (f x) for an arbitrary Boolean function f."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.signedDictator",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §I 163–164, §II 375–378 and C02",
+      "discipline": "stat-ml",
+      "canonical_reference": "Ryan O’Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), chapter 1 (dictators and their negations). See “Prediction and regret” in this work and the definition of signedDictator in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 115. True selects xⱼ and false selects its complement. Fin n supplies the valid coordinate."
+      "notes": "Returns x j for σ = true and its Boolean complement for σ = false, with j in Fin n."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.maj3",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §II 248–254 and C03",
+      "discipline": "stat-ml",
+      "canonical_reference": "Ryan O’Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), chapter 1 (majority function). See “Supporting results” in this work and the definition of maj3 in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 119. The three pairs 01, 02, 12 implement at least two of the first three. The explicit n≥3 guard makes all indices valid. Later bits are ignored."
+      "notes": "Given 3 ≤ n, takes the disjunction of the three pairwise conjunctions of bits 0, 1 and 2. It returns true exactly when at least two of those bits are true."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.cubeAvg",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §I, TeX 144–153",
+      "discipline": "stat-ml",
+      "canonical_reference": "Ryan O’Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), chapter 1 (uniform expectation). See “Supporting results” in this work and the definition of cubeAvg in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 129. Uniform expectation of an arbitrary real function, including the unique empty input at n=0."
+      "notes": "Multiplies the sum of the real values φ x over the full n-bit cube by 1/2ⁿ. At n = 0 the sum has one term."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.deg1Coeff",
-      "discipline": "info-coding",
-      "canonical_reference": "Uniform Walsh expansion on the cube of §I, the informal claim ledger C04–C07",
+      "discipline": "stat-ml",
+      "canonical_reference": "Ryan O’Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), chapter 1 (singleton Fourier coefficient). See “Supporting results” in this work and the definition of deg1Coeff in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 133. Average of φ times the signed coordinate. The coordinate has mean zero and norm one."
+      "notes": "Takes the uniform cube average of φ x times bitSign (x i) for a real table φ and a coordinate i."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.deg1Weight",
-      "discipline": "info-coding",
-      "canonical_reference": "Uniform Walsh expansion on the cube of §I, the informal claim ledger C04–C07",
+      "discipline": "stat-ml",
+      "canonical_reference": "Ryan O’Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), chapter 1 (Fourier weight at level one). See “Supporting results” in this work and the definition of deg1Weight in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 137. Sum of squares of singleton coefficients. No dimension factor or constant term enters."
+      "notes": "Sums the squares of deg1Coeff φ i over i in Fin n. An empty index set gives zero."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.boolVar",
-      "discipline": "info-coding",
-      "canonical_reference": "Uniform Walsh expansion on the cube of §I, the informal claim ledger C04–C07",
+      "discipline": "stat-ml",
+      "canonical_reference": "Ryan O’Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), chapter 1 (variance of a signed Boolean function). See “Supporting results” in this work and the definition of boolVar in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 141. 1−(E F)² is signed variance, four times the variance of the 0/1 bit."
+      "notes": "Computes one minus the square of the uniform average of boolToSign f. The formula allows biased and constant f."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.highDegWeight",
-      "discipline": "info-coding",
-      "canonical_reference": "Uniform Walsh expansion on the cube of §I, the informal claim ledger C04–C07",
+      "discipline": "stat-ml",
+      "canonical_reference": "Ryan O’Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), chapter 1 (Fourier weights and Parseval’s identity). See “Supporting results” in this work and the definition of highDegWeight in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 145. Subtracting W from v removes linear energy after the mean has already been removed. Orthogonality gives the remaining squared norm."
+      "notes": "Takes the real difference between boolVar f and deg1Weight (boolToSign f)."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.disagreementProb",
-      "discipline": "info-coding",
-      "canonical_reference": "Uniform Hamming distance between truth tables, the informal claim ledger C06–C08",
+      "discipline": "stat-ml",
+      "canonical_reference": "Ryan O’Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), chapter 1 (distance between Boolean functions). See “Prediction and regret” in this work and the definition of disagreementProb in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 149. The average of the mismatch indicator uses uniform input x. There is no channel weighting."
+      "notes": "Averages the indicator of f x ≠ g x over the uniform cube, evaluating both functions on the same x."
     },
     {
       "decl": "WeinbergerShayevitzQuadraticLoss.normGain",
-      "discipline": "info-coding",
-      "canonical_reference": "Weinberger–Shayevitz, arXiv:1607.02381v1, §II 356–378 and the informal claim ledger C04–C08",
+      "discipline": "stat-ml",
+      "canonical_reference": "Defined by this work. See “Prediction and regret” in this work and the definition of normGain in Core Definitions for Sequential Quadratic Prediction.",
       "restrictions": [],
-      "stated_in": [],
-      "restriction_excerpts": [],
+      "stated_in": [
+        "definition"
+      ],
       "fidelity": "exact",
-      "notes": "Challenge.lean line 154. Real (n−4M)/r² at α=(1−r)/2 gives one for a dictator and zero for constant advice at r>0. The r=0 totalization has no limiting meaning."
+      "notes": "For any real r, subtracts four times smse ((1−r)/2) f from n cast to ℝ and divides by r². The value at r = 0 is zero by real division in Lean."
     }
   ],
   "footgun_signoffs": [
     {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.bscWeight",
-      "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 57,
-      "details": [],
-      "justification": "α : ℝ is also the other branch of the conditional. The match factor 1−α uses real one and real α."
-    },
-    {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.jointProb",
-      "kind": "division_operator",
-      "file": "Challenge.lean",
-      "line": 62,
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Real"
-      ],
-      "justification": "The input normalizer is real 2ⁿ>0, also at n=0. It does not depend on channel support."
-    },
-    {
       "declaration": "WeinbergerShayevitzQuadraticLoss.bayesPredictor",
       "kind": "division_operator",
-      "file": "Challenge.lean",
-      "line": 85,
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Real"
-      ],
-      "justification": "On the probability domain the next-one event is a subset with mass between 0 and P. If P=0 then every contributing joint atom has weight zero. Lean assigns 0/0=0, irrelevant in both sums, even for constant advice and deterministic channels."
-    },
-    {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.seqPredError",
-      "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 93,
-      "details": [],
-      "justification": "bitVal (y i) and the applied predictor q both return ℝ. Their difference can be negative, e.g. 0−1, before squaring."
-    },
-    {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.smseRegret",
-      "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 108,
-      "details": [],
-      "justification": "smse α f and minSmse α n both return ℝ. The natural n indexes the minimum. Nonnegativity follows from minimality."
-    },
-    {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.cubeAvg",
-      "kind": "division_operator",
-      "file": "Challenge.lean",
-      "line": 130,
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Real"
-      ],
-      "justification": "The real power 2ⁿ is positive for every natural n, including 2⁰=1."
+      "justification": "For 0 ≤ α ≤ 1, the next-one mass lies between zero and the observation mass by prefixAdviceNextOneProb_nonneg and prefixAdviceNextOneProb_le. On a null observation both vanish, so Lean gives the specified 0/0 = 0. seqPredError_decomp handles this case separately."
     },
     {
       "declaration": "WeinbergerShayevitzQuadraticLoss.boolVar",
       "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 142,
-      "details": [],
-      "justification": "cubeAvg returns ℝ, so its square and the leading 1 in 1−(E F)² are real. The exponent does not change the base type."
+      "justification": "The signed mean is real, so subtracting its square from one uses real subtraction. boolVar_eq_tableVar identifies this expression with the variance."
     },
     {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.highDegWeight",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.bscWeight",
       "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 146,
-      "details": [],
-      "justification": "boolVar f and deg1Weight (boolToSign f) both return ℝ. The residual v−W is an ordinary real difference."
+      "justification": "The match factor 1−α has type ℝ because α is real. On the probability interval, α ≤ 1 ensures it is nonnegative."
     },
     {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.normGain",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.cubeAvg",
       "kind": "division_operator",
-      "file": "Challenge.lean",
-      "line": 155,
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Real"
-      ],
-      "justification": "The crossover uses real divisor 2. Every use in C04, C05, C07 and C08 requires positive correlation, hence a positive squared divisor. The formal value at zero is unused."
+      "justification": "The divisor is the real power 2ⁿ, strictly positive for every natural n and equal to one when n is zero."
     },
     {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.normGain",
-      "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 155,
-      "details": [],
-      "justification": "r : ℝ makes 1−r real. The explicit cast (n : ℝ) precedes subtraction of 4 times the real smse."
-    },
-    {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form",
-      "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 165,
-      "details": [],
-      "justification": "bayesPredictor returns ℝ. The factor 1−Q subtracts the real probability from real one, including on null cells."
-    },
-    {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_dictator",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
       "kind": "division_operator",
-      "file": "Challenge.lean",
-      "line": 173,
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Real"
-      ],
-      "justification": "The sole divisor is the positive real constant 4. The dimension is cast before the subtraction."
+      "justification": "The strict premise on the first-level weight W gives 2W > 0, and the outer divisor is the real constant 2."
     },
     {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_dictator",
-      "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 173,
-      "details": [],
-      "justification": "α : ℝ makes 1−2α real, possibly negative for α>1/2. Its real square is subtracted from (n : ℝ) after the cast."
+      "declaration": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
+      "kind": "junk_value_api",
+      "justification": "highDegWeight_nonneg proves D ≥ 0 using deg1Weight_le_tableVar and boolVar_eq_tableVar. The square root has its ordinary value, including zero for D = 0."
     },
     {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_maj3",
-      "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 179,
-      "details": [],
-      "justification": "α : ℝ gives real 1−2α and u : ℝ. On line 181, 4−u is real and (n : ℝ) precedes subtraction of the real product with u."
-    },
-    {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_maj3",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
       "kind": "division_operator",
-      "file": "Challenge.lean",
-      "line": 181,
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Real"
-      ],
-      "justification": "For α in [0,1], u=(1−2α)² is in [0,1]. Thus 4−u≥3 and the other divisors 4 and 8 are positive reals."
+      "justification": "The premise 2t < boolVar f makes the first denominator strictly positive. The premise t > 0 makes t² strictly positive."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
+      "kind": "nat_truncating_sub",
+      "justification": "Both boolVar f and t are real. The denominator v−2t is their real arithmetic difference with the factor 2 included."
     },
     {
       "declaration": "WeinbergerShayevitzQuadraticLoss.gain_le_two_sqrt_var",
       "kind": "junk_value_api",
-      "file": "Challenge.lean",
-      "line": 188,
-      "details": [
-        "Real.sqrt"
-      ],
-      "justification": "The average of signs is in [−1,1], so 1−(E F)²≥0. Constants legitimately give zero."
+      "justification": "boolVar_eq_tableVar and tableVar_nonneg give nonnegative variance for every f. Constants give a zero radicand."
     },
     {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
-      "kind": "division_operator",
-      "file": "Challenge.lean",
-      "line": 196,
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Real"
-      ],
-      "justification": "The hypotheses t>0 and 2t<v give t²>0 and v−2t>0. Both quotients are real."
-    },
-    {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.gain_high_noise_bound",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.highDegWeight",
       "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 196,
-      "details": [],
-      "justification": "boolVar f : ℝ and t : ℝ give real v−2t. The hypothesis 2t<v separately ensures strict positivity."
-    },
-    {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
-      "kind": "division_operator",
-      "file": "Challenge.lean",
-      "line": 207,
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Real"
-      ],
-      "justification": "C06 assumes W>0. Thus 2W and the outer 2 are both positive. Only the radical term is divided by 2W."
-    },
-    {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.dictator_disagreement_bound",
-      "kind": "junk_value_api",
-      "file": "Challenge.lean",
-      "line": 207,
-      "details": [
-        "Real.sqrt"
-      ],
-      "justification": "With μ=E F, Zᵢ=2Xᵢ−1 and aᵢ=E[FZᵢ], orthonormality gives D=E[(F−μ−∑aᵢZᵢ)²]≥0. The negative branch of Real.sqrt is unreachable."
-    },
-    {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound",
-      "kind": "junk_value_api",
-      "file": "Challenge.lean",
-      "line": 214,
-      "details": [
-        "Real.sqrt"
-      ],
-      "justification": "Uniform disagreement averages zeros and ones and lies in [0,1]. Exact agreement gives a genuine square root of zero."
+      "justification": "The variance and level-one weight are real. Their difference is nonnegative by highDegWeight_nonneg, independently of subtraction semantics."
     },
     {
       "declaration": "WeinbergerShayevitzQuadraticLoss.high_noise_stability",
       "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 224,
-      "details": [],
-      "justification": "δ : ℝ makes 1−δ a real threshold compared with the real normGain. The dimension n is a separate binder."
+      "justification": "The cutoff δ is real, so 1−δ is an ordinary real threshold and equality is admitted in the gain hypothesis."
     },
     {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
+      "declaration": "WeinbergerShayevitzQuadraticLoss.jointProb",
       "kind": "division_operator",
-      "file": "Challenge.lean",
-      "line": 235,
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Real"
-      ],
-      "justification": "All divisors 10⁴⁰, 10, 10²⁰, 4 and 2 are positive reals. The lower bound stays positive for r>0. Both crossovers belong to [0,1/2), including zero at s=1."
+      "justification": "The real denominator 2ⁿ is positive, including at n = 0. Its reciprocal is the mass of each uniform input."
     },
     {
-      "declaration": "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
-      "kind": "nat_truncating_sub",
-      "file": "Challenge.lean",
-      "line": 238,
-      "details": [],
-      "justification": "r and s are real correlations. Both 1−r and 1−s subtract from real one before halving to obtain real crossovers."
+      "declaration": "WeinbergerShayevitzQuadraticLoss.near_dictator_gain_bound",
+      "kind": "junk_value_api",
+      "justification": "The disagreement indicator takes values zero and one. cubeAvg_nonneg gives a nonnegative radicand for every f, σ and j."
     },
     {
       "declaration": "WeinbergerShayevitzQuadraticLoss.no_simultaneous_asymptotic_optimum",
       "kind": "division_operator",
-      "file": "Challenge.lean",
-      "line": 246,
-      "details": [
-        "HDiv.hDiv",
-        "HDiv.hDiv at Real"
-      ],
-      "justification": "The upper endpoint 1/2 is real with positive divisor 2. The strict inequalities describe a nonempty interval containing 1/4."
+      "justification": "The real variable α fixes 1/2 as a real quotient with positive divisor. Both endpoints of the interval are excluded."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.normGain",
+      "kind": "division_operator",
+      "justification": "The crossover uses division by the real constant 2. Lean returns zero for the outer quotient at r = 0. Every claimed gain bound requires strictly positive correlation, and normGain_eq_recGain cancels r² under that premise."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.normGain",
+      "kind": "nat_truncating_sub",
+      "justification": "The dimension is explicitly cast to ℝ before subtracting four times the cost. The term 1−r is real as well."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.seqPredError",
+      "kind": "nat_truncating_sub",
+      "justification": "Both bitVal and the predictor return reals. The square therefore includes the full residual even if the prediction exceeds the observed bit."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smseRegret",
+      "kind": "nat_truncating_sub",
+      "justification": "Both costs are real. minSmse_le proves the ordering of the costs, so the difference is nonnegative without any truncation."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_bayes_optimal_and_var_form",
+      "kind": "nat_truncating_sub",
+      "justification": "The factor 1−Q uses the real value of bayesPredictor. The next-one event lies inside the conditioning event and Q is zero on a null event."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_dictator",
+      "kind": "division_operator",
+      "justification": "The formula divides the real cost numerator by the nonzero constant 4. It remains valid when the correlation vanishes."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_dictator",
+      "kind": "nat_truncating_sub",
+      "justification": "The cast of n precedes the subtraction. The inner real difference 1−2α retains its sign until it is squared."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_maj3",
+      "kind": "division_operator",
+      "justification": "Since α is in [0,1], u = (1−2α)² is at most one and 4−u ≥ 3. The other divisors are the positive real constants 4 and 8."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.smse_maj3",
+      "kind": "nat_truncating_sub",
+      "justification": "The square defining u uses real 1−2α. The bracket uses real 4−u, and n is cast to ℝ before subtracting the correction."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
+      "kind": "division_operator",
+      "justification": "The reciprocal powers of ten, 9/10, the half-scaled crossovers and the final division by four all have positive real denominators. The bound is positive because r > 0."
+    },
+    {
+      "declaration": "WeinbergerShayevitzQuadraticLoss.two_noise_regret_lower_bound",
+      "kind": "nat_truncating_sub",
+      "justification": "The two differences 1−r and 1−s are real before division by two. Equality s = 1 gives the allowed zero crossover."
     }
-  ]
+  ],
+  "external_hypotheses": [],
+  "open_problems": []
 }

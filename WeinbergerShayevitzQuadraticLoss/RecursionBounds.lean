@@ -16,12 +16,13 @@ import Mathlib.Tactic.Ring
 /-!
 # Finite Recursion Bounds on Normalized Prediction Gain
 
-Purely algebraic, logarithm-free bounds on the finite recursion `recGain r φ` for
+Purely algebraic, logarithm-free bounds on the finite recursion `recGain r φ` for `|r| ≤ 1` and
 bounded soft tables `φ : (Fin n → Bool) → ℝ` (`|φ x| ≤ 1`):
-- Perspective convexity of `stepJ m d = d² / (1 - m²)` and convexity of `recGain`;
+- Perspective convexity of `stepJ m d = d² / (1 - m²)` on `|m ± d| ≤ 1` and convexity of `recGain`;
 - Exact-child comparison and the variance bound `recGain r φ ≤ 2 √(1 - (cubeAvg φ)²)`;
 - Quadratic functional `recT r φ` (parallelogram law, scaling, `W ≤ U`, `T ≤ W + r²(U - W) ≤ U`);
-- Denominator-control bound `recGain r φ ≤ recT r φ / (v - 2t) + 2((m - μ)² + r² recT r φ) / t²`.
+- For `|r| ≤ 1`, `|μ| ≤ 1`, `m = cubeAvg φ`, `v = 1 - μ²` and `0 < 2t < v`,
+  `recGain r φ ≤ recT r φ / (v - 2t) + 2((m - μ)² + r² recT r φ) / t²`.
 -/
 
 @[expose] public section
@@ -256,7 +257,7 @@ theorem recGain_const (r : ℝ) {n : ℕ} (c : ℝ) :
     rw [hP, hM, hB, cubeAvg_zero, ih]
     simp [stepJ]
 
-/-! ### Section 1: Perspective convexity and `recGain r φ ≤ 2 √(1 - m²)` -/
+/-! ### Section 1: Perspective convexity and the variance bound for bounded tables with `|r| ≤ 1` -/
 
 /-- Weighted quadratic perspective inequality: for `u₁, u₂ ≥ 0` with `u_i = 0 → d_i = 0`,
 `(d₁ + d₂)² / (u₁ + u₂) ≤ d₁² / u₁ + d₂² / u₂`. -/

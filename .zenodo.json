@@ -6,7 +6,7 @@
     }
   ],
   "title": "No Simultaneous Asymptotic Optimum for Sequential Quadratic Prediction",
-  "description": "Pure-kernel Lean 4 + Mathlib formalization resolving Weinberger and Shayevitz's no-simultaneous-asymptotic-optimum conjecture for sequential prediction under quadratic loss (arXiv:1607.02381v1, Section V, p. 16). Modeling uniform inputs X in {0, 1}^n passed through independent BSC(alpha) channels directly via the Bayes-optimal sequential predictor Q_i, all 10 of 10 compared theorems are proved unconditionally with zero external hypotheses: conditional-variance identity and Bayes optimality, exact SMSE formulas for signed dictators and three-bit majority (n >= 3), logarithm-free dimension-free bounds g_r <= 2 sqrt(v) and denominator control g_r <= (W + r^2 D)/(v - 2t) + 2 r^2 v/t^2, quantitative high-noise concentration onto a signed dictator, near-dictator cap g_s <= 1 + 4 sqrt(eps), dimension-uniform high-noise stability for arbitrary unbalanced Boolean functions, explicit two-noise regret lower bound 10^(-20) r^2 / 4 across all n >= 3, 0 < r <= 10^(-40), and 0 < s <= 1 with s^2 >= 9/10, and the non-existence of any sequence simultaneously minimizing additive SMSE across alpha in (0, 1/2). Lean 4: 10/10 compared theorems unconditional. Companion page and archive: https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss",
+  "description": "Pure-kernel Lean 4 + Mathlib formalization resolving Weinberger and Shayevitz's no-simultaneous-asymptotic-optimum conjecture for sequential prediction under quadratic loss (arXiv:1607.02381v1, Section V, p. 16). All 10 compared theorems are proved unconditionally with zero external hypotheses. For uniform inputs and independent BSC(α) noise, we prove the conditional-variance identity, sequential Bayes optimality and exact SMSE formulas for signed dictators and three-bit majority (n ≥ 3). For 0 < r ≤ 1, the logarithm-free dimension-free bounds are g_r ≤ 2√v and, if 0 < 2t < v, g_r ≤ (W+r²D)/(v−2t) + 2r²v/t². We prove quantitative high-noise concentration onto a signed dictator for degree-one Fourier weight W > 0 and dimension-uniform high-noise stability without assuming balance. Uniform disagreement probability ε with a signed dictator gives g_s ≤ 1 + 4√ε for 0 < s ≤ 1. Every Boolean function on n ≥ 3 bits incurs two-noise regret ≥ 10⁻²⁰r²/4 for 0 < r ≤ 10⁻⁴⁰, 0 < s ≤ 1 and s² ≥ 9/10. No sequence asymptotically minimizes additive SMSE for every α in (0, 1/2). Lean 4: 10/10 compared theorems unconditional. Companion page and archive: https://mathdiscoveries.org/results/arxiv-1607-02381-weinberger-shayevitz-quadratic-loss",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -35,11 +35,6 @@
       "identifier": "https://arxiv.org/abs/1607.02381",
       "relation": "references",
       "resource_type": "publication-preprint"
-    },
-    {
-      "identifier": "https://doi.org/10.1109/TIT.2017.2686437",
-      "relation": "references",
-      "resource_type": "publication-article"
     },
     {
       "identifier": "https://arxiv.org/abs/1805.09051",

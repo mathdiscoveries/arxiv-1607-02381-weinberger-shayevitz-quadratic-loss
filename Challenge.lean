@@ -22,9 +22,9 @@ axioms `{propext, Classical.choice, Quot.sound}` only):
    with `∑ E[Q_i (1 - Q_i)]` and Bayes optimality over all sequential predictors `q`;
 2. `smse_dictator`: exact SMSE `(n - (1 - 2α)²)/4` for every signed dictator `±X_j`;
 3. `smse_maj3`: exact SMSE for 3-bit majority `Maj_3` for every `n ≥ 3`;
-4. `gain_le_two_sqrt_var`: dimension-free variance cap `g_r(f) ≤ 2 √v`;
-5. `gain_high_noise_bound`: dimension-free denominator-control bound
-   `g_r(f) ≤ (W + r² D)/(v - 2t) + 2 r² v / t²`;
+4. `gain_le_two_sqrt_var` gives the dimension-free variance cap `g_r(f) ≤ 2 √v` for `0 < r ≤ 1`.
+5. For `0 < r ≤ 1`, `t > 0` and `2t < v`, `gain_high_noise_bound` gives the dimension-free
+   high-noise bound `g_r(f) ≤ (W + r² D)/(v - 2t) + 2 r² v / t²`.
 6. `dictator_disagreement_bound`: quantitative high-noise stability
    `ε ≤ (D + 51 √D / (2W)) / 2` for a signed dictator when `W > 0`;
 7. `near_dictator_gain_bound`: near-dictator cap `g_s(f) ≤ 1 + 4 √ε` for all `0 < s ≤ 1`;

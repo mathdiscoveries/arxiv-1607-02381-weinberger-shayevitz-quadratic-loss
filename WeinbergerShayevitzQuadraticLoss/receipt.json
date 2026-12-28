@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "WeinbergerShayevitzQuadraticLoss/Verify.lean",
-  "print_axioms_statements": 147,
+  "declarations_verified": 147,
+  "axioms_stdout_sha256": "2cebc1b19b6170266d89c513681c8deda6161151cd405540d8a7fc8f8ce3d25e",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -349,574 +350,6 @@
     },
     "errors": []
   },
-  "target": "WeinbergerShayevitzQuadraticLoss",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "WeinbergerShayevitzQuadraticLoss/Sanity.lean",
-  "source_files": 8,
-  "sources_sha256": "c3213021d48c49f496419a34f60dc09edbd4f7e07bb232627d6e495d102cc40a",
-  "per_file_sha256": {
-    "WeinbergerShayevitzQuadraticLoss.lean": "9c1b0f9ccb6840e19e9b5ca0ee1f78a4d5db61272d2b16a79828cad53eaeb567",
-    "WeinbergerShayevitzQuadraticLoss/Defs.lean": "13494d4c6024a35c043de546acdf00aec4a2119576b9abc13ec2f40f71d0cfeb",
-    "WeinbergerShayevitzQuadraticLoss/DirectToRec.lean": "eeffe880e2a2c6e8192438045968433ff6fcaaa9dc67f78282d02de257af07fe",
-    "WeinbergerShayevitzQuadraticLoss/Main.lean": "e418a4baf53993765c8b4e5cb7a6ddc5538e7a93232f5c92e98a2d07a4498293",
-    "WeinbergerShayevitzQuadraticLoss/RecursionBounds.lean": "94e0992aaecfaad7fe635c6ff78ba2d26ec1a28fc4d3a630246c479e231f42ca",
-    "WeinbergerShayevitzQuadraticLoss/Sanity.lean": "ac7f3506e61415eb963c00a553b3f43974fe3a3cba70bc3e1016fae48742478e",
-    "WeinbergerShayevitzQuadraticLoss/Stability.lean": "062d6956e2e8469f17235481ebc7c679514859bba2abc7903f9d14a343f5fa8d",
-    "WeinbergerShayevitzQuadraticLoss/Verify.lean": "bd5c8a08f3dfd2696258978fc5a3e4d7956f884b3db11760975c90d57b9d6498"
-  },
-  "inputs_sha256": {
-    "WeinbergerShayevitzQuadraticLoss/Verify.lean": "bd5c8a08f3dfd2696258978fc5a3e4d7956f884b3db11760975c90d57b9d6498",
-    "WeinbergerShayevitzQuadraticLoss.lean": "9c1b0f9ccb6840e19e9b5ca0ee1f78a4d5db61272d2b16a79828cad53eaeb567",
-    "WeinbergerShayevitzQuadraticLoss/Defs.lean": "13494d4c6024a35c043de546acdf00aec4a2119576b9abc13ec2f40f71d0cfeb",
-    "WeinbergerShayevitzQuadraticLoss/DirectToRec.lean": "eeffe880e2a2c6e8192438045968433ff6fcaaa9dc67f78282d02de257af07fe",
-    "WeinbergerShayevitzQuadraticLoss/Main.lean": "e418a4baf53993765c8b4e5cb7a6ddc5538e7a93232f5c92e98a2d07a4498293",
-    "WeinbergerShayevitzQuadraticLoss/RecursionBounds.lean": "94e0992aaecfaad7fe635c6ff78ba2d26ec1a28fc4d3a630246c479e231f42ca",
-    "WeinbergerShayevitzQuadraticLoss/Stability.lean": "062d6956e2e8469f17235481ebc7c679514859bba2abc7903f9d14a343f5fa8d",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "6d3a6f3e3a7ee7dd357241a1c0e5c3ea85ecbf640ce377031c0df718925e14f8"
-  },
-  "per_file_code_signatures": {
-    "WeinbergerShayevitzQuadraticLoss.lean": {
-      "code_sha256": "2f60c6e6d22feff8ce1d6b4714b351182ba9f3d0e6592e7b719b3c61879bdbfa",
-      "code_lines": 6,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "WeinbergerShayevitzQuadraticLoss/Defs.lean": {
-      "code_sha256": "f7120b913139b66cb9e2975add12f612bbdb8001634124ae3e94ccef3cfc1855",
-      "code_lines": 70,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ],
-        [
-          55,
-          false,
-          "decl_doc"
-        ],
-        [
-          57,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ],
-        [
-          61,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "WeinbergerShayevitzQuadraticLoss/DirectToRec.lean": {
-      "code_sha256": "165c0b7e755f127998fc2fa6e83aa33c0171606b4f5d70b2e87a84f8a36f3304",
-      "code_lines": 1497,
-      "doc_slots": [
-        [
-          11,
-          false,
-          "mod_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "mod_doc"
-        ],
-        [
-          97,
-          false,
-          "decl_doc"
-        ],
-        [
-          111,
-          false,
-          "mod_doc"
-        ],
-        [
-          273,
-          false,
-          "decl_doc"
-        ],
-        [
-          300,
-          false,
-          "mod_doc"
-        ],
-        [
-          365,
-          false,
-          "mod_doc"
-        ],
-        [
-          676,
-          false,
-          "mod_doc"
-        ],
-        [
-          729,
-          false,
-          "decl_doc"
-        ],
-        [
-          951,
-          false,
-          "decl_doc"
-        ],
-        [
-          966,
-          false,
-          "mod_doc"
-        ],
-        [
-          1019,
-          false,
-          "decl_doc"
-        ],
-        [
-          1142,
-          false,
-          "decl_doc"
-        ],
-        [
-          1362,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "WeinbergerShayevitzQuadraticLoss/Main.lean": {
-      "code_sha256": "81c0b45d37a22a9abf57ea43496ad2ad488991c13f6c30ebcc1f9a12c74bcd36",
-      "code_lines": 375,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          72,
-          false,
-          "decl_doc"
-        ],
-        [
-          125,
-          false,
-          "decl_doc"
-        ],
-        [
-          171,
-          false,
-          "decl_doc"
-        ],
-        [
-          234,
-          false,
-          "decl_doc"
-        ],
-        [
-          345,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "WeinbergerShayevitzQuadraticLoss/RecursionBounds.lean": {
-      "code_sha256": "1658c3655904af80deb9dff843d9fc2dfd444286d318730060a1355f05b07ff7",
-      "code_lines": 724,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "mod_doc"
-        ],
-        [
-          197,
-          false,
-          "mod_doc"
-        ],
-        [
-          197,
-          false,
-          "decl_doc"
-        ],
-        [
-          211,
-          false,
-          "decl_doc"
-        ],
-        [
-          238,
-          false,
-          "decl_doc"
-        ],
-        [
-          255,
-          false,
-          "decl_doc"
-        ],
-        [
-          283,
-          false,
-          "decl_doc"
-        ],
-        [
-          331,
-          false,
-          "decl_doc"
-        ],
-        [
-          415,
-          false,
-          "decl_doc"
-        ],
-        [
-          420,
-          false,
-          "decl_doc"
-        ],
-        [
-          432,
-          false,
-          "decl_doc"
-        ],
-        [
-          488,
-          false,
-          "mod_doc"
-        ],
-        [
-          649,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "WeinbergerShayevitzQuadraticLoss/Sanity.lean": {
-      "code_sha256": "5101c53aadb44f1a261654f906e8446df73402f0da096fbab087f2e856eb0609",
-      "code_lines": 339,
-      "doc_slots": [
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          33,
-          false,
-          "mod_doc"
-        ],
-        [
-          302,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "WeinbergerShayevitzQuadraticLoss/Stability.lean": {
-      "code_sha256": "6d85680e841ca4054da267883e6e175933e4d56b43d2ae15ea1870ab48424028",
-      "code_lines": 412,
-      "doc_slots": [
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          346,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "WeinbergerShayevitzQuadraticLoss/Verify.lean": {
-      "code_sha256": "ba19b3b2196e934ed487b6afda35b04d2e6299cd5d94d5128265a8393b81e75a",
-      "code_lines": 296,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "6d3a6f3e3a7ee7dd357241a1c0e5c3ea85ecbf640ce377031c0df718925e14f8",
-    "lakefile.toml": "097238cd429a1d979e0fe752e41df029e2271220131690d27f318332c9ae7de0"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "WeinbergerShayevitzQuadraticLoss.Sanity.bitVal_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Weight_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.high_noise_stability_nonvacuous",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.normGain_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceNextOneProb_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.boolToSign_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.bitVal_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.bayesPredictor_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.disagreementProb_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.gain_le_two_sqrt_var_nonvacuous",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.boolVar_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Weight_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.gain_high_noise_bound_nonvacuous",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.near_dictator_gain_bound_nonvacuous",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.boolVar_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.bscWeight_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.signedDictator_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.signedDictator_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Coeff_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.seqPredError_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.minSmse_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.highDegWeight_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.bitSign_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.jointProb_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceProb_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.smseRegret_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.boolToSign_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.cubeAvg_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.bayesPredictor_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.highDegWeight_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.dictator_disagreement_bound_nonvacuous",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.bitSign_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.bscWeight_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Coeff_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.seqPredError_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.minSmse_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_bayes_optimal_and_var_form_nonvacuous",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceNextOneProb_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.disagreementProb_pos",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceProb_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_dictator_nonvacuous",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.smseRegret_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.two_noise_regret_lower_bound_nonvacuous",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.jointProb_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.normGain_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.no_simultaneous_asymptotic_optimum_nonvacuous",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.cubeAvg_neg",
-      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_maj3_nonvacuous"
-    ],
-    "nonvacuous_witnesses": 9,
-    "positive_tests": 21,
-    "negative_tests": 21,
-    "errors": []
-  },
-  "declarations_verified": 147,
-  "axioms_stdout_sha256": "2cebc1b19b6170266d89c513681c8deda6161151cd405540d8a7fc8f8ce3d25e",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1071,9 +504,10 @@
     "verify_axiom_queries_count": 147,
     "trusted_definition_surface": [],
     "custom_definition_count": 0,
-    "spec_comparator_checked": 31,
+    "spec_comparator_checked": 38,
     "spec_comparator_theorems_checked": 10,
-    "spec_comparator_definitions_checked": 21,
+    "spec_comparator_definitions_checked": 28,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -2145,5 +1579,571 @@
         "WeinbergerShayevitzQuadraticLoss.Sanity.smse_neg"
       ]
     }
+  },
+  "target": "WeinbergerShayevitzQuadraticLoss",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "WeinbergerShayevitzQuadraticLoss/Sanity.lean",
+  "source_files": 8,
+  "sources_sha256": "1f079af52f60228e90b4baf4ea61148b6de3d57596cbe021e114e26d2f8db6b9",
+  "per_file_sha256": {
+    "WeinbergerShayevitzQuadraticLoss.lean": "9c1b0f9ccb6840e19e9b5ca0ee1f78a4d5db61272d2b16a79828cad53eaeb567",
+    "WeinbergerShayevitzQuadraticLoss/Defs.lean": "13494d4c6024a35c043de546acdf00aec4a2119576b9abc13ec2f40f71d0cfeb",
+    "WeinbergerShayevitzQuadraticLoss/DirectToRec.lean": "d6a61d29ea1be9e9761a6f528d2d2a2215131a83f2759e426aa3b9dfc6d01e37",
+    "WeinbergerShayevitzQuadraticLoss/Main.lean": "e418a4baf53993765c8b4e5cb7a6ddc5538e7a93232f5c92e98a2d07a4498293",
+    "WeinbergerShayevitzQuadraticLoss/RecursionBounds.lean": "cec81ed4c8ce5d6ae36dfb918196a7ad380aef7fe9ece2bf36b48e3c49d9532a",
+    "WeinbergerShayevitzQuadraticLoss/Sanity.lean": "ac7f3506e61415eb963c00a553b3f43974fe3a3cba70bc3e1016fae48742478e",
+    "WeinbergerShayevitzQuadraticLoss/Stability.lean": "121fc3636e0249cf165842feff60d1eadc24a34636600c7787e0feff92770919",
+    "WeinbergerShayevitzQuadraticLoss/Verify.lean": "bd5c8a08f3dfd2696258978fc5a3e4d7956f884b3db11760975c90d57b9d6498"
+  },
+  "inputs_sha256": {
+    "WeinbergerShayevitzQuadraticLoss/Verify.lean": "bd5c8a08f3dfd2696258978fc5a3e4d7956f884b3db11760975c90d57b9d6498",
+    "WeinbergerShayevitzQuadraticLoss.lean": "9c1b0f9ccb6840e19e9b5ca0ee1f78a4d5db61272d2b16a79828cad53eaeb567",
+    "WeinbergerShayevitzQuadraticLoss/Defs.lean": "13494d4c6024a35c043de546acdf00aec4a2119576b9abc13ec2f40f71d0cfeb",
+    "WeinbergerShayevitzQuadraticLoss/DirectToRec.lean": "d6a61d29ea1be9e9761a6f528d2d2a2215131a83f2759e426aa3b9dfc6d01e37",
+    "WeinbergerShayevitzQuadraticLoss/Main.lean": "e418a4baf53993765c8b4e5cb7a6ddc5538e7a93232f5c92e98a2d07a4498293",
+    "WeinbergerShayevitzQuadraticLoss/RecursionBounds.lean": "cec81ed4c8ce5d6ae36dfb918196a7ad380aef7fe9ece2bf36b48e3c49d9532a",
+    "WeinbergerShayevitzQuadraticLoss/Stability.lean": "121fc3636e0249cf165842feff60d1eadc24a34636600c7787e0feff92770919",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6d3a6f3e3a7ee7dd357241a1c0e5c3ea85ecbf640ce377031c0df718925e14f8"
+  },
+  "per_file_code_signatures": {
+    "WeinbergerShayevitzQuadraticLoss.lean": {
+      "code_sha256": "2f60c6e6d22feff8ce1d6b4714b351182ba9f3d0e6592e7b719b3c61879bdbfa",
+      "code_lines": 6,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/Defs.lean": {
+      "code_sha256": "f7120b913139b66cb9e2975add12f612bbdb8001634124ae3e94ccef3cfc1855",
+      "code_lines": 70,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/DirectToRec.lean": {
+      "code_sha256": "165c0b7e755f127998fc2fa6e83aa33c0171606b4f5d70b2e87a84f8a36f3304",
+      "code_lines": 1497,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "mod_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "mod_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "mod_doc"
+        ],
+        [
+          365,
+          false,
+          "mod_doc"
+        ],
+        [
+          676,
+          false,
+          "mod_doc"
+        ],
+        [
+          729,
+          false,
+          "decl_doc"
+        ],
+        [
+          951,
+          false,
+          "decl_doc"
+        ],
+        [
+          966,
+          false,
+          "mod_doc"
+        ],
+        [
+          1019,
+          false,
+          "decl_doc"
+        ],
+        [
+          1142,
+          false,
+          "decl_doc"
+        ],
+        [
+          1362,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/Main.lean": {
+      "code_sha256": "81c0b45d37a22a9abf57ea43496ad2ad488991c13f6c30ebcc1f9a12c74bcd36",
+      "code_lines": 375,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          234,
+          false,
+          "decl_doc"
+        ],
+        [
+          345,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/RecursionBounds.lean": {
+      "code_sha256": "1658c3655904af80deb9dff843d9fc2dfd444286d318730060a1355f05b07ff7",
+      "code_lines": 724,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "mod_doc"
+        ],
+        [
+          197,
+          false,
+          "mod_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ],
+        [
+          415,
+          false,
+          "decl_doc"
+        ],
+        [
+          420,
+          false,
+          "decl_doc"
+        ],
+        [
+          432,
+          false,
+          "decl_doc"
+        ],
+        [
+          488,
+          false,
+          "mod_doc"
+        ],
+        [
+          649,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/Sanity.lean": {
+      "code_sha256": "5101c53aadb44f1a261654f906e8446df73402f0da096fbab087f2e856eb0609",
+      "code_lines": 339,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          33,
+          false,
+          "mod_doc"
+        ],
+        [
+          302,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/Stability.lean": {
+      "code_sha256": "6d85680e841ca4054da267883e6e175933e4d56b43d2ae15ea1870ab48424028",
+      "code_lines": 412,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          346,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "WeinbergerShayevitzQuadraticLoss/Verify.lean": {
+      "code_sha256": "ba19b3b2196e934ed487b6afda35b04d2e6299cd5d94d5128265a8393b81e75a",
+      "code_lines": 296,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6d3a6f3e3a7ee7dd357241a1c0e5c3ea85ecbf640ce377031c0df718925e14f8",
+    "lakefile.toml": "097238cd429a1d979e0fe752e41df029e2271220131690d27f318332c9ae7de0"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bitVal_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Weight_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.high_noise_stability_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.normGain_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceNextOneProb_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.boolToSign_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bitVal_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bayesPredictor_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.disagreementProb_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.gain_le_two_sqrt_var_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.boolVar_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Weight_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.gain_high_noise_bound_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.near_dictator_gain_bound_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.boolVar_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bscWeight_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.signedDictator_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.signedDictator_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Coeff_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.seqPredError_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.minSmse_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.highDegWeight_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bitSign_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.jointProb_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceProb_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smseRegret_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.boolToSign_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.cubeAvg_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bayesPredictor_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.highDegWeight_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.dictator_disagreement_bound_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bitSign_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.bscWeight_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.deg1Coeff_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.seqPredError_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.minSmse_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_bayes_optimal_and_var_form_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.maj3_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceNextOneProb_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.disagreementProb_pos",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.prefixAdviceProb_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_dictator_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smseRegret_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.two_noise_regret_lower_bound_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.jointProb_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.normGain_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.no_simultaneous_asymptotic_optimum_nonvacuous",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.cubeAvg_neg",
+      "WeinbergerShayevitzQuadraticLoss.Sanity.smse_maj3_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 9,
+    "positive_tests": 21,
+    "negative_tests": 21,
+    "errors": []
   }
 }
