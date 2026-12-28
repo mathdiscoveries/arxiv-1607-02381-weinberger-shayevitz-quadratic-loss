@@ -4,8 +4,9 @@ Independently computes exact rational sequential mean-squared error M_alpha(f)
 from the direct Bayes sequential predictor Q_i = P(Y_i = 1 | Y_{<i}, f(X)) and
 verifies exact identity with the finite recursion g_r(f) = (n - 4 M_alpha(f))/r^2,
 all intermediate bounds (C02-C07), exhaustive n = 3 (256 functions) and
-structured plus random n = 4, 5 evaluations, exact Maj_3 vs dictator crossover root, and
-two-noise regret floors.
+structured plus random n = 4, 5 evaluations, and two-noise regret floors. The Maj_3 vs
+dictator crossover is a numerical approximation (bisection in floating point) to the root
+of the exact cubic.
 """
 
 from __future__ import annotations
@@ -432,28 +433,28 @@ def main() -> None:
     e.emit('n3_opt_count_1920', n3_opt_count_1920, note='Exact count of optimal 3-bit functions at s = 19/20')
     e.emit('n3_opt_count_0', n3_opt_count_0, note='Exact count of optimal 3-bit functions at alpha = 0')
 
-    e.emit('u_star', float(f'{u_star:.6f}'), fmt='.6f', note='Crossover squared correlation u_* where g(Maj_3) = 1')
-    e.emit('r_star', float(f'{r_star:.6f}'), fmt='.6f', note='Crossover correlation r_* = sqrt(u_*)')
-    e.emit('alpha_star', float(f'{alpha_star:.6f}'), fmt='.6f', note='Crossover BSC noise alpha_* = (1 - r_*)/2')
+    e.emit('u_star', float(f'{u_star:.6f}'), fmt='.6f', note='Crossover squared correlation u_* where g(Maj_3) = 1, by bisection, rounded to six decimals')
+    e.emit('r_star', float(f'{r_star:.6f}'), fmt='.6f', note='Crossover correlation r_* = sqrt(u_*), rounded to six decimals')
+    e.emit('alpha_star', float(f'{alpha_star:.6f}'), fmt='.6f', note='Crossover BSC noise alpha_* = (1 - r_*)/2, rounded to six decimals')
 
-    e.emit('alpha_u90', float(f'{0.5 * (1.0 - math.sqrt(0.9)):.6f}'), fmt='.6f', note='Crossover alpha at s = sqrt(9/10)')
+    e.emit('alpha_u90', float(f'{0.5 * (1.0 - math.sqrt(0.9)):.6f}'), fmt='.6f', note='BSC noise alpha at s = sqrt(9/10), rounded to six decimals')
     e.emit('g_maj3_u90_frac', g_maj3_u90, tex=fmt_tfrac(g_maj3_u90), note='Exact normalized gain of Maj_3 at u = 9/10')
-    e.emit('g_maj3_u90_dec', float(f'{float(g_maj3_u90):.6f}'), fmt='.6f', note='Decimal normalized gain of Maj_3 at u = 9/10')
+    e.emit('g_maj3_u90_dec', float(f'{float(g_maj3_u90):.6f}'), fmt='.6f', note='Normalized gain of Maj_3 at u = 9/10, rounded to six decimals')
     e.emit('dg_maj3_u90_frac', dg_maj3_u90, tex=fmt_tfrac(dg_maj3_u90), note='Exact normalized gain excess of Maj_3 over dictator at u = 9/10')
     e.emit('d_cap_g_u90_frac', d_cap_g_u90, tex=fmt_tfrac(d_cap_g_u90), note='Exact unnormalized gain excess G(Maj_3) - G(Dict) at u = 9/10')
     e.emit('d_smse_u90_frac', d_smse_u90, tex=fmt_tfrac(d_smse_u90), note='Exact total SMSE advantage of Maj_3 over dictator at u = 9/10')
-    e.emit('d_smse_u90_dec', float(f'{float(d_smse_u90):.6f}'), fmt='.6f', note='Decimal total SMSE advantage at u = 9/10')
+    e.emit('d_smse_u90_dec', float(f'{float(d_smse_u90):.6f}'), fmt='.6f', note='Total SMSE advantage of Maj_3 over dictator at u = 9/10, rounded to six decimals')
 
-    e.emit('g_maj3_1920_dec', float(f'{float(g_maj3_1920):.6f}'), fmt='.6f', note='Normalized gain of Maj_3 at s = 19/20')
-    e.emit('smse_maj3_n3_1920_dec', float(f'{float(smse_maj3_n3_1920):.6f}'), fmt='.6f', note='Exact SMSE of Maj_3 at n=3, s=19/20')
+    e.emit('g_maj3_1920_dec', float(f'{float(g_maj3_1920):.6f}'), fmt='.6f', note='Normalized gain of Maj_3 at s = 19/20, rounded to six decimals')
+    e.emit('smse_maj3_n3_1920_dec', float(f'{float(smse_maj3_n3_1920):.6f}'), fmt='.6f', note='SMSE of Maj_3 at n=3, s=19/20, rounded to six decimals')
     e.emit('smse_dict_n3_1920_dec', float(f'{float(smse_dict_n3_1920):.6f}'), fmt='.6f', note='Exact SMSE of dictator at n=3, s=19/20')
-    e.emit('d_smse_1920_dec', float(f'{float(d_smse_1920):.6f}'), fmt='.6f', note='SMSE advantage of Maj_3 over dictator at s=19/20')
+    e.emit('d_smse_1920_dec', float(f'{float(d_smse_1920):.6f}'), fmt='.6f', note='SMSE advantage of Maj_3 over dictator at s=19/20, rounded to six decimals')
     e.emit('smse_maj3_n3_0_frac', smse_maj3_n3_0, tex=fmt_tfrac(smse_maj3_n3_0), note='Exact noiseless SMSE of Maj_3 at n=3')
     e.emit('smse_maj3_n4_0_frac', smse_maj3_n4_0, tex=fmt_tfrac(smse_maj3_n4_0), note='Exact noiseless SMSE of Maj_3 at n=4')
     e.emit('g_maj3_noiseless_frac', g_maj3_noiseless, tex=fmt_tfrac(g_maj3_noiseless), note='Exact noiseless normalized gain of Maj_3')
 
     e.emit('min_max_regret_n3_low10_frac', min_max_regret_n3_low10, tex=fmt_tfrac(min_max_regret_n3_low10), note='Exact rational minimax two-noise regret at n=3 for (r=1/10, s=19/20)')
-    e.emit('min_max_regret_n3_low10', float(f'{float(min_max_regret_n3_low10):.6f}'), fmt='.6f', note='Rounded minimax two-noise regret at n=3 for (r=1/10, s=19/20)')
+    e.emit('min_max_regret_n3_low10', float(f'{float(min_max_regret_n3_low10):.6f}'), fmt='.6f', note='Minimax two-noise regret at n=3 for (r=1/10, s=19/20), rounded to six decimals')
     e.emit('min_max_regret_n3_tiny_sci', float(min_max_regret_n3_tiny), tex=fmt_sci_frac(min_max_regret_n3_tiny, 2), note='Rounded minimax two-noise regret at n=3 for (r=10^{-40}, s=19/20)')
     e.emit('c09_floor_tiny_sci', float(c09_floor_tiny), tex=fmt_sci_frac(c09_floor_tiny, 1), note='Proven universal C09 lower bound at r=10^{-40}')
     n3_and_bits_check = tuple(1 if x == 7 else 0 for x in range(8))
@@ -461,14 +462,15 @@ def main() -> None:
     and3_noiseless_regret = n3_and_0 - min_n3_0
     e.check('and3_noiseless_regret_exact', and3_noiseless_regret == Fraction(11, 84))
     e.emit('and3_noiseless_regret_frac', and3_noiseless_regret, tex=fmt_tfrac(and3_noiseless_regret), note='Exact noiseless regret of biased AND_3')
-    e.emit('and3_noiseless_regret_dec', float(f'{float(and3_noiseless_regret):.6f}'), fmt='.6f', note='Rounded noiseless regret of biased AND_3')
+    e.emit('and3_noiseless_regret_dec', float(f'{float(and3_noiseless_regret):.6f}'), fmt='.6f', note='Noiseless regret of biased AND_3, rounded to six decimals')
 
     e.emit('n4_dict_1920_dec', float(f'{float(n4_dict_1920):.6f}'), fmt='.6f', note='Exact SMSE of dictator at n=4, s=19/20')
-    e.emit('n4_maj3_1920_dec', float(f'{float(smse_maj3_n4_1920):.6f}'), fmt='.6f', note='Exact SMSE of padded Maj_3 at n=4, s=19/20')
-    e.emit('n4_balmaj4_1920_dec', float(f'{float(n4_balmaj4_1920):.6f}'), fmt='.6f', note='Exact SMSE of tie-broken 4-bit majority at n=4, s=19/20')
-    e.emit('n4_thresh4_1920_dec', float(f'{float(n4_thresh4_1920):.6f}'), fmt='.6f', note='Exact SMSE of 4-bit threshold (weight >= 2) at n=4, s=19/20')
+    e.emit('n4_maj3_1920_dec', float(f'{float(smse_maj3_n4_1920):.6f}'), fmt='.6f', note='SMSE of padded Maj_3 at n=4, s=19/20, rounded to six decimals')
+    e.emit('n4_balmaj4_1920_dec', float(f'{float(n4_balmaj4_1920):.6f}'), fmt='.6f', note='SMSE of tie-broken 4-bit majority at n=4, s=19/20, rounded to six decimals')
+    e.emit('n4_thresh4_1920_dec', float(f'{float(n4_thresh4_1920):.6f}'), fmt='.6f', note='SMSE of 4-bit threshold (weight >= 2) at n=4, s=19/20, rounded to six decimals')
 
-    # Emit exact LaTeX table rows comparing functions at n=3 and n=4
+    # Emit LaTeX table rows comparing functions at n=3 and n=4. Noisy values are displayed
+    # to six decimals; the noiseless n = 4 column M_0 is exact. The gains of a dictator and the first four cells of the constant 0 are typed in.
     def fmt_f(val: Fraction) -> str:
         return f'{float(val):.6f}'
 
@@ -505,7 +507,8 @@ def main() -> None:
     e.emit('n4_balmaj4_0_frac', n4_balmaj4_0, tex=fmt_tfrac(n4_balmaj4_0), note='Exact noiseless SMSE of first-bit tie-broken Maj_4')
     e.check('n4_parity_low10_exact', n4_parity_low10 == Fraction(4 * 10**8 - 1, 4 * 10**8))
 
-    # Emit exact Maj_3 closed-form table across noise levels (all cells computed, never hand-typed)
+    # Emit the Maj_3 table across noise levels. The round noise levels and squared
+    # correlations and the gain 1 at the crossover are typed in; every other cell is computed.
     g_maj3_quarter = maj3_norm_gain(Fraction(1, 4))
     m_maj3_quarter = maj3_smse(3, Fraction(1, 4))
     e.check('maj3_quarter_exact', g_maj3_quarter == Fraction(1547, 1920))

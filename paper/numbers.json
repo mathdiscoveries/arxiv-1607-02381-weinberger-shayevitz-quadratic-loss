@@ -6832,7 +6832,7 @@
     "alpha_star": {
       "auxiliary": false,
       "key": "alpha_star",
-      "note": "Crossover BSC noise alpha_* = (1 - r_*)/2",
+      "note": "Crossover BSC noise alpha_* = (1 - r_*)/2, rounded to six decimals",
       "ratio": null,
       "raw": "0.047885",
       "tex": "0.047885",
@@ -6841,7 +6841,7 @@
     "alpha_u90": {
       "auxiliary": false,
       "key": "alpha_u90",
-      "note": "Crossover alpha at s = sqrt(9/10)",
+      "note": "BSC noise alpha at s = sqrt(9/10), rounded to six decimals",
       "ratio": null,
       "raw": "0.025658",
       "tex": "0.025658",
@@ -6850,7 +6850,7 @@
     "and3_noiseless_regret_dec": {
       "auxiliary": false,
       "key": "and3_noiseless_regret_dec",
-      "note": "Rounded noiseless regret of biased AND_3",
+      "note": "Noiseless regret of biased AND_3, rounded to six decimals",
       "ratio": null,
       "raw": "0.130952",
       "tex": "0.130952",
@@ -6922,7 +6922,7 @@
     "d_smse_1920_dec": {
       "auxiliary": false,
       "key": "d_smse_1920_dec",
-      "note": "SMSE advantage of Maj_3 over dictator at s=19/20",
+      "note": "SMSE advantage of Maj_3 over dictator at s=19/20, rounded to six decimals",
       "ratio": null,
       "raw": "0.008453",
       "tex": "0.008453",
@@ -6931,7 +6931,7 @@
     "d_smse_u90_dec": {
       "auxiliary": false,
       "key": "d_smse_u90_dec",
-      "note": "Decimal total SMSE advantage at u = 9/10",
+      "note": "Total SMSE advantage of Maj_3 over dictator at u = 9/10, rounded to six decimals",
       "ratio": null,
       "raw": "0.008174",
       "tex": "0.008174",
@@ -6967,7 +6967,7 @@
     "g_maj3_1920_dec": {
       "auxiliary": false,
       "key": "g_maj3_1920_dec",
-      "note": "Normalized gain of Maj_3 at s = 19/20",
+      "note": "Normalized gain of Maj_3 at s = 19/20, rounded to six decimals",
       "ratio": null,
       "raw": "1.037467",
       "tex": "1.037467",
@@ -6985,7 +6985,7 @@
     "g_maj3_u90_dec": {
       "auxiliary": false,
       "key": "g_maj3_u90_dec",
-      "note": "Decimal normalized gain of Maj_3 at u = 9/10",
+      "note": "Normalized gain of Maj_3 at u = 9/10, rounded to six decimals",
       "ratio": null,
       "raw": "1.036331",
       "tex": "1.036331",
@@ -7003,7 +7003,7 @@
     "min_max_regret_n3_low10": {
       "auxiliary": false,
       "key": "min_max_regret_n3_low10",
-      "note": "Rounded minimax two-noise regret at n=3 for (r=1/10, s=19/20)",
+      "note": "Minimax two-noise regret at n=3 for (r=1/10, s=19/20), rounded to six decimals",
       "ratio": null,
       "raw": "0.00062",
       "tex": "0.000620",
@@ -7084,7 +7084,7 @@
     "n4_balmaj4_1920_dec": {
       "auxiliary": false,
       "key": "n4_balmaj4_1920_dec",
-      "note": "Exact SMSE of tie-broken 4-bit majority at n=4, s=19/20",
+      "note": "SMSE of tie-broken 4-bit majority at n=4, s=19/20, rounded to six decimals",
       "ratio": null,
       "raw": "0.761208",
       "tex": "0.761208",
@@ -7102,7 +7102,7 @@
     "n4_maj3_1920_dec": {
       "auxiliary": false,
       "key": "n4_maj3_1920_dec",
-      "note": "Exact SMSE of padded Maj_3 at n=4, s=19/20",
+      "note": "SMSE of padded Maj_3 at n=4, s=19/20, rounded to six decimals",
       "ratio": null,
       "raw": "0.765922",
       "tex": "0.765922",
@@ -7111,7 +7111,7 @@
     "n4_thresh4_1920_dec": {
       "auxiliary": false,
       "key": "n4_thresh4_1920_dec",
-      "note": "Exact SMSE of 4-bit threshold (weight >= 2) at n=4, s=19/20",
+      "note": "SMSE of 4-bit threshold (weight >= 2) at n=4, s=19/20, rounded to six decimals",
       "ratio": null,
       "raw": "0.790116",
       "tex": "0.790116",
@@ -7129,7 +7129,7 @@
     "r_star": {
       "auxiliary": false,
       "key": "r_star",
-      "note": "Crossover correlation r_* = sqrt(u_*)",
+      "note": "Crossover correlation r_* = sqrt(u_*), rounded to six decimals",
       "ratio": null,
       "raw": "0.904229",
       "tex": "0.904229",
@@ -7156,7 +7156,7 @@
     "smse_maj3_n3_1920_dec": {
       "auxiliary": false,
       "key": "smse_maj3_n3_1920_dec",
-      "note": "Exact SMSE of Maj_3 at n=3, s=19/20",
+      "note": "SMSE of Maj_3 at n=3, s=19/20, rounded to six decimals",
       "ratio": null,
       "raw": "0.515922",
       "tex": "0.515922",
@@ -7174,7 +7174,7 @@
     "u_star": {
       "auxiliary": false,
       "key": "u_star",
-      "note": "Crossover squared correlation u_* where g(Maj_3) = 1",
+      "note": "Crossover squared correlation u_* where g(Maj_3) = 1, by bisection, rounded to six decimals",
       "ratio": null,
       "raw": "0.81763",
       "tex": "0.817630",
