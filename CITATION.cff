@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "No Simultaneous Asymptotic Optimum for Sequential Quadratic Prediction"
+title: "No simultaneous optimum for sequential quadratic prediction (arXiv:1607.02381)"
 abstract: "Generated and checked by AI systems directed by the author. Covers 10 of 10 compared statements unconditionally in pure-kernel Lean 4 with zero external hypotheses. No human mathematician has yet refereed the proof."
 authors:
   - family-names: "Hughes"

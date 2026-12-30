@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "No Simultaneous Asymptotic Optimum for Sequential Quadratic Prediction"
+  name: "No simultaneous optimum for sequential quadratic prediction (arXiv:1607.02381)"
   description: >-
     This pure-kernel Lean 4 + Mathlib formalization proves all 10 of 10 tracked
     compared statements unconditionally with zero external hypotheses, resolving
@@ -30,7 +30,7 @@ classification:
   msc2020: ["94A15", "60C05", "68Q25"]
 
 sources:
-  - title: "No Simultaneous Asymptotic Optimum for Sequential Quadratic Prediction"
+  - title: "No simultaneous optimum for sequential quadratic prediction (arXiv:1607.02381)"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25380667"

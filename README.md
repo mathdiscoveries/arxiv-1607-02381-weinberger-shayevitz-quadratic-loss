@@ -1,4 +1,4 @@
-# No Simultaneous Asymptotic Optimum for Sequential Quadratic Prediction
+# No simultaneous optimum for sequential quadratic prediction (arXiv:1607.02381)
 
 Standalone pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization (`WeinbergerShayevitzQuadraticLoss`) proving all `10` of `10` tracked compared statements **unconditionally with zero external hypotheses** in `Solution.lean` and the `WeinbergerShayevitzQuadraticLoss` library (matching `Challenge.lean` via `comparator.json`) with zero `sorry` outside `Challenge.lean`, zero `native_decide`, targeted Mathlib submodule imports only, and standard axioms `[propext, Classical.choice, Quot.sound]` only.
 
